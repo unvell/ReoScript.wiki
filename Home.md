@@ -10,7 +10,7 @@ ReoScript is a JavaScript like script language interpreter implemented in C#. It
 - Fully JavaScript statements and operators implement
 - Supports JSON and Array literals
 - Data exchange with .Net CLR
-- Property Extension and Function Extension
+- [Property Extension](http://www.unvell.com/ReoScript/topics/GetterAndSetter.aspx) and Function Extension
 - Access .Net object with DirectAccess
 - Using .Net Types and Event Binding
 
@@ -36,6 +36,10 @@ ReoScript provides a simple script Editor it can be used to write and execute sc
     `srm.Run("alert('hello world!');");`
 
     (Note that last semicolon in ReoScript is required)
+
+## Development Documents
+
+Visit [Documents](http://www.unvell.com/ReoScript/topics).
 
 ## Third-Party
 
