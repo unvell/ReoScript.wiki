@@ -30,6 +30,7 @@ ReoScript provides a simple script Editor it can be used to write and execute sc
 3. Create ScriptRunningMachine and run script
     
     `ScriptRunningMachine srm = new ScriptRunningMachine();`
+
     `srm.Run("alert('hello world!');");`
 
     (Note that last semicolon in ReoScript is required)
