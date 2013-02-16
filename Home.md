@@ -39,7 +39,7 @@ ReoScript provides a simple script Editor it can be used to write and execute sc
 
 ## Development Documents
 
-Visit [Documents](http://www.unvell.com/ReoScript/topics).
+Visit [ReoScript website](http://www.unvell.com/ReoScript/topics) for more documents. 
 
 ## Third-Party
 
