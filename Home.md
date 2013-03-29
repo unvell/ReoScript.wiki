@@ -1,12 +1,17 @@
 ## ReoScript
 **Script language interpreter for .Net programs**
 
-ReoScript is a JavaScript like script language interpreter implemented in C#. It be designed for inclusion in applications that require a built-in, easy to use, scalable script language with no dependencies other language like C/C++.
+ReoScript is a powerful JavaScript-like script language interpreter implemented in C#. It be designed for inclusion in applications that require a built-in, easy to use, scalable script language with no dependencies other language like C/C++.
 
 ![ReoScript Editor](http://www.unvell.com/ReoScript/images/editor.png)
 
 ## Features
 
+- Fully JavaScript statements and operators implement
+- JSON and Array literals
+- Fully prototype chain mechanism
+- Lambda Expression
+- Enhanced Array Enumerator and Collection Operations
 - Fully JavaScript statements and operators implement
 - Supports JSON and Array literals
 - Data exchange with .Net CLR
