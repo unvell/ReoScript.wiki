@@ -27,9 +27,9 @@ ReoScript provides a simple script Editor it can be used to write and execute sc
 
 1. Download or build the following DLLs, add they into reference list of target project
 
-    `Antlr3.Runtime.dll
+    Antlr3.Runtime.dll
 
-    `Unvell.ReoScript.dll
+    Unvell.ReoScript.dll
 
 2. Import the following namespace
     
