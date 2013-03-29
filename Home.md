@@ -28,6 +28,7 @@ ReoScript provides a simple script Editor it can be used to write and execute sc
 1. Download or build the following DLLs, add they into reference list of target project
 
     `Antlr3.Runtime.dll
+
     `Unvell.ReoScript.dll
 
 2. Import the following namespace
@@ -40,7 +41,7 @@ ReoScript provides a simple script Editor it can be used to write and execute sc
 
     `srm.Run("alert('hello world!');");`
 
-    (Note that last semicolon in ReoScript is required)
+    (Semicolons at end of line in ReoScript are required)
 
 ## Development Documents
 
