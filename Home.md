@@ -10,7 +10,7 @@ ReoScript is a powerful JavaScript-like script language interpreter implemented 
 - Fully JavaScript statements and operators implement
 - JSON and Array literals
 - Fully prototype chain mechanism
-- Lambda Expression
+- [Lambda Expression](wiki/Lambda-Expression]
 - Enhanced Array Enumerator and Collection Operations
 - Fully JavaScript statements and operators implement
 - Supports JSON and Array literals
