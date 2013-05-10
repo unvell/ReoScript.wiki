@@ -20,7 +20,7 @@ The result is:
 
 ## Array Extension with Lambda support
 
-Here is a function named 'where' which find matched element over array by given predicate lambda expression.
+Here is a function named 'where' which find matched element over an array by given predicate lambda expression.
 
     Array.prototype.where = predicate => {
       var result = [];
