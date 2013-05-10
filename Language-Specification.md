@@ -1,6 +1,6 @@
 A brief of Language Specification to ReoScript.
 
-### Language Elements
+## Language Elements
 
 - Expression
 - Statement
@@ -40,3 +40,30 @@ Many statements grouped in a block within '{' and '}':
         console.log(a);
     }
 
+## Data Types
+
+Firstly, 3 internal types of data are managed and processed in ReoScript.
+
+- Primitive type (null, number, boolean, string)
+- Object Value
+- .Net Objects (available with AccessDirect)
+
+### Primitive type
+
+### Object Value
+
+And ReoScript uses standard ECMAScript/JavaScript data types and object wrap.
+
+- Object
+- String
+- Boolean
+- Number
+- Array
+- Date
+
+### .Net Objects
+
+
+## Language Control
+
+### if else
