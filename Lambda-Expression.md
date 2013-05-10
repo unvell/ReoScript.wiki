@@ -4,17 +4,17 @@ A function with a default return is lambda expression in ReoScript.
 
     var plus = (a, b) => a + b;
 
-It is same as
+It is same as below:
 
     function plus(a, b) {
       return a + b;
     }
 
-Using Lambda
+Using Lambda same as function calling:
 
     var result = plus(1, 2);
 
-result is 
+The Result is:
 
     3
 
