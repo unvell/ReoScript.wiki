@@ -23,6 +23,8 @@ ReoScript is not completely compliant to JavaScript/ECMAScript standard, it has 
 
 ReoScript provides a simple script Editor it can be used to write and execute script directly. The Editor can also be included in application and provided to end-user.
 
+There is also command shell program available since v1.2.
+
 ## Hello World!
 
 1. Download or build the following DLLs, add they into reference list of target project
@@ -45,7 +47,11 @@ ReoScript provides a simple script Editor it can be used to write and execute sc
 
 ## Development Documents
 
-Visit [ReoScript website](http://www.unvell.com/ReoScript/topics) for more documents. 
+More documents at [ReoScript website](http://www.unvell.com/ReoScript/topics). 
+
+## Change Log
+
+Here is [version history].
 
 ## Third-Party
 
