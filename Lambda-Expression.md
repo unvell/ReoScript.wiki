@@ -71,3 +71,8 @@ The result is:
 
     630
 
+## Standard Array Extension
+
+Now there is a set of method called Standard Array Extension Library is available since ReoScript v1.2. You can find the source script in source code:
+
+    scripts/array.rs
