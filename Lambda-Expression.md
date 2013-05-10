@@ -14,7 +14,7 @@ Using Lambda same as function calling:
 
     var result = plus(1, 2);
 
-The Result is:
+The result is:
 
     3
 
