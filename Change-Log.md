@@ -1,5 +1,5 @@
 v1.2 (Coming soon)
- - New: [Error handling supported](wiki/Error Handling) (Error object and try/catch/finally/throw)
+ - New: [Error handling supported](wiki/Error-Handling) (Error object and try/catch/finally/throw)
  - New: Add 'Boolean' internal function
  - New: Add 'instanceof' keyword, check whether object is instance of a constructor function
  - New: Add '===' and '!==' operators (strict compared by C# Runtime)
