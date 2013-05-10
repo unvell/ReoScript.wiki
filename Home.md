@@ -51,7 +51,7 @@ More documents at [ReoScript website](http://www.unvell.com/ReoScript/topics).
 
 ## Change Log
 
-Here is [Change Log].
+Here is [Change-Log].
 
 ## Third-Party
 
