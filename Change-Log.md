@@ -5,7 +5,7 @@ v1.2 (Coming soon)
  - New: Add '===' and '!==' operators (strict compared by C# Runtime)
  - New: Add Array constructor to support elements
  - New: Add Array method 'indexOf' to prototype
- - New: Add Array Extension Library (Linq-like support available with CoreFeatures.FullFeatures)
+ - New: Add Array Extension Library (Linq-like feature available with CoreFeatures.FullFeatures)
  - New: Add String 'split' and 'substr' method to prototype
  - New: Add String 'toLowerCase' and 'toUpperCase' method to prototype
  - New: Add Function 'call' method to prototype
