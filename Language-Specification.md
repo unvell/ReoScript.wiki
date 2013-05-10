@@ -1,0 +1,42 @@
+A brief of Language Specification to ReoScript.
+
+### Language Elements
+
+- Expression
+- Statement
+- Block
+
+### Expression
+
+An expression contains Mathematical operations, variable assignment, function calling and etc. Expression should not end with semicolon:
+
+    1 + 2 + 3
+    a = 10
+    func()
+
+Expression can be nested within '(' and ')':
+
+    func() * (1 + 2)
+
+### Statement
+
+Statement are language logic control, commonly means that what code should be executed in what case. ReoScript now support the following statements:
+
+- if else
+- for/while
+- switch
+- try catch finally
+
+Statement should end with semicolon:
+
+    if (1 + 1 == 2) a = 3;
+
+### Block
+
+Many statements grouped in a block within '{' and '}':
+
+    {
+        a = func() * (1 + 2);
+        console.log(a);
+    }
+
