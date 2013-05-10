@@ -9,7 +9,7 @@ v1.2 (Coming soon)
  - New: Add String 'split' and 'substr' method to prototype
  - New: Add String 'toLowerCase' and 'toUpperCase' method to prototype
  - New: Add Function 'call' method to prototype
- - New: '__stdin__' and __stdinln__ supported (console.read and console.readLine)
+ - New: '__stdin__' and '__stdinln__' supported (console.read and console.readLine)
  - New: run in console ReoScript.exe is available
  - Changed: change 'typeof' keyword to return lower typename
  - Changed: change String, Number and Boolean to construct primitive value wrap
