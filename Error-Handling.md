@@ -22,3 +22,27 @@ Standard ECMAScript try/catch/finally/throw are supported by ReoScript.
     } finally {
       releaseMemory();
     }
+
+## Custom Error
+
+    try {
+      if (true) {
+        throw new Error('error anyway');
+      }
+    } catch(e) {
+      alert(e.message)     // 'error anyway'
+    }
+
+## Nested Try Catch
+
+    try {
+      try {
+        throw 'inner error';
+      } catch(e) {
+        if(e == 'inner error') {
+          throw 'outer error';
+        }
+      }
+    } catch(e) {
+      // e is 'outer error'
+    }
