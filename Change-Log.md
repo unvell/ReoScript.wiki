@@ -20,7 +20,7 @@ v1.1.5 4/11/2013
  - New: Add import file default path (workpath)
  - New: Add toString method in root prototype object
  - New: Add Stopwatch in debug object
- - New: __stdout__ and __stdoutln__ supported
+ - New: '__stdout__' and '__stdoutln__' supported
  - New: Add 'confirm' internal function (CoreFeatures.Alert)
  - Fixed: Convert to float failed in GetFloatValue of SRM
  - Changed: 'import' keyword using path of current file
