@@ -1,4 +1,4 @@
-### Object
+## Object
 
 Create object using JSON literal:
 
@@ -6,7 +6,9 @@ Create object using JSON literal:
                 color: 'red',
                 amount: 3, };
 
-### JSON
+## JSON
+
+### Convert string to object
 
 Convert string to object using _eval_ function:
 
