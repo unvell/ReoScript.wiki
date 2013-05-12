@@ -3,7 +3,7 @@ Standard ECMAScript try/catch/finally/throw are supported by ReoScript.
 ## Catch Error
 
     try {
-      // calling non-existent function should cause a run-time error
+      // calling non-existent function causes a run-time error
       undefinedfunc();
     } catch(e) {
       // e is instance of Error function
