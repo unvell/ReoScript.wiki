@@ -1,6 +1,6 @@
 Core Features is an Enum in ReoScript to indicates what built-in features could be provided by ReoScript Runtime for script executing.
 
-### Set Core Features
+### Specify Core Features
 
 When you create ScriptRunningMachine, you may pass the CoreFeatures enum to indicate what features are enabled:
 
