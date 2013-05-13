@@ -16,4 +16,4 @@ But in anytime, you may use _valueOf_ method convert a wrapper object into its p
     var str = str2.valueOf();
     debug.assert( typeof str == 'string' );
 
-Number and Boolean are same String as.
+Number and Boolean are the same as String.
