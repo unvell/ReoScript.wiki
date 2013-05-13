@@ -43,7 +43,7 @@ There is a object name 'debug' will be added into SRM. The debug object provides
 * debug.assert(result, expect)
 * debug.Stopwatch
 
-**-exec** : Run given script
+* **-exec** : Run given script
 
 Sample.rs:
 
