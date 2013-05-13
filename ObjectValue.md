@@ -24,14 +24,16 @@ Or create object with standard JavaScript/ECMAScript object literal syntax:
 ### Use object in .Net program
 
     ScriptRunningMachine srm = new ScriptRunningMachine();
+
     ObjectValue obj = srm.CreateNewObject();
     obj["name"] = "apple";
     obj["color"] = "red";
+
     srm["apple"] = obj;
 
 Run script to output property of object:
 
-    srm.Run(" alert(apple.color); ");   // result is red
+    srm.Run("alert(apple.color);");   // result is red
 
 The result is:
 
