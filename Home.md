@@ -36,7 +36,7 @@ There is also command shell program available since v1.2.
     
         using Unvell.ReoScript;
 
-3. Create [ScriptRunningMachine][ScriptRunningMachine] and run script
+3. Create [ScriptRunningMachine](ScriptRunningMachine) and run script
     
         ScriptRunningMachine srm = new ScriptRunningMachine();
         srm.Run("alert('hello world!');");
@@ -64,4 +64,9 @@ The following softwares may be included in this product:
 
 ## License
 
-ReoScript and ReoScript Editor released under GNU Lesser General Public License (LGPLv3).
+GNU Lesser General Public License (LGPLv3).
+
+Jing, Lu (lujing@unvell.com) 
+
+Copyright(c) 2012-2013 unvell, All Rights Reserved.
+
