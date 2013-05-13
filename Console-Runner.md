@@ -22,13 +22,38 @@ If you build ReoScript with Release configuration. The last folder should be 'Re
 
         C:\> ReoScript.exe Sample.rs
 
-3. The 'Hello World!' should be printed in console:
+3. The 'Hello World!' will be printed out:
 
         C:\> ReoScript.exe Sample.rs
         Hello World!
 
-        C:\>
+        C:\> 
 
-### Core Features Library
+### About Core Features Library
 
-All Core Features will be supported by Console Runner. See more about [Core Features](Core-Features).
+All Core Features will be supported if script executed from Console Runner. See more about [CoreFeatures](CoreFeatures).
+
+### Runner Parameters 
+
+**-debug** : Enable debug support.
+
+    There is a object name 'debug' will be added into SRM. The debug object provides the following methods:
+
+    * debug.assert(boolean)
+    * debug.assert(result, expect)
+    * debug.Stopwatch
+
+**-exec** : Run given script
+
+    Sample.rs:
+
+        function hello() {
+          console.log('Hello World!');
+        }
+
+    Execute runner with -exec argument:
+
+        C:\> ReoScript.exe Sample.rs -exec "hello();"
+        Hello World!
+
+        C:\> 
