@@ -45,9 +45,7 @@ The Windows Notepad should be started up.
 
     obj["sayHello"] = new NativeFunctionObject("sayHello", (ctx, owner, args) =>
     {
-      if (args.Length < 0) return null;
-
-      Console.WriteLine(Convert.ToString(args[0]));
+      Console.WriteLine("Hello World!");
       return null;
     });
 
