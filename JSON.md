@@ -32,7 +32,7 @@ Convert object to string by _JSON.stringify_ method:
     var obj = { name: 'apple', color: 'red', amount: 3, };
     var str = JSON.stringify(obj);
 
-And you may provide a _handler_ lambda to process what result should be converted from a value:
+You may also provide a _handler_ lambda to process what result should be converted from a value:
 
     var obj = { name: 'apple', color: 'red', amount: 3, };
     var str = JSON.stringify(obj, (key, value) => (key == 'amount' ? String(value) : value) );
