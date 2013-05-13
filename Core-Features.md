@@ -23,8 +23,6 @@ There is a run-time exception caused.
 
     Function is not defined: alert
 
-In fact, even not change CoreFeatures there is another way to disable _alert_ function.
-
 ### Feature List
 
 The following built-in features are available to provide for script executing, they could be enabled or disabled by CoreFeatures enum.
