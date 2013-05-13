@@ -29,21 +29,23 @@ There is also command shell program available since v1.2.
 
 1. Download or build the following DLLs, add they into reference list of target project
 
-    `Antlr3.Runtime.dll`
-
-    `Unvell.ReoScript.dll`
+        * Antlr3.Runtime.dll
+        * Unvell.ReoScript.dll
 
 2. Import the following namespace
     
-    `using Unvell.ReoScript;`
+        using Unvell.ReoScript;
 
 3. Create ScriptRunningMachine and run script
     
-    `ScriptRunningMachine srm = new ScriptRunningMachine();`
-
-    `srm.Run("alert('hello world!');");`
+        ScriptRunningMachine srm = new ScriptRunningMachine();
+        srm.Run("alert('hello world!');");
 
     (Semicolons at end of line in ReoScript are required)
+
+## Getting Started
+
+   * [How to use ReoScript to execute JavaScript in .Net Program](How-to-use-ReoScript-in-dotNet-Program)
 
 ## Development Documents
 
