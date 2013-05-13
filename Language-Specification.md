@@ -52,7 +52,7 @@ Many statements grouped in a block within '{' and '}':
 
 ### Object Value
 
-ReoScript uses standard ECMAScript/JavaScript data types and object wrap.
+ReoScript uses standard ECMAScript/JavaScript data types and wrapper objects.
 
 - Object
 - String
@@ -60,9 +60,9 @@ ReoScript uses standard ECMAScript/JavaScript data types and object wrap.
 - Number
 - Array
 - Date
+- Error
 
-### .Net Objects
-
+See more details about [wrapper object](String-Number-and-Boolean).
 
 ## Language Control
 
