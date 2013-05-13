@@ -2,7 +2,7 @@ Core Features is an Enum in ReoScript to indicates what built-in features could 
 
 ### Specify Core Features
 
-When you create ScriptRunningMachine, you may pass the CoreFeatures enum to indicate what features are enabled:
+When you create ScriptRunningMachine, you may pass the CoreFeatures enum to indicate what features are enabled. For enable the Standard Features you can:
 
     ScriptRunningMachine srm = new ScriptRunningMachine(CoreFeatures.StandardFeatures)
 
