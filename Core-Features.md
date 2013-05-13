@@ -13,7 +13,7 @@ or if you want to enable all features:
 In same case, you may provide a way to allow your customer to use or edit script, you may need to disable the alert internal function, then you can:
 
     CoreFeatures features = CoreFeatures.StandardFeatures & ~(CoreFeatures.Alert);
-    ScriptRunningMachine srm = new ScriptRunningMachine(cuttedFeatures);
+    ScriptRunningMachine srm = new ScriptRunningMachine(features);
 
 ### Feature List
 
