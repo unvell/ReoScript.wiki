@@ -77,7 +77,7 @@ It same as the following code:
 
     script.start = function() {
         console.log('start!');
-    }
+    };
 
 Call this global function:
 
@@ -91,7 +91,7 @@ Or call it using following syntax:
 
 GlobalObject can be accessed directly from .Net program using the following methods:
 
- * srm.SetGlobalVariable(string key, object obj)
+ * srm.SetGlobalVariable(string key, object object)
  * srm.GetGlobalVariable(string key)
  * srm.RemoveGlobalVariable(string key)
  * srm[string key] = object;
@@ -124,7 +124,7 @@ For define a function in .Net program and use it in script, you may use [NativeF
       return null;
     });
 
-Now call this function in script:
+Then call this function in script:
 
     exec("notepad.exe");
 
