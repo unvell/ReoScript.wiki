@@ -8,10 +8,10 @@ ReoScript is a powerful JavaScript-like script language interpreter implemented 
 ## Features
 
 - Fully JavaScript statements and operators implement
-- JSON and Array literals
+- [JSON](wiki/JSON) and Array literals
 - Fully prototype chain mechanism
 - [Lambda Expression](wiki/Lambda-Expression)
-- Enhanced Array Enumerator and Collection Operations
+- [Enhanced Array Enumerator](wiki/Lambda-Expression) and Collection Operations
 - Enhanced Async-calling with arguments passing
 - Data exchange with .Net CLR
 - [Property Extension](http://www.unvell.com/ReoScript/topics/GetterAndSetter.aspx) and [Function Extension](http://www.unvell.com/ReoScript/topics/NativeFunctionValue.aspx)
