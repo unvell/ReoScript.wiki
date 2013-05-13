@@ -1,4 +1,4 @@
-The following softwares may be included in this software:
+The following software may be included in this software:
 
 ### ANTLR 3  
 
