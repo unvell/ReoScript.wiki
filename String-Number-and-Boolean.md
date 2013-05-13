@@ -7,6 +7,7 @@ One is string and another one is object, that can be verified by _typeof_ keywor
 
     var str = String(10);
     var str2 = new String(10);
+    
     debug.assert( typeof str == 'string' );        // str is string
     debug.assert( typeof str2 == 'object' );       // str2 is object
 
