@@ -1,0 +1,38 @@
+ObjectValue is a class to implement the type of object in ReoScript. ObjectValue has a property list with key/value pairs.
+
+When an object created in script, the ScriptRunningMachine will create an ObjectValue instance in C#.
+
+Script:
+    var obj = new Object();
+
+C#:
+    ObjectValue obj = new ObjectValue();
+
+### Using object in script
+
+    var apple = new Object();
+
+Set or get property value:
+
+    apple.color = 'red';  // set
+    var a = apple.color;  // get
+
+Or create object with standard JavaScript/ECMAScript object literal syntax:
+
+    var apple = { name: 'apple', color: 'red' };
+
+### Use object in .Net program
+
+    ScriptRunningMachine srm = new ScriptRunningMachine();
+    ObjectValue obj = srm.CreateNewObject();
+    obj["name"] = "apple";
+    obj["color"] = "red";
+    srm["apple"] = obj;
+
+Run script to output property of object:
+
+    srm.Run(" alert(apple.color); ");   // result is red
+
+The result is:
+
+    ![ObjectValue](http://www.unvell.com/ReoScript/images/topic_objectvalue.png)
