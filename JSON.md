@@ -15,7 +15,7 @@ Convert string to object using _eval_ function:
     var str = "{name:'apple',color:'red',amount:3}";
     var obj = eval("(" + str + ")");
 
-Or, use _JSON.parse_ to parse JSON string. _JSON.parse_ is more safer than _eval_:
+Or use _JSON.parse_ to parse JSON string. _JSON.parse_ supported by ReoScript internal function(using ANTLR) runs in very low level, it is more faster and safer than _eval_:
 
     var str = "{name:'apple',color:'red',amount:3}";
     var obj = JSON.parse(str);
@@ -37,3 +37,20 @@ You may also provide the _handler_ lambda to process what kind of result you wan
     var obj = { name: 'apple', color: 'red', amount: 3 };
     var str = JSON.stringify(obj, (key, value) => (key == 'amount' ? String(value) : value));
     
+## ReoScript Extension
+
+### Convert .Net object to string
+
+DotNetObject is a .Net class defined in C#:
+
+    class DotNetObject
+    {
+    }
+
+Add instance of this class into ReoScript context:
+
+    srm.Set('
+
+    var obj = new DotNetObject();
+    var str = JSON.stringify(obj);
+
