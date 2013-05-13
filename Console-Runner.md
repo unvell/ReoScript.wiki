@@ -25,6 +25,6 @@ If you build ReoScript with Release configuration. The last folder should be 'Re
 3. The 'Hello World!' should be printed in console:
 
     C:\> ReoScript.exe Sample.rs
-   Hello World!
+    Hello World!
 
-   C:\>
+    C:\>
