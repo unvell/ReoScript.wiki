@@ -6,7 +6,7 @@ Create object using JSON literal in ReoScript:
                 color: 'red',
                 amount: 3 };
 
-Access properties of obj:
+Access properties of _obj_:
 
     console.log(obj.name + ": " + obj.color);
 
