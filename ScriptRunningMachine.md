@@ -14,6 +14,34 @@ ScriptRunningMachine will be created with default Standard Features. If you want
 
 For more details about CoreFeatures Specification, [see here](CoreFeatures).
 
-### Run script
+### Run Script
+
+ScriptRunningMachine provides two types of method to run script:
 
 #### Load
+
+* void Load(string filepath)
+* void Load(Uri uri)
+* void Load(Stream stream)
+
+#### Run
+
+* object Run(string script)
+* object Run(FileInfo fileInfo)
+
+_Load_ method used to load script library, run script without returned finally result.
+_Run_ method usually used to run a piece of code of script, invoking function of script with a returned value.
+
+#### Run script from string
+
+    srm.Run(" alert('hello world!') ");
+
+#### Run script from file
+
+    srm.Load("C:\folder\Script.rs");
+
+### Calculate Expression
+
+Expression different with Statements, [see here](Expression-Statements] to learn what is ReoScript Expression.
+
+
