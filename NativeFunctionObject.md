@@ -58,3 +58,7 @@ Add object into [ScriptRunningMachine](ScriptRunningMachine):
 #### Using Method in Script
 
     obj.sayHello();
+
+The following text will be printed out:
+
+    Hello World!
