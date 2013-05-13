@@ -35,13 +35,13 @@ All Core Features will be supported if script executed from Console Runner. See 
 
 ### Runner Parameters 
 
-**-debug** : Enable debug support.
+* **-debug** : Enable debug support.
 
-There is a object name 'debug' will be added into SRM. The debug object provides the following methods:
+    There is a object name 'debug' will be added into SRM. The debug object provides the following methods:
 
-* debug.assert(boolean)
-* debug.assert(result, expect)
-* debug.Stopwatch
+    * debug.assert(boolean)
+    * debug.assert(result, expect)
+    * debug.Stopwatch
 
 * **-exec** : Run given script
 
