@@ -25,6 +25,14 @@ _JSON.parse_ supports to use a _handler_ lambda to process every values:
     var str = "{name:'apple',color:'red',amount:3}";
     var obj = JSON.parse(str, (key, value) => value);
 
+The _obj_ is:
+
+    {
+      name: 'apple', 
+      color: 'red',
+      amount: 3
+    }
+
 ### Convert object to string
 
 Convert object to string by _JSON.stringify_ method:
@@ -53,4 +61,3 @@ Add instance of this class into ReoScript context:
 
     var obj = new DotNetObject();
     var str = JSON.stringify(obj);
-
