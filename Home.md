@@ -47,7 +47,7 @@ There is also command shell script runner available since v1.2.
 
 ### Development Documents
 
-* [How to use ReoScript to execute JavaScript in .Net Program](How-to:-use-ReoScript-in-dotNet-Program)
+* [How to use ReoScript to execute JavaScript in .Net Program](How-to:-use-ReoScript-to-run-JavaScript)
 
 More documents at [ReoScript website](http://www.unvell.com/ReoScript/topics). 
 
