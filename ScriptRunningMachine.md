@@ -29,8 +29,9 @@ ScriptRunningMachine provides two types of method to run script:
 * object Run(string script)
 * object Run(FileInfo fileInfo)
 
-_Load_ method used to load script library, run script without returned finally result.
-_Run_ method usually used to run a piece of code of script, invoking function of script with a returned value.
+_Load_ method used to load script library, run script without return final result.
+
+_Run_ method usually used to run a piece of code of script, such as invoking function of script and retrieving return value.
 
 #### Run script from string
 
@@ -42,6 +43,6 @@ _Run_ method usually used to run a piece of code of script, invoking function of
 
 ### Calculate Expression
 
-Expression different with Statements, [see here](Expression-Statements] to learn what is ReoScript Expression.
+Expression differents with Statements, [see here](Expression-Statements] to learn what is ReoScript Expression.
 
 
