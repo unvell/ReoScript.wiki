@@ -11,20 +11,20 @@ If you build ReoScript with Release configuration. The last folder should be 'Re
 ### Prepare Script File
 
 1. Open Notepad, write following code and save as file named "Sample.rs":
-`
-    function hello() {
-      console.log('Hello World!');
-    }
+
+        function hello() {
+          console.log('Hello World!');
+        }
    
-    hello();
-`
+        hello();
+
 2. In command prompt, execute following command:
 
-    `C:\> ReoScript.exe Sample.rs`
+        C:\> ReoScript.exe Sample.rs
 
 3. The 'Hello World!' should be printed in console:
 
-    C:\> ReoScript.exe Sample.rs
-    Hello World!
+        C:\> ReoScript.exe Sample.rs
+        Hello World!
 
-    C:\>
+        C:\>
