@@ -35,7 +35,7 @@ All Core Features will be supported if script executed from Console Runner. See 
 
 ### Runner Parameters 
 
-* **-debug**: Enable debug support.
+* **-debug**: Enable debug support
 
     There is a object name 'debug' will be added into SRM. The debug object provides the following methods:
 
