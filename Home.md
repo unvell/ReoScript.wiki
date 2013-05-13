@@ -38,7 +38,7 @@ There is also command shell program available since v1.2.
 
 3. Create ScriptRunningMachine and run script
     
-        ScriptRunningMachine srm = new ScriptRunningMachine();
+        [ScriptRunningMachine] srm = new ScriptRunningMachine();
         srm.Run("alert('hello world!');");
 
     (Semicolons at end of line in ReoScript are required)
