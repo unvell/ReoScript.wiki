@@ -35,4 +35,4 @@ Run script to output property of object:
 
 The result is:
 
-    ![ObjectValue](http://www.unvell.com/ReoScript/images/topic_objectvalue.png)
+![ObjectValue](http://www.unvell.com/ReoScript/images/topic_objectvalue.png)
