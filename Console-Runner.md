@@ -8,7 +8,7 @@ Download ReoScript binary library or build source file. Console runner could be 
 
 If you build ReoScript with Release configuration. The last folder should be 'Release'.
 
-### Prepare Script File
+### Getting Started
 
 1. Open Notepad, write following code and save as file named "Sample.rs":
 
