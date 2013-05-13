@@ -1,14 +1,15 @@
 v1.2 (Coming soon)
  - New: [Error handling supported](Error Handling) (Error object and try/catch/finally/throw)
- - New: Add 'Boolean' internal function
+ - New: Add '[Boolean](String-Number-and-Boolean)' internal function
  - New: Add 'instanceof' keyword, check whether object is instance of a constructor function
  - New: Add '===' and '!==' operators (strict compared by C# Runtime)
  - New: Add Array constructor to support elements
  - New: Add Array method 'indexOf' to prototype
- - New: Add Array Extension Library (Linq-like feature available with CoreFeatures.FullFeatures)
+ - New: Add [Array Extension Library](Lambda-Expression) (Linq-like feature available with CoreFeatures.FullFeatures)
  - New: Add String 'split' and 'substr' method to prototype
  - New: Add String 'toLowerCase' and 'toUpperCase' method to prototype
  - New: Add Function 'call' method to prototype
+ - New: Add [JSON object support](JSON) (both 'parse' and 'stringify')
  - New: '__stdin__' and '__stdinln__' supported (console.read and console.readLine)
  - New: run in console ReoScript.exe is available
  - Changed: change 'typeof' keyword to return lower typename
