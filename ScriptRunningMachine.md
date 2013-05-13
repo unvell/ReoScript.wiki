@@ -1,8 +1,6 @@
-ScriptRunningMachine is the main class of ReoScript to run script in .Net program. 
+ScriptRunningMachine (something called SRM) is the main class of ReoScript to run script in .Net program. 
 
-## Using ScriptRunningMachine
-
-### Create
+## Prepare ScriptRunningMachine
 
 Create ScriptRunningMachine using default constructor:
 
@@ -14,17 +12,17 @@ ScriptRunningMachine will be created with default Standard Features. If you want
 
 For more details about CoreFeatures Specification, [see here](CoreFeatures).
 
-### Run Script
+## Using ScriptRunningMachine to Run Script
 
 ScriptRunningMachine provides two types of method to run script:
 
-#### Load
+### Load
 
 * void Load(string filepath)
 * void Load(Uri uri)
 * void Load(Stream stream)
 
-#### Run
+### Run
 
 * object Run(string script)
 * object Run(FileInfo fileInfo)
@@ -33,16 +31,70 @@ _Load_ method used to load script library, run script without return final resul
 
 _Run_ method usually used to run a piece of code of script, such as invoking function of script and retrieving return value.
 
-#### Run script from string
+### Run script from string
 
     srm.Run(" alert('hello world!') ");
 
-#### Run script from file
+### Run script from file
 
     srm.Load("C:\folder\Script.rs");
 
 ### Calculate Expression
 
-Expression differents with Statements, [see here](Expression-Statements] to learn what is ReoScript Expression.
+You may use _srm.CalcExpression_ to calculate an expression and get its result. (See [Language Specification](Language-Specification) see details about ReoScript Expression)
 
+    object result = srm.CalcExpression("2 * (3 + 4)");
+
+The result is:
+
+    14
+
+## Integrated with .Net program
+
+### Understand GlobalObject
+
+There is a invisibility object existed in script context, see code below:
+
+    a = 10;    // assume "_a_" does not exist
+
+If we use the following code to view the value of "_a_" in JavaScript:
+
+    console.log(window.a);
+
+The '10' will be printed in console:
+
+    10
+
+In fact, "_a_" was be defined as property existed in global object called _window_. In ReoScript, there is also global object but called _script_:
+
+    debug.assert( a === script.a );
+
+When the code of script running in most outer scope (not called inner function), all variables will be defined as property of global object even the function define:
+
+    function start() {
+        console.log('start!');
+    }
+
+It same as the following code:
+
+    script.start = function() {
+        console.log('start!');
+    }
+
+Call this global function:
+
+    start();
+
+Or call it using following syntax:
+
+    script.start();
+
+### Modify Global Object in .Net program
+
+Global object can be accessed directly from .Net program using the following methods:
+
+ * srm.SetGlobalVariable(string key, object obj)
+ * srm.GetGlobalVariable(string key)
+ * srm.RemoveGlobalVariable(string key)
+ * srm[string key] = object;
 
