@@ -11,7 +11,7 @@ where
     * owner - function owner
     * args - arguments
 
-### Add function .Net program
+### Add function in .Net program
 
 An example to make ReoScript can start a windows process up with given exec-file path:
 
@@ -50,3 +50,13 @@ The Windows Notepad should be started up.
       Console.WriteLine(Convert.ToString(args[0]));
       return null;
     });
+
+#### Add Object into script
+
+Add object into [ScriptRunningMachine](ScriptRunningMachine):
+
+    srm["obj"] = obj;
+
+#### Using Method in Script
+
+    obj.sayHello();
