@@ -37,23 +37,23 @@ All Core Features will be supported if script executed from Console Runner. See 
 
 **-debug** : Enable debug support.
 
-    There is a object name 'debug' will be added into SRM. The debug object provides the following methods:
+There is a object name 'debug' will be added into SRM. The debug object provides the following methods:
 
-    * debug.assert(boolean)
-    * debug.assert(result, expect)
-    * debug.Stopwatch
+* debug.assert(boolean)
+* debug.assert(result, expect)
+* debug.Stopwatch
 
 **-exec** : Run given script
 
-    Sample.rs:
+Sample.rs:
 
-        function hello() {
-          console.log('Hello World!');
-        }
+    function hello() {
+      console.log('Hello World!');
+    }
 
-    Execute runner with -exec argument:
+Execute runner with -exec argument:
 
-        C:\> ReoScript.exe Sample.rs -exec "hello();"
-        Hello World!
+    C:\> ReoScript.exe Sample.rs -exec "hello();"
+    Hello World!
 
-        C:\> 
+    C:\> 
