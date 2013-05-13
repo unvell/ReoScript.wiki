@@ -4,7 +4,8 @@ When an object created in script, the ScriptRunningMachine will create an Object
 
 Script:
 
-    var obj = new Object();
+    var obj = new Object();    // using Object constructor
+    var obj = {};              // using JSON literal
 
 C#:
 
