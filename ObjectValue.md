@@ -3,9 +3,11 @@ ObjectValue is a class to implement the type of object in ReoScript. ObjectValue
 When an object created in script, the ScriptRunningMachine will create an ObjectValue instance in C#.
 
 Script:
+
     var obj = new Object();
 
 C#:
+
     ObjectValue obj = new ObjectValue();
 
 ### Using object in script
@@ -38,3 +40,7 @@ Run script to output property of object:
 The result is:
 
 ![ObjectValue](http://www.unvell.com/ReoScript/images/topic_objectvalue.png)
+
+### Add method into object in .Net program
+
+To add method into object in .Net program, see more details about [NativeFunctionObject](NativeFunctionObject).
