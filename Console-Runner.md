@@ -28,3 +28,7 @@ If you build ReoScript with Release configuration. The last folder should be 'Re
         Hello World!
 
         C:\>
+
+### Core Feature Library
+
+All Core Features will be supported by Console Runner. See more about [Core Feature](Core-Feature).
