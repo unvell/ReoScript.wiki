@@ -35,7 +35,7 @@ All Core Features will be supported if script executed from Console Runner. See 
 
 ### Runner Parameters 
 
-* **-debug** : Enable debug support.
+* **-debug**: Enable debug support.
 
     There is a object name 'debug' will be added into SRM. The debug object provides the following methods:
 
@@ -43,7 +43,7 @@ All Core Features will be supported if script executed from Console Runner. See 
     * debug.assert(result, expect)
     * debug.Stopwatch
 
-* **-exec** : Run given script
+* **-exec**: Run given script
 
     Sample.rs:
 
