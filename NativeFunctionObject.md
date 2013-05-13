@@ -11,6 +11,8 @@ where
     * owner - function owner
     * args - arguments
 
+### Add function .Net program
+
 An example to make ReoScript can start a windows process up with given exec-file path:
 
     ScriptRunningMachine srm = new ScriptRunningMachine();
@@ -32,3 +34,19 @@ Then call this function in script:
     srm.Run(" exec('notepad.exe'); ");
 
 The Windows Notepad should be started up.
+
+### Add method into an object in .Net program
+
+#### Create object in .Net program
+
+    ObjectValue obj = new ObjectValue();
+
+#### Add Method
+
+    obj["sayHello"] = new NativeFunctionObject("sayHello", (ctx, owner, args) =>
+    {
+      if (args.Length < 0) return null;
+
+      Console.WriteLine(Convert.ToString(args[0]));
+      return null;
+    });
