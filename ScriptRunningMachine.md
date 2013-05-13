@@ -13,3 +13,7 @@ ScriptRunningMachine will be created with default Standard Features. If you want
     ScriptRunningMachine srm = new ScriptRunningMachine(CoreFeatures.FullFeatures);
 
 For more details about CoreFeatures Specification, [see here](CoreFeatures).
+
+### Run script
+
+#### Load
