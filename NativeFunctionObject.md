@@ -17,6 +17,8 @@ An example to make ReoScript can start a windows process up with given exec-file
 
     ScriptRunningMachine srm = new ScriptRunningMachine();
 
+See more details about [ScriptRunningMachine](ScriptRunningMachine).
+
     srm.SetGlobalVariable("exec", new NativeFunctionObject("exec", 
       (ctx, owner, args) =>
       {
@@ -40,6 +42,8 @@ The Windows Notepad should be started up.
 #### Create object in .Net program
 
     ObjectValue obj = new ObjectValue();
+
+Learn more about [ObjectValue](ObjectValue).
 
 #### Add Method
 
