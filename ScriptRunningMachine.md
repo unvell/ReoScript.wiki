@@ -55,7 +55,7 @@ There is a invisibility object existed in script context, see code below:
 
     a = 10;    // assume a does not exist
 
-If we use the following code to view the value of "_a_" in JavaScript:
+If we use the following code to view the value of "a" in JavaScript:
 
     console.log(window.a);
 
@@ -63,7 +63,7 @@ The '10' will be printed in console:
 
     10
 
-In fact, "_a_" was be defined as property existed in global object called _window_. In ReoScript, there is also global object but called _script_:
+In fact, "a" was be defined as property existed in global object called _window_. In ReoScript, there is also global object but called _script_:
 
     debug.assert( a === script.a );
 
