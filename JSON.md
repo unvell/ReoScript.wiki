@@ -1,4 +1,4 @@
-## Object
+## JavaScript Object
 
 Create object using JSON literal:
 
