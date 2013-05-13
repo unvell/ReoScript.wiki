@@ -20,7 +20,7 @@ If you build ReoScript with Release configuration. The last folder should be 'Re
 
 2. In command prompt, execute following command:
 
-    C:\> ReoScript.exe Sample.rs
+    `C:\> ReoScript.exe Sample.rs`
 
 3. The 'Hello World!' should be printed in console:
 
