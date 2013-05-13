@@ -1,19 +1,29 @@
-Core Features is an Enum in ReoScript to indicates what built-in features could be provided by ReoScript Runtime for script executing.
+Core Features is an Enum to indicate what built-in features could be provided by ReoScript run-time for script executing.
 
-### Specify Core Features
+### Change Core Features
 
-When you create ScriptRunningMachine, you may pass the CoreFeatures enum to indicate what features are enabled. By default ReoScript provides for script the Standard Features what same as:
+When you create ScriptRunningMachine, you may pass the CoreFeatures enum to indicate what features are enabled. By default ReoScript provides Standard Features what same as:
 
     ScriptRunningMachine srm = new ScriptRunningMachine(CoreFeatures.StandardFeatures);
 
-or if you want to enable all features:
+Or if you want to enable all features:
 
     ScriptRunningMachine srm = new ScriptRunningMachine(CoreFeatures.FullFeatures);
 
-In same case, you may allow your customer to use or edit script directly, but you don't want to customer to use _alert_ internal function, then you can:
+In same case, you may want to allow your customer to use or edit script, but you don't want customer could use _alert_ internal function, then you can:
 
     CoreFeatures features = CoreFeatures.StandardFeatures & ~(CoreFeatures.Alert);
     ScriptRunningMachine srm = new ScriptRunningMachine(features);
+
+Now the built-in _alert_ function will not be provided. If the following script be executed...
+
+    srm.Run("alert('hello');");
+
+There is a run-time exception caused.
+
+    Function is not defined: alert
+
+In fact, even not change CoreFeatures there is another way to disable _alert_ function.
 
 ### Feature List
 
