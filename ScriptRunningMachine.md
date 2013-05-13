@@ -39,7 +39,7 @@ _Load_ method used to load script library, run script without return final resul
 
 ### Calculate Expression
 
-You may use _srm.CalcExpression_ to calculate an expression and get its result. (See [Language Specification](Language-Specification) see details about ReoScript Expression)
+You may use _srm.CalcExpression_ to calculate an expression and get its result. (See [Language Specification](Language-Specification) to learn more about ReoScript Expression)
 
     object result = srm.CalcExpression("2 * (3 + 4)");
 
