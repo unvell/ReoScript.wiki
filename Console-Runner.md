@@ -45,15 +45,16 @@ All Core Features will be supported if script executed from Console Runner. See 
 
 * **-exec** : Run given script
 
-Sample.rs:
+    Sample.rs:
 
-    function hello() {
-      console.log('Hello World!');
-    }
+        function hello() {
+          console.log('Hello World!');
+        }
 
-Execute runner with -exec argument:
+    Execute runner with -exec argument:
 
-    C:\> ReoScript.exe Sample.rs -exec "hello();"
-    Hello World!
-
-    C:\> 
+        C:\> ReoScript.exe Sample.rs -exec "hello();"
+        Hello World!
+        
+        C:\> 
+        
