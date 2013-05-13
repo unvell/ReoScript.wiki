@@ -31,7 +31,7 @@ _Load_ method used to load script library, run script without return final resul
 
 ### Run script from string
 
-    srm.Run(" alert('hello world!') ");
+    srm.Run("alert('hello world!');");
 
 ### Run script from file
 
@@ -39,7 +39,7 @@ _Load_ method used to load script library, run script without return final resul
 
 ### Calculate Expression
 
-You may use _srm.CalcExpression_ to calculate an expression and get its result. (See [Language Specification](Language-Specification) to learn more about ReoScript Expression)
+You may use _srm.CalcExpression_ to calculate an expression and get its result. (See [Language Specification](Language-Specification) to learn about ReoScript Expression)
 
     object result = srm.CalcExpression("2 * (3 + 4)");
 
@@ -53,7 +53,7 @@ The result is:
 
 There is a invisibility object existed in script context, see code below:
 
-    a = 10;    // assume "_a_" does not exist
+    a = 10;    // assume a does not exist
 
 If we use the following code to view the value of "_a_" in JavaScript:
 
