@@ -25,7 +25,9 @@ ReoScript provides a simple script Editor it can be used to write and execute sc
 
 There is also command shell script runner available since v1.2.
 
-## Hello World!
+## Getting Started
+
+### Hello World!
 
 1. Download or build the following DLLs, add they into reference list of target project
 
@@ -43,11 +45,10 @@ There is also command shell script runner available since v1.2.
 
     (Semicolons at end of line in ReoScript are required)
 
-## Getting Started
+
+### Development Documents
 
 * [How to use ReoScript to execute JavaScript in .Net Program](How-to-use-ReoScript-in-dotNet-Program)
-
-## Development Documents
 
 More documents at [ReoScript website](http://www.unvell.com/ReoScript/topics). 
 
@@ -69,4 +70,3 @@ GNU Lesser General Public License (LGPLv3).
 Jing, Lu (lujing@unvell.com) 
 
 Copyright(c) 2012-2013 unvell, All Rights Reserved.
-
