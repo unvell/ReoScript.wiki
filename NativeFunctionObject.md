@@ -8,7 +8,7 @@ where
  * name - name of function
  * body - native function body
     * ctx - runtime context
-    * owner - function owner
+    * owner - function owner (_this_ keyword)
     * args - arguments
 
 ### Add function in .Net program
