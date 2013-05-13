@@ -1,4 +1,4 @@
-ScriptRunningMachine (something called SRM) is the main class of ReoScript to run script in .Net program. 
+ScriptRunningMachine (sometimes called SRM) is the main class of ReoScript to run script in .Net program. 
 
 ## Prepare ScriptRunningMachine
 
