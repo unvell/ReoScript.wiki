@@ -40,11 +40,19 @@ Convert object to string by _JSON.stringify_ method:
     var obj = { name: 'apple', color: 'red', amount: 3 };
     var str = JSON.stringify(obj);
 
+The _str_ will be:
+
+    {name:"apple",color:"red",amount:3}
+
 You may also provide the _handler_ lambda to process what kind of result you want to be converted from a value:
 
     var obj = { name: 'apple', color: 'red', amount: 3 };
     var str = JSON.stringify(obj, (key, value) => (key == 'amount' ? String(value) : value));
     
+The _str_ will be:
+
+    {name:"apple",color:"red",amount:"3"}
+
 ## ReoScript Extension
 
 ### Convert .Net object to string
