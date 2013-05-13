@@ -2,7 +2,7 @@ CoreFeatures is an Enum to indicate what built-in features could be provided by 
 
 ### Change CoreFeatures
 
-When you create ScriptRunningMachine, you may pass the CoreFeatures enum to indicate what features are enabled. By default ReoScript provides Standard Features what same as:
+When you create [ScriptRunningMachine](ScriptRunningMachine), you may pass the CoreFeatures enum to indicate what features are enabled. By default ReoScript provides Standard Features what same as:
 
     ScriptRunningMachine srm = new ScriptRunningMachine(CoreFeatures.StandardFeatures);
 
@@ -35,7 +35,7 @@ The following built-in features are available to provide for script executing, t
     * JSON: _JSON_ internal object
 
 * ExtendedFeatures
-    * Linq-Like Array Extension Library
+    * ArrayExtension: Linq-like Array Operations Library
 
 * FullFeatures
     * StandardFeatures
