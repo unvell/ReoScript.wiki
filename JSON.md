@@ -4,7 +4,7 @@ Create object using JSON literal:
 
     var obj = { name: 'apple', 
                 color: 'red',
-                amount: 3, };
+                amount: 3 };
 
 ## JSON
 
