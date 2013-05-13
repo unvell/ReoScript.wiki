@@ -15,11 +15,11 @@ In same case, you may want to allow your customer to use or edit script, but you
     CoreFeatures features = CoreFeatures.StandardFeatures & ~(CoreFeatures.Alert);
     ScriptRunningMachine srm = new ScriptRunningMachine(features);
 
-Now the built-in _alert_ function will not be provided. If the following script be executed...
+Now the built-in _alert_ function will not be provided. When the following script be executed...
 
     srm.Run("alert('hello');");
 
-There is a run-time exception caused.
+A run-time exception will be caused.
 
     Function is not defined: alert
 
