@@ -67,7 +67,7 @@ In fact, "a" was be defined as property existed in global object called _window_
 
     debug.assert( a === script.a );
 
-When the code of script running in most outer scope (not called inner function), all variables will be defined as property of global object even the function define:
+When the code of script running in most outer scope (not called in function), all variables will be defined as property of global object even the function define:
 
     function start() {
         console.log('start!');
