@@ -87,12 +87,45 @@ Or call it using following syntax:
 
     script.start();
 
-### Modify Global Object in .Net program
+### Modify GlobalObject in .Net program
 
-Global object can be accessed directly from .Net program using the following methods:
+GlobalObject can be accessed directly from .Net program using the following methods:
 
  * srm.SetGlobalVariable(string key, object obj)
  * srm.GetGlobalVariable(string key)
  * srm.RemoveGlobalVariable(string key)
  * srm[string key] = object;
 
+#### Add variable into GlobalObject
+
+Modify SRM in .Net program:
+
+    srm["k"] = 10;
+
+Then use this variable in ReoScript:
+
+    console.log(k);
+
+The result is:
+
+    10
+
+#### Add function into GlobalObject
+
+For define a function in .Net program and use it in script, you may use [NativeFunctionObject](NativeFunctionObject) class. 
+
+    srm["exec"] = new NativeFunctionObject("exec", (ctx, owner, args) =>
+    {
+      if (args.Length <= 0) return null;
+
+      string exeName = Convert.ToString(args[0]);
+      System.Diagnostics.Process.Start(exeName);
+
+      return null;
+    });
+
+Now call this function in script:
+
+    exec("notepad.exe");
+
+The Windows Notepad should be started up.
