@@ -22,7 +22,7 @@ ReoScript is not completely compliant to JavaScript/ECMAScript standard, it has 
 
 ReoScript provides a simple script Editor it can be used to write and execute script directly. The Editor can also be included in application and provided to end-user.
 
-There is also command shell script runner available since v1.2.
+There is also command shell [script runner](Console-Runner) available since v1.2.
 
 ## Getting Started
 
