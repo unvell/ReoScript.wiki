@@ -7,9 +7,9 @@ Constructor of NativeFunctionObject:
 where
  * name - name of function
  * body - native function body
-    * ctx - runtime context
-    * owner - function owner (this keyword)
-    * args - arguments
+    * ctx - run-time context
+    * owner - owner of this function (this keyword)
+    * args - argument list (object[])
 
 ### Add function in .Net program
 
