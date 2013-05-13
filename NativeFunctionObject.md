@@ -55,7 +55,7 @@ Add object into [ScriptRunningMachine](ScriptRunningMachine):
 
     srm["obj"] = obj;
 
-#### Using Method in Script
+#### Using Method in script
 
     obj.sayHello();
 
