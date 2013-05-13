@@ -1,7 +1,7 @@
 The internal function String, Number and Boolean are the wrapper object constructors of primitive data.
 
     String(...)        // convert anything to string
-    new String(...)    // create a wrapper object of given data
+    new String(...)    // construct a wrapper object of string
 
 One is string and another one is object, that can be verified by _typeof_ keyword:
 
