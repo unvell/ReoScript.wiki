@@ -31,7 +31,8 @@ Statement is language control syntax, commonly it indicates that what the code s
 * break, continue, return
 * try catch finally
 
-    
+e.g.
+
     if (1 + 1 == 2) a = 3;
     
 ### Expression Statement
