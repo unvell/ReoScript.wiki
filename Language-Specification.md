@@ -4,6 +4,7 @@ A brief of Language Specification of ReoScript.
 
 - Expression
 - Statement
+- Expression Statement
 - Block
 
 ### Expression
@@ -18,6 +19,8 @@ Expression can be nested within '(' and ')':
 
     func() * (1 + 2)
 
+**Expression** could not be executed directly, it should be contained by **Expression Statement** or **Statement**.
+
 ### Statement
 
 Statement are language logic control, commonly means that what code should be executed in what case. ReoScript now support the following statements:
@@ -27,13 +30,17 @@ Statement are language logic control, commonly means that what code should be ex
 - switch
 - try catch finally
 
-Statement should end with semicolon:
+### Expression Statement
+
+
+
+**Expression Statement** should end with semicolon:
 
     if (1 + 1 == 2) a = 3;
 
 ### Block
 
-Many statements grouped in a block within '{' and '}':
+**Statement** and **Expression Statement** grouped in one scope within '{' and '}' called **Blcok**:
 
     {
         a = func() * (1 + 2);
