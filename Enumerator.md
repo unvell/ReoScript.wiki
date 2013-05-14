@@ -46,8 +46,26 @@ String can also be iterated on every characters.
       public override IEnumerator GetEnumerator()
       {
         for (int i = 0; i < String.Length; i++)
-	{
+        {
 	  yield return String[i];
         }
       }
     }
+
+Now _StringObject_ supported to iterate using **for...in** syntax:
+
+    var a = 'welcome';
+    
+    for(c in a) {
+      console.log(c);
+    }
+
+The result is:
+
+    w
+    e
+    l
+    c
+    o
+    m
+    e
