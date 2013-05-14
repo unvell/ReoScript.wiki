@@ -70,7 +70,7 @@ The result is:
 
 - Primitive type (null, number, boolean, string)
 - Object Value
-- .Net Objects (available with AccessDirect)
+- .Net Objects (available with DirectAccess)
 
 ### Primitive type
 
@@ -88,6 +88,3 @@ ReoScript uses standard ECMAScript/JavaScript data types and wrapper objects.
 
 See more details about [wrapper object](String-Number-and-Boolean).
 
-## Language Control
-
-### if else
