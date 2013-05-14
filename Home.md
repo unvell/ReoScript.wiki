@@ -54,11 +54,9 @@ There is also command shell [script runner](wiki/Console-Runner) available since
 
 #### Documents
 
-* [Language Specification](Language-Specification)
-* Integrated with .Net program
+* [Language Specification](wiki/Language-Specification)
+* [Integrated with .Net program](wiki/Integrated-with-.Net-program)
  
-More documents at [ReoScript website](http://www.unvell.com/ReoScript/topics). 
-
 ## Change Log
 
 Here is [Change Log](wiki/Change Log).
