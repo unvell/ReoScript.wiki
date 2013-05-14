@@ -33,7 +33,7 @@ See more details about [ScriptRunningMachine](ScriptRunningMachine).
 
 Then call this function in script:
 
-    srm.Run(" exec('notepad.exe'); ");
+    exec('notepad.exe');
 
 The Windows Notepad should be started up.
 
