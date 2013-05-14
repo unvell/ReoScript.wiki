@@ -25,14 +25,14 @@ Expression can be nested within '(' and ')':
 
 Statement is language control syntax, commonly it indicates that what the code should be executed in what cases. The following statements are available in ReoScript:
 
-- if else
-- for, while
-- switch
-- break, continue, return
-- try catch finally
-
+* if else
+* for, while
+* switch
+* break, continue, return
+* try catch finally
+    
     if (1 + 1 == 2) a = 3;
-
+    
 ### Expression Statement
 
 **Expression Statement** contains an assignment statement, unary expression and etc. Usually that means an expression it could finish a whole operation without other descriptions. **Expression Statement** should end with semicolon:
