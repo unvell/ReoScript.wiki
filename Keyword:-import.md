@@ -1,76 +1,50 @@
-The _import_ keyword is ReoScript own syntax there is no support in ECMAScript/JavaScript. The following features are provided by _import_ keyword:
+The _import_ keyword is ReoScript own syntax to import external source such as .Net class or other script files. It may not be supported in standard ECMAScript/JavaScript or others interpreter. Currently the _import_ keyword functions on following features:
 
 1. Import other script file into current script context
 2. Import .Net class and use it in script
 3. Import .Net namespace and use the all of classes from the namespace
 
-### Import other script file
+### Import other script files
 
 In HTML and JavaScript, we can use the `<script/>` to import a JavaScript file.
 
     <script language="JavaScript" src="js/common.js"/>
 
-ReoScript could runs with plain script and there is no one file like HTML could be used to merge more script file into one file, any script file be firstly executed could use _import_ keyword to import another one script file:
+ReoScript can be executed with plain script and no other files like HTML needed to merge more script file into one file. Any script file firstly to be executed could uses _import_ keyword to import others script file:
+
+common.js:
+
+    function hash_password(pwd) {
+      return hash(pwd);
+    }
+
+main.js:
 
     import common.js;
 
     function login(usr, pwd) {
-      var hashedPwd = hash_password(pwd);
-
-      if(hashedPwd != ...) {
+      if (hash_password(pwd) != ...) {       // hash_password defined in common.js
         return false;
+      } else {
+        return true;
       }
-
-      ...
-
-      return true;
     }
 
-I mean that you may put a set of code of script into one script file and use it in other script by _import_ keyword.
+In addition, _import_ keyword will check whether a file has been already imported by file's full path. So we do not have a problem with recursive import.
 
-And, _import_ keyword will check whether the script file is already 
+#### Relative path to find file
 
+The script file with relative path could be specified when using _import_ keyword. ReoScript convert any relative path to full path with workpath of ScriptRunningMachine. (See more about workpath)
 
-CLR Type Importing
+## Import .Net class or namespace into script
 
-ReoScript supports directly accessing .Net object with DirectAcess. For creating an instance of .Net Type in script, the Type should be imported into ScriptRunningMachine.
+.Net class or namespace can be used in script directly once they be imported using _import_ keyword:
 
-Enable DirectAccess
+    // import .Net class
+    import System.Windows.Forms.Form;    // import Type
+    import System.Drawing.*;             // import Namespace
+    
+Then an instance of Form can be used as below:
 
-Set Work Mode to enable DirectAccess:
-
-srm.WorkMode |= MachineWorkMode.AllowDirectAccess;
-There are two ways to import the .Net Type into ScriptRunningMachine.
-
-Import CLR Type in .Net program
-
-To import CLR Type in .Net program, use ImportType method of ScriptRunningMachine as below:
-
-srm.ImportType(typeof(LinkLabel));
-Once the type be imported, script can create the instance of Type.
-
-srm.Run(" var link = new LinkLabel(); ")
-Knowledge: when ImportType be used to import a .Net Type, ScriptRunningMachine creates a standard JavaScript/ECMAScript constructor function which named .Net Type Name. The constructor would be registered in global object as below: 
-function LinkLabel() { }
-
-Import CLR Namespace in .Net program
-
-To import all of Type that belongs to a namespace, you can also import the namespace using ImportNamespace:
-
-srm.ImportNamespace("System.Windows.Forms");
-Enable Importing CLR Type in Script
-
-To allow .Net Type Importing in script, change the Work Mode of ScriptRunningMachine as below:
-
-srm.WorkMode |= MachineWorkMode.AllowImportTypeInScript;
-Import CLR Type and Namespace in Script
-
-Type or namespace can be imported in script using import keyword:
-
-// import type in script
-import System.Windows.Forms.Form;   // import Type
-import System.Drawing.*;            // import Namespace
-Then an instance of Form can be created as below:
-
-var f = new Form();  // create windows form
-f.show();            // show form
+    var f = new Form();    // Form is .Net class
+    f.show();              // show is .Net method of Form 
