@@ -36,6 +36,4 @@ There is a brief of what the different between ReoScript and JavaScript:
         window.hello = function() { };         // JavaScript
         script.hello = function() { };         // ReoScript
 
-3. Regular Expressions currently not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script.
-
-    See also: [How to extend function for script](How-to-extend-function-for-script)
+3. Regular Expressions currently not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
