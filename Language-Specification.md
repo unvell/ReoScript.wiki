@@ -45,12 +45,24 @@ e.g.
 
 ### Block
 
-**Statement** and **Expression Statement** grouped in one scope within '{' and '}' called **Blcok**:
+**Statement** and **Expression Statement** grouped in one scope within '{' and '}' called **Block**:
 
     {
         a = func() * (1 + 2);
         console.log(a);
     }
+
+**Note**: Same as ECMAScript/JavaScript, there is no variable scope according to block level in ReoScript.
+
+    if (true) {
+      var a = 10;
+    }
+
+    console.log(a);
+
+The result is:
+
+    10
 
 ## Data Types
 
