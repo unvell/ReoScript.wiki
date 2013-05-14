@@ -20,7 +20,7 @@ WorkMode is a property of [ScriptRunningMachine](ScriptRunningMachine) to indica
 
 * **IgnoreCLRExceptions**
 
-    Ignore all exceptions that may caused in .Net calling. If this flag is enabled the script executing will be terminated when exception is thrown. (default is enable)
+    Ignore all exceptions that may caused in .Net calling. If this mode is disabled the script executing will be terminated when exception is thrown. (default is enable)
 
 ### Change WorkMode
 
