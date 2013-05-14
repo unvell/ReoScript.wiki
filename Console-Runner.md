@@ -54,7 +54,7 @@ All Core Features will be supported if script executed from Console Runner. See 
     * debug.assert(result, expect)
     * debug.Stopwatch
 
-* **-exec**: Run given script
+* **-exec**: Run specified script
 
     Sample.rs:
 
