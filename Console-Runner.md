@@ -44,7 +44,9 @@ All Core Features will be supported if script executed from Console Runner. See 
         import "other.rs";      // import another script file
         other_func();           // dummy call function defined in other.rs
 
-    If the _workpath_ is C:\\, ReoScript will find _other.rs_ in C:\\. 
+    By default, ReoScript uses the path where ReoScript.exe was started up as default workpath. If the _workpath_ is C:\\, ReoScript will also find _other.rs_ in C:\\. However, you could explicitly change the _workpath_ to another path as below:
+
+        C:\> ReoScript.exe Sample.rs -workpath "D:\Scripts"
 
 * **-debug**: Enable debug support
 
@@ -53,6 +55,10 @@ All Core Features will be supported if script executed from Console Runner. See 
     * debug.assert(boolean)
     * debug.assert(result, expect)
     * debug.Stopwatch
+
+    For example:
+
+        C:\> ReoScript.exe Sample.rs -debug
 
 * **-exec**: Run specified script
 
