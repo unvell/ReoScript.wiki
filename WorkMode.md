@@ -1,8 +1,8 @@
 ## What is WorkMode
 
-WorkMode is a property of ScriptRunningMachine to indicate ScriptRunningMachine should works in what mode, The following mode are available:
+WorkMode is a property of ScriptRunningMachine to indicate what mode does ScriptRunningMachine works on, the following mode are available:
 
-* AllowDirectAccess
+* **AllowDirectAccess**
 
     Allows script to access .Net object directly, such as getting or setting propery value, calling methods and binding events. (default is disable, See DirectAccess)
 
