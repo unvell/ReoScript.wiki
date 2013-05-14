@@ -40,5 +40,5 @@ There is a brief of what the different between ReoScript and JavaScript:
 
 ### Run ReoScript in Windows Console
 
-You may also run a file that contains whole ReoScript in Windows Console by ReoScript Runner. It available since ReoScript v1.2. (See [ReoScript Runner](Console-Runner))
+You may also run a file that contains whole ReoScript in Windows Console by [ReoScript Runner](Console-Runner). It available since ReoScript v1.2. (See [ReoScript Runner](Console-Runner))
 
