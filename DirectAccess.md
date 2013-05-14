@@ -14,7 +14,7 @@ By default, [ScriptRunningMachine](ScriptRunningMachine) disallows script to acc
 
 ## Using DirectAccess
 
-For demo how to use DirectAccess, we define a Class in .Net as below:
+For demo how to use DirectAccess, we define a class in .Net as:
 
     public class User 
     {
@@ -32,11 +32,17 @@ For demo how to use DirectAccess, we define a Class in .Net as below:
       }
     }
 
-The _User_ class contains a public property _Nickname_ and a public method _Hello_, we trying to use this propety 
-Create its instance and add into script context:
-srm.SetGlobalVariable("guest", new User());
-Now it's possible to access the .Net instance directly:
-srm.Run(@"
-  guest.nickname='player1';
-  guest.hello();
-");
+This _User_ class contains a public property _Nickname_ and a public method _Hello_, we trying to access this property and call the function in script.
+
+In this demo we create the instance of _User_ class and put it into script context: (instance also could be create in script, see [_import_ keyword](Keyword:-import))
+
+    srm.SetGlobalVariable("guest", new User());
+
+An object named _guest_ was be created and added into script, so now we can use this object:
+
+    guest.nickname = 'player1';
+    guest.hello();
+
+When this script be executed, a windows message box will be display. 
+
+    Hello player1
