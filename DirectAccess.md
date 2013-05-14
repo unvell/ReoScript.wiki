@@ -45,4 +45,4 @@ An object named _guest_ was be created and added into script, so now we can use 
 
 When this script be executed, a windows message box will be display. 
 
-    Hello player1
+    Hello player1!
