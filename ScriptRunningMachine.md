@@ -1,4 +1,4 @@
-ScriptRunningMachine (sometimes called SRM) is the main class of ReoScript to run script in .Net program. 
+ScriptRunningMachine (sometimes called SRM) is the main class of ReoScript to run script. 
 
 ## Prepare ScriptRunningMachine
 
@@ -6,11 +6,11 @@ Create ScriptRunningMachine using default constructor:
 
     ScriptRunningMachine srm = new ScriptRunningMachine();
 
-ScriptRunningMachine will be created with default Standard Features. If you want change what kind of features could be used in script you may use the following constructor:
+ScriptRunningMachine will be created with default Standard Features. If you want to specify what kind of features should be supported you may use the following constructor:
 
     ScriptRunningMachine srm = new ScriptRunningMachine(CoreFeatures.FullFeatures);
 
-For more details about CoreFeatures Specification, [see here](CoreFeatures).
+See [CoreFeatures](CoreFeatures) for more details.
 
 ## Using ScriptRunningMachine to Run Script
 
