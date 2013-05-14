@@ -1,6 +1,6 @@
 ### What is WorkMode
 
-WorkMode is a property of [ScriptRunningMachine](ScriptRunningMachine) to indicate what mode does [ScriptRunningMachine](ScriptRunningMachine) works on, the following mode are available:
+WorkMode is a property of [ScriptRunningMachine](ScriptRunningMachine) to indicate what mode does [ScriptRunningMachine](ScriptRunningMachine) works on. Currently the following mode are available:
 
 * **AllowDirectAccess**
 
