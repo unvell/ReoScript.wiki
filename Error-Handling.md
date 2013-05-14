@@ -41,7 +41,7 @@ You may throw a customize error with message.
 
 ## Nested Try Catch
 
-Errors could be thrown again, or throw new one instead of old.
+Errors could be thrown again, or with new one instead of old.
 
     try {
       try {
