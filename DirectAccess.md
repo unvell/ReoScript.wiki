@@ -7,7 +7,7 @@ ReoScript supports directly to access .Net object in script. The following behav
 
 ## Enable DirectAccess
 
-By default, [ScriptRunningMachine](ScriptRunningMachine) disallows script to access .Net object. To enable DirectAcess, you may need to change the [WorkMode](WorkMode) of [ScriptRunningMachine](ScriptRunningMachine) as below:
+By default, [ScriptRunningMachine](ScriptRunningMachine) disallows script to access .Net object. To enable DirectAcess, you need to change the [WorkMode](WorkMode) of [ScriptRunningMachine](ScriptRunningMachine) as below:
 
     ScriptRunningMachine srm = new ScriptRunningMachine();
     srm.WorkMode |= MachineWorkMode.AllowDirectAccess;
