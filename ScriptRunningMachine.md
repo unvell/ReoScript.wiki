@@ -47,7 +47,7 @@ The result is:
 
     14
 
-## Integrated with .Net program
+## Data exchange with .Net program
 
 ### Understand GlobalObject
 
