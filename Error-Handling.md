@@ -14,7 +14,7 @@ Any errors could be caught using try catch syntax:
 
 ## Finally
 
-Does matter what the try block is passed, the finally block always be executed.
+Does not matter what result about try block, the finally block always be executed.
 
     allocMemory();
    
@@ -29,6 +29,8 @@ Does matter what the try block is passed, the finally block always be executed.
 
 ## Custom Error
 
+You may throw a customize error with message.
+
     try {
       if (true) {
         throw new Error('error anyway');
@@ -38,6 +40,8 @@ Does matter what the try block is passed, the finally block always be executed.
     }
 
 ## Nested Try Catch
+
+Errors could be thrown again, or throw new one instead of old.
 
     try {
       try {
