@@ -42,7 +42,7 @@ All Core Features will be supported if script executed from Console Runner. See 
     Sample.rs:
 
         import "other.rs";      // import another script file
-        other_func();         // dummy call function defined in other.rs
+        other_func();           // dummy call function defined in other.rs
 
     If the _workpath_ is C:\\, ReoScript will find _other.rs_ in C:\\. 
 
