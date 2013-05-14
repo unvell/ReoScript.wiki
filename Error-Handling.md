@@ -2,6 +2,8 @@ Standard ECMAScript try/catch/finally/throw are supported by ReoScript.
 
 ## Catch Error
 
+Any errors could be caught using try catch syntax:
+
     try {
       // calling non-existent function causes a run-time error
       undefinedfunc();
@@ -11,6 +13,8 @@ Standard ECMAScript try/catch/finally/throw are supported by ReoScript.
     }
 
 ## Finally
+
+Does matter what the try block is passed, the finally block always be executed.
 
     allocMemory();
    
