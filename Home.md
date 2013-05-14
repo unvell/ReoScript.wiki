@@ -47,7 +47,7 @@ There is also command shell [script runner](wiki/Console-Runner) available since
 
 ### Development Documents
 
-* [How to use ReoScript to run JavaScript](How-to-use-ReoScript-to-run-JavaScript)
+* [How to use ReoScript to run JavaScript](wiki/How-to-use-ReoScript-to-run-JavaScript)
 
 More documents at [ReoScript website](http://www.unvell.com/ReoScript/topics). 
 
