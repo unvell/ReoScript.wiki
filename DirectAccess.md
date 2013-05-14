@@ -34,7 +34,7 @@ For demo how to use DirectAccess, we define a class in .Net:
 
 This _User_ class contains a public property _Nickname_ and a public method _Hello_, we trying to access this property and call the function in script.
 
-In this demo we create the instance of _User_ class and put it into script context: (instance also could be create in script, see [_import_ keyword](Keyword:-import))
+In this demo we create the instance of _User_ class in .Net and put it into script context: (instance can also be created in script, see [_import_ keyword](Keyword:-import))
 
     srm.SetGlobalVariable("guest", new User());
 
