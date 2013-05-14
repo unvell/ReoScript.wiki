@@ -1,4 +1,4 @@
-There is a console runner provided from ReoScript v1.2. The script file could be executed by this shell runner  program.
+There is a console runner available from ReoScript v1.2. The script file could be executed by this shell runner  program.
 
 ### Get Console Runner
 
