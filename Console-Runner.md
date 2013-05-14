@@ -37,14 +37,14 @@ All Core Features will be supported if script executed from Console Runner. See 
 
 * **-workpath**: Specify the work path for Runner
 
-    When another script file may be imported from current script file by _import_ keyword. The relative path of script file depends on **workpath** to find what the full path where file does exist. e.g.:
+    When another script file may be imported from current script file by _import_ keyword. The relative path of script file depends on _workpath_ to locate where does the file exist. e.g.:
 
     Sample.rs:
 
         import other.rs;      // import another script file
         other_func();         // dummy call function defined in other.rs
 
-    If the **workpath** is C:\\, ReoScript will find other.rs in C:\\. 
+    If the _workpath_ is C:\\, ReoScript will find _other.rs_ in C:\\. 
 
 * **-debug**: Enable debug support
 
