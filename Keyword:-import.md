@@ -8,9 +8,9 @@ The _import_ keyword is ReoScript own syntax to import external source such as .
 
 In HTML and JavaScript, we can use the `<script/>` to import a JavaScript file.
 
-    <script language="JavaScript" src="js/common.js"/>
+    <script language="JavaScript" src="js/common.js"/>     // in HTML
 
-ReoScript can be executed with plain script and no other files like HTML needed to merge more script file into one file. Any script file firstly to be executed could uses _import_ keyword to import others script file:
+But ReoScript can be executed with plain script and there is no other files like HTML needed. Any script file firstly to be executed could uses _import_ keyword to import other script files:
 
 common.js:
 
