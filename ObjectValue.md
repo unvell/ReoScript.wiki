@@ -1,6 +1,6 @@
 ObjectValue is a class to implement the type of object in ReoScript. ObjectValue has a property list with key/value pairs.
 
-When an object created in script, the ScriptRunningMachine will create an ObjectValue instance in C#.
+When an object created in script, the [ScriptRunningMachine](ScriptRunningMachine) will create an ObjectValue instance in C#.
 
 ReoScript:
 
