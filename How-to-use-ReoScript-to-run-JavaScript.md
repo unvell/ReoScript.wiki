@@ -23,17 +23,17 @@ A message box with text 'hello world' will be display.
 
 There is a brief of what the different between ReoScript and JavaScript:
 
-1. ReoScript requests more stricter syntax check. Except [block](Language-Specification) (non-anonymous function, if, for, switch and etc.), all [Sentences](Language-Specification) in ReoScript should ends with a semicolon.
+1. ReoScript requests more stricter syntax check. Except [block](Language-Specification) (non-anonymous function, if, for, switch and etc.), all [Sentences](Language-Specification) in ReoScript should be end with semicolons.
 
-        function count() { return 10 }      // error
-        function count() { return 10; }     // ok
+        function count() { return 10 }         // error
+        function count() { return 10; }        // ok
 
-        var a = function() { return 10; }   // error
-        var a = function() { return 10; };  // ok
+        var a = function() { return 10; }      // error
+        var a = function() { return 10; };     // ok
 
 2. [GlobalObject](GlobalObject) named _window_ in JavaScript but named _script_ in ReoScript.
 
-        window.hello = function() { };      // JavaScript
-        script.hello = function() { };      // ReoScript
+        window.hello = function() { };         // JavaScript
+        script.hello = function() { };         // ReoScript
 
 3. Regular Expressions currently not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script.
