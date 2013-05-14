@@ -44,7 +44,7 @@ The result is:
 
 ### Add method into object in .Net program
 
-To add method into object in .Net program, see more details about [NativeFunctionObject](NativeFunctionObject).
+To add method into object in .Net program, see [NativeFunctionObject](NativeFunctionObject).
 
 ## See Also
 
