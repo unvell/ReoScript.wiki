@@ -14,9 +14,8 @@
         ScriptRunningMachine srm = new ScriptRunningMachine();
 
 4. Decide how to run your script 
-
-  * Run script from String
-  * Run script from Resource file
+    * Run script from String
+    * Run script from Resource file
     * Run script from File
     * Run script from Stream
 
