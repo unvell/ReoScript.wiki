@@ -16,10 +16,13 @@ ReoScript could runs with plain script and there is no one file like HTML could 
 
     function login(usr, pwd) {
       var hashedPwd = hash_password(pwd);
+
       if(hashedPwd != ...) {
         return false;
       }
+
       ...
+
       return true;
     }
 
