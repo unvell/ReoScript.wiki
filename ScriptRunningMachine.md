@@ -59,7 +59,7 @@ If we use the following code to view the value of "a" in JavaScript:
 
     console.log(window.a);
 
-The '10' will be printed in console:
+The '10' will be printed out in console:
 
     10
 
