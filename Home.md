@@ -57,10 +57,10 @@ Here is [Change Log](wiki/Change Log).
 
 ## Third-Party
 
-The following softwares may be included in this product:
+The following software may be included in this product:
 
-- ANTLR v3
-- FastColoredTextBox
+- [ANTLR v3](3rd-Party-Licenses)
+- [FastColoredTextBox](3rd-Party-Licenses)
 
 ## License
 
