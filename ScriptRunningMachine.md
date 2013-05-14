@@ -129,3 +129,13 @@ Then call this function in script:
     exec("notepad.exe");
 
 The Windows Notepad should be started up.
+
+## Setting ScriptRunningMachine
+
+### Change default WorkMode
+
+[WorkMode](WorkMode) is a property of ScriptRunningMachine to decide how the mode does ScriptRunningMachine works on. Like enable or disable [DirectAccess](DirectAccess) feature. (See [WorkMode](WorkMode))
+
+### Change default CoreFeatures
+
+[CoreFeatures](CoreFeatures) is a property of ScriptRunningMachine to decide what features can be supported for script executing. (See [CoreFeatures](CoreFeatures))
