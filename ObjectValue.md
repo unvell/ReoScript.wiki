@@ -26,6 +26,8 @@ Or create object with standard JavaScript/ECMAScript object literal syntax:
 
 ### Use object in .Net program
 
+You may create objects in .Net program, the objects are also available to script.
+
     ScriptRunningMachine srm = new ScriptRunningMachine();
 
     ObjectValue obj = srm.CreateNewObject();
@@ -34,9 +36,11 @@ Or create object with standard JavaScript/ECMAScript object literal syntax:
 
     srm["apple"] = obj;
 
-Run script to output property of object:
+Run script to output property value:
 
-    srm.Run("alert(apple.color);");   // result is red
+ReoScript:
+
+    alert(apple.color);   // result is red
 
 The result is:
 
