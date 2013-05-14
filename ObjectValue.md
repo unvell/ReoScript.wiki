@@ -38,8 +38,6 @@ You may create objects in .Net program, the objects are also available to script
 
 Run script to output property value:
 
-ReoScript:
-
     alert(apple.color);   // result is red
 
 The result is:
