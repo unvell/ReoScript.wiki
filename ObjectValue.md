@@ -51,3 +51,5 @@ To add method into object in .Net program, see [NativeFunctionObject](NativeFunc
 ## See Also
 
 * [JSON](JSON)
+* [DirectAccess](DirectAccess)
+* [WorkMode](WorkMode)
