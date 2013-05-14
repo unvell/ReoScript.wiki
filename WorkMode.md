@@ -10,11 +10,11 @@ WorkMode is a property of [ScriptRunningMachine](ScriptRunningMachine) to indica
 
     Allows import .Net Namespaces and Classes in script using 'import' keyword. (default is disable, See CLR Type Importing)
 
-* AutoImportRelationType
+* **AutoImportRelationType**
 
     Allows ReoScript to auto-import the relation types that may used in other imported type. (default is enable)
 
-* AllowCLREventBind
+* **AllowCLREventBind**
 
     Allows to auto-bind CLR event. This option works only AllowDirectAccess. (default is disable, See Event Binding)
 
@@ -31,12 +31,12 @@ WorkMode is a property of [ScriptRunningMachine](ScriptRunningMachine) to indica
 
 #### Disable WorkMode
 
-To disable executing behavior, change machine's work mode as below:
+To disable WorkMode, you may use the code as below:
 
     srm.WorkMode &= ~(MachineWorkMode.AllowCLREventBind);
 	
-#### Reset Mode
+#### Reset WorkMode
 
-To reset work mode:
+To reset WorkMode:
 
     srm.WorkMode = MachineWorkMode.Default;
