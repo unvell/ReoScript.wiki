@@ -47,7 +47,7 @@ String can also be iterated on every characters.
       {
         for (int i = 0; i < String.Length; i++)
         {
-	  yield return String[i];
+          yield return String[i];
         }
       }
     }
