@@ -43,6 +43,6 @@ An object named _guest_ was be created and added into script, so now we can use 
     guest.nickname = 'player1';
     guest.hello();
 
-When this script be executed, a windows message box will be display. 
+When this script executed, a windows message box will be display. 
 
     Hello player1!
