@@ -55,7 +55,7 @@ There is also command shell [script runner](wiki/Console-Runner) available since
 #### Documents
 
 * [Language Specification](wiki/Language-Specification)
-* [Integrated with .Net program](wiki/Integrated-with-.Net-program)
+* [Integrate with .Net program](wiki/Integrate-with-.Net-program)
  
 ## Change Log
 
