@@ -47,7 +47,7 @@ See [Statements](Statements).
 
 ### Block
 
-**Statement** and **Expression Statement** grouped in one scope within '{' and '}' called **Block**:
+**Statement** and **Expression Statement** grouped in one scope within '{' and '}' is called **Block**:
 
     {
         a = func() * (1 + 2);
