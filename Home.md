@@ -68,8 +68,8 @@ There is also command shell [script runner](wiki/Console-Runner) available since
 
 * [ScriptRunningMachine](ScriptRunningMachine)
 
-    * [WorkMode](WorkMode)
-    * [CoreFeatures](CoreFeatures)
+ * [WorkMode](WorkMode)
+ * [CoreFeatures](CoreFeatures)
     * [DirectAccess](DirectAccess)
 
 * [ObjectValue](ObjectValue)
