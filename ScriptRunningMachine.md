@@ -166,7 +166,7 @@ IsRunning is a property of ScriptRunningMachine to indicate whether the script c
       }
     }
 
-This script will keep check _request_quit_ flag every one second. If _request_quit_ is false, _setTimeout_ will be invoked and an asynchronous-calling will be performed. This script will keeps running after _check_run_ be invoked until _request_quit_ be set to true, so we need to know whether the script executing is finished.
+This script will keep check _request_quit_ flag every one second. If _request_quit_ is false, _setTimeout_ will be invoked and an asynchronous-calling will be performed. This script will keeps running after _check_run_ be invoked until _request_quit_ be set to true, so we need to know whether the script executing is finished or not.
 
     bool running = srm.IsRunning;
 
