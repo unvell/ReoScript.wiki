@@ -130,11 +130,31 @@ Then call this function in script:
 
 The Windows Notepad should be started up.
 
+#### Call script's function from .Net program
+
+If there is function defined in script:
+
+    function hello(arg) {
+      alert('hello ' + arg + '!');
+    }
+
+We could also call it from .Net program by _srm.InvokeFunctionIfExisted_ method:
+
+   srm.InvokeFunctionIfExisted(string functionName, param object[] args);
+
+e.g.
+
+   srm.InvokeFunctionIfExisted("hello", "world");
+
 ## Setting ScriptRunningMachine
 
 ### Change default WorkMode
 
 [WorkMode](WorkMode) is a property of ScriptRunningMachine to decide how the mode does ScriptRunningMachine works on. Like enable or disable [DirectAccess](DirectAccess) feature. (See [WorkMode](WorkMode))
+
+### Change default WorkPath
+
+WorkPath is a property of ScriptRunningMachine to indicate if there is another script file will be imported in current script context, where to find the script file. WorkPath is default path where ScriptRunningMachine started up and works in. 
 
 ### Change default CoreFeatures
 
