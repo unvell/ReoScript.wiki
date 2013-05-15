@@ -187,10 +187,10 @@ If script is running and you want to kill it, you may use _ForceStop_ method:
 
 There is 4 built-in functions provided for script:
 
-    function __stdin__() {}      // read a char from Standard Input
-    function __stdout__() {}     // write a char to Standard Output
-    function __stdinln__() {}    // read a string line from Standard Input
-    function __stdoutln__() {}   // write a string line to Standard Output
+    function __stdin__() {}           // read a byte from Standard Input
+    function __stdout__(obj) {}       // write an object to Standard Output
+    function __stdinln__() {}         // read a string line from Standard Input
+    function __stdoutln__(line) {}    // write a string line to Standard Output
 
 The _console_ object wraps these functions:
 
@@ -219,14 +219,14 @@ One or more _IStandardOutputListener_ could be added into SRM using the followin
 
 ## Setting ScriptRunningMachine
 
-### Change default WorkMode
+### WorkMode
 
 [WorkMode](WorkMode) is a property of ScriptRunningMachine to decide how the mode does ScriptRunningMachine works on. Like enable or disable [DirectAccess](DirectAccess) feature. (See [WorkMode](WorkMode))
 
-### Change default WorkPath
+### WorkPath
 
 WorkPath is a property of ScriptRunningMachine to indicate if there is another script file will be imported into current script context, where to find the script file. WorkPath is default path where ScriptRunningMachine started up and works in. 
 
-### Change default CoreFeatures
+### CoreFeatures
 
 [CoreFeatures](CoreFeatures) is a property of ScriptRunningMachine to decide what features can be supported for script executing. (See [CoreFeatures](CoreFeatures))
