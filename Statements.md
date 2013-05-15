@@ -18,7 +18,7 @@ or
         user.role = 'admin';
     }
 
-Since the expression-statement in _else_ could contains it...else self, so a if...else statement could be repeated used:
+Since the expression-statement in _else_ could contains it...else self, so a if...else statement could be repeatedly used:
 
     if (user_role == 'guest') {
         ...
@@ -120,4 +120,3 @@ The result is:
     a
     b
     c
-
