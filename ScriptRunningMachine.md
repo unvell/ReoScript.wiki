@@ -67,7 +67,7 @@ In fact, "a" was be defined as property existed in global object called _window_
 
     debug.assert( a === script.a );
 
-When the code of script running in most outer scope (not called in function), all variables will be defined as property of global object even the function define:
+When the code of script runs in most outer scope (not called in function), everything will be stored as property to global object even the function define:
 
     function start() {
         console.log('start!');
@@ -89,7 +89,7 @@ Or call it using following syntax:
 
 ### Modify GlobalObject in .Net program
 
-GlobalObject can be accessed directly from .Net program using the following methods:
+GlobalObject can be accessed or modified directly from .Net program using these methods:
 
  * srm.SetGlobalVariable(string key, object object)
  * srm.GetGlobalVariable(string key)
@@ -112,7 +112,7 @@ The result is:
 
 #### Add function into GlobalObject
 
-For define a function in .Net program and use it in script, you may use [NativeFunctionObject](NativeFunctionObject) class. 
+To define a function which created in .Net but be used in script, you may use [NativeFunctionObject](NativeFunctionObject) class. 
 
     srm["exec"] = new NativeFunctionObject("exec", (ctx, owner, args) =>
     {
@@ -130,7 +130,7 @@ Then call this function in script:
 
 The Windows Notepad should be started up.
 
-#### Call script's function from .Net program
+#### Call script function from .Net program
 
 If there is function defined in script:
 
@@ -138,7 +138,7 @@ If there is function defined in script:
       alert('hello ' + arg + '!');
     }
 
-It is able to call from .Net program by _srm.InvokeFunctionIfExisted_ method:
+It is able to call from .Net program by calling _srm.InvokeFunctionIfExisted_ method:
     
     srm.InvokeFunctionIfExisted(string functionName, params object[] args);
     
@@ -150,15 +150,15 @@ The message box with the text below will be display:
     
     hello world!
 
-And pass the owner object if there is function existed in an object:
+And it is possible to call function that belongs to an object by passing the object as below:
 
-    srm.InvokeFunctionIfExisted(obj, "hello", "world");
+    srm.InvokeFunctionIfExisted(object, "hello", "world");
     
 ## Check ScriptRunningMachine status
 
 ### IsRunning
 
-IsRunning is a property of ScriptRunningMachine to indicate whether the script currently keeps running. For example:
+IsRunning is a property of ScriptRunningMachine to indicate whether the script currently keeps running on. For example:
 
     function check_run() {
       if (!request_quit) {
