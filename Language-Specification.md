@@ -34,6 +34,8 @@ Statement is language control syntax, commonly it indicates that what the code s
 e.g.
 
     if (1 + 1 == 2) a = 3;
+
+See [Statements](Statements).
     
 ### Expression Statement
 
