@@ -215,7 +215,7 @@ Only one _IStandardInputProvider_ can be set to SRM using the following method:
 
 One or more _IStandardOutputListener_ could be added into SRM using the following method:
 
-    smr.AddStandardOutputListener(new MyOutputListener());
+    srm.AddStandardOutputListener(new MyOutputListener());
 
 ## Setting ScriptRunningMachine
 
