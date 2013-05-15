@@ -36,9 +36,23 @@ There is a brief of what the different between ReoScript and JavaScript:
         window.hello = function() { };         // JavaScript
         script.hello = function() { };         // ReoScript
 
-3. Regular Expressions currently not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
+3. Iteration for...in over on Array returns element self 
+
+        var arr = [1, 5, 'ok', false];
+        for(e in arr) console.log(e);
+
+    The result is:
+
+        JavaScript    ReoScript
+        0             1
+        1             5
+        2             ok
+        3             false
+
+    See about [Enumeration](Enumeration).
+
+4. Regular Expressions currently not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
 
 ### Run ReoScript in Windows Console
 
 You may also run a file that contains whole ReoScript in Windows Console by [ReoScript Runner](Console-Runner). It available since ReoScript v1.2. (See [ReoScript Runner](Console-Runner))
-
