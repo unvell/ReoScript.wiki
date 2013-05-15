@@ -51,7 +51,7 @@ for statement used to loop until condition is met. (boolean-expression to be tru
 
 syntax:
 
-    for ( [local-]variable-declaration; boolean-expression; expression-statement ) 
+    for ( [local-]variable-declaration-list; boolean-expression; expression-statement-list ) 
         expression-statement | block
 
 e.g.:
@@ -67,6 +67,11 @@ e.g.:
 The result is:
 
     45
+
+One or more variables or expression-statements could be used in _for_ statement:
+
+    for (var a = 0, b = 1; a < 10 && b < 10; a++, b++) {
+        c = a + b;
 
 ### for...in
 
