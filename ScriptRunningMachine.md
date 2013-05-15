@@ -154,6 +154,33 @@ And pass the owner object if there is function existed in an object:
 
     srm.InvokeFunctionIfExisted(obj, "hello", "world");
     
+## Check ScriptRunningMachine status
+
+### IsRunning
+
+IsRunning is a property of ScriptRunningMachine to indicate whether the script currently keeps running. See the example as below:
+
+    function check_run() {
+      if(!request_quit) {
+        setTimeout(check_run, 1000);
+      }
+    }
+
+This script will keep check _request_quit_ flag every one second. If _request_quit_ is false, _setTimeout_ will be invoked and an asynchronous-calling will be performed. This script will keeps running after _check_run_ be invoked until _request_quit_ be set to true, so we need to know whether the script executing is finished.
+
+    bool running = srm.IsRunning;
+
+If running is true, it means script is running now.
+
+### ForceStop
+
+If script is running and you want to kill it, you may use _ForceStop_ method:
+
+    if (srm.IsRunning)
+    {
+        srm.ForceStop();
+    }
+
 ## Setting ScriptRunningMachine
 
 ### Change default WorkMode
@@ -162,7 +189,7 @@ And pass the owner object if there is function existed in an object:
 
 ### Change default WorkPath
 
-WorkPath is a property of ScriptRunningMachine to indicate if there is another script file will be imported in current script context, where to find the script file. WorkPath is default path where ScriptRunningMachine started up and works in. 
+WorkPath is a property of ScriptRunningMachine to indicate if there is another script file will be imported into current script context, where to find the script file. WorkPath is default path where ScriptRunningMachine started up and works in. 
 
 ### Change default CoreFeatures
 
