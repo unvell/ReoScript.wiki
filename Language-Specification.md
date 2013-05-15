@@ -23,7 +23,7 @@ Expression can be nested within '(' and ')':
 
 ### Statement
 
-Statement is language control syntax, commonly it indicates that what the code should be executed in what cases. The following statements are available in ReoScript:
+[Statement](Statements) is language control syntax, commonly it indicates that what the code should be executed in what cases. The following statements are available in ReoScript:
 
 * if else
 * for, while
