@@ -90,4 +90,4 @@ See more details about [wrapper object](String-Number-and-Boolean).
 
 #### See Also
 
-* [How to run script in .Net program](How-to-run-script-in-.net-program)
+* [How to run script in .Net program](How to use ReoScript to run JavaScript)
