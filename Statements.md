@@ -9,11 +9,11 @@ syntax:
 
 e.g.:
 
-    if (user_name == "guest") quit();
+    if (user_name == 'guest') quit();
 
 or
 
-    if (user_name == "admin") {
+    if (user_name == 'admin') {
         var user = new User();
         user.role = 'admin';
     }
