@@ -1,6 +1,6 @@
 ScriptRunningMachine (sometimes called SRM) is the main class of ReoScript to run script. 
 
-## Prepare ScriptRunningMachine
+## Create ScriptRunningMachine
 
 Create ScriptRunningMachine using default constructor:
 
