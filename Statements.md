@@ -1,4 +1,4 @@
-See Full [Language Specification](Language-Specification).
+See [Language Specification](Language-Specification).
 
 ### if...else
 
