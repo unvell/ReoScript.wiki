@@ -4,7 +4,7 @@ See [Language Specification](Language-Specification).
 
 syntax:
 
-    if (boolean-expression) expression-statement | block
+    if (boolean-expression) [expression-statement | block]
     [else expression-statement | block]
 
 e.g.:
@@ -47,12 +47,12 @@ Always use block instead of expression-statement is strongly recommended:
 
 ### for
 
-for statement used to loop until condition is met. (boolean-expression to be true)
+for statement be used to loop until condition is met. (boolean-expression to be true)
 
 syntax:
 
-    for ( [local-]variable-declaration-list; boolean-expression; expression-statement-list ) 
-        expression-statement | block
+    for ( [local-]variable-declaration-list?; boolean-expression?; expression-statement-list? ) 
+        [expression-statement | block]
 
 e.g.:
 
@@ -82,6 +82,10 @@ By default the following built-in types in ReoScript could be enumerable:
 * Array
 * Object
 * String
+
+syntax:
+
+    for ( [var]? identifier in expression ) [expression-statement | block]
 
 #### Iterate over array
 
@@ -125,3 +129,86 @@ The result is:
     a
     b
     c
+
+### while
+
+syntax:
+
+    while (boolean-expression) [expression-statement | block]
+
+e.g.:
+
+    var i = 0;
+    while (i < 10) i++;
+
+or
+
+    while (true) {
+        console.log('forever');
+    }
+
+### Terminal Statement 
+
+The following statements is terminal statement:
+
+ * break;                // stop and jump out current loop
+ * continue;             // stop but continue current loop from next begin
+ * return expresion?;    // stop and return from current function 
+
+### switch
+
+syntax:
+
+    switch (expression) {
+        [ case expression: 
+        | default:
+        | expression-statement
+        | block ]*
+    }
+
+e.g.:
+
+    var user = get_login_user();
+
+    switch (user.role) {
+        case 'user':
+            console.log('Welcome ' + user.name + '!');
+            break;
+
+        case 'admin':
+            console.log(get_event_count() + ' event(s).');
+            break;
+
+        case 'guest':
+            forward('/common/need_login');
+            break;
+
+        default:
+            console.log('unknown role, system exit.');
+            exit();
+            break;
+    }
+
+Code will be continue without 'break' indicated:
+
+    var user = get_login_user();
+
+    switch (user.role) {
+        case 'user':
+        case 'admin':
+            user.login_time = new Date();
+            break;
+
+        case 'guest':
+            forward('/common/need_login');
+            break;
+
+        default:
+            console.log('unknown role, system exit.');
+            exit();
+            break;
+    }
+
+### try...catch...finally
+
+See [Error handling](Error-handling).
