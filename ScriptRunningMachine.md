@@ -73,7 +73,7 @@ When the code of script running in most outer scope (not called in function), al
         console.log('start!');
     }
 
-It same as the following code:
+It is same as:
 
     script.start = function() {
         console.log('start!');
