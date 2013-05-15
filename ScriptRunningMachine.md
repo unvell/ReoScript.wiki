@@ -161,7 +161,7 @@ And pass the owner object if there is function existed in an object:
 IsRunning is a property of ScriptRunningMachine to indicate whether the script currently keeps running. For example:
 
     function check_run() {
-      if(!request_quit) {
+      if (!request_quit) {
         setTimeout(check_run, 1000);
       }
     }
