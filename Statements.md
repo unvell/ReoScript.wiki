@@ -151,9 +151,9 @@ or
 
 The following statements is terminal statement:
 
- * break;                // stop and jump out current loop
- * continue;             // stop but continue current loop from next begin
- * return expresion?;    // stop and return from current function 
+    break;                // stop and jump out current loop
+    continue;             // stop but continue current loop from next begin
+    return expresion?;    // stop and return from current function 
 
 ### switch
 
@@ -189,18 +189,17 @@ e.g.:
             break;
     }
 
-Code will be continue without 'break' indicated:
+Code will be continue if no 'break' indicated:
 
     var user = get_login_user();
 
     switch (user.role) {
         case 'user':
+            user.remark = 'user';
         case 'admin':
             user.login_time = new Date();
-            break;
-
         case 'guest':
-            forward('/common/need_login');
+            console.log('welcome!');
             break;
 
         default:
@@ -212,3 +211,7 @@ Code will be continue without 'break' indicated:
 ### try...catch...finally
 
 See [Error handling](Error-handling).
+
+#### See Also
+
+* [Language Specification](Language Specification)
