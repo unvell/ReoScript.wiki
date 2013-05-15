@@ -1,7 +1,7 @@
 ## ReoScript
 **Script language interpreter for .Net programs**
 
-ReoScript is a powerful JavaScript-like script language interpreter implemented in C#. It be designed for inclusion in applications that require a built-in, easy to use, scalable script language with no dependencies other language like C/C++.
+ReoScript is a powerful JavaScript-like script language engine implemented in C#. It was be designed for inclusion in applications that require a built-in, easy to use script language with high scalability and no dependencies other language like C/C++.
 
 ![ReoScript Editor](http://www.unvell.com/ReoScript/images/editor.png)
 
@@ -22,7 +22,7 @@ ReoScript is not completely compliant to JavaScript/ECMAScript standard, it has 
 
 ReoScript provides a simple script Editor it can be used to write and execute script directly. The Editor can also be included in application and provided to end-user.
 
-There is also command shell [script runner](wiki/Console-Runner) available since v1.2.
+ReoScript also support run script file from Windows Console using [Console Runner](wiki/Console-Runner) it was available since ReoScript 1.2.
 
 ## Getting Started
 
@@ -57,7 +57,8 @@ There is also command shell [script runner](wiki/Console-Runner) available since
 #### Documents
 
 * [Language Specification](wiki/Language-Specification)
-* [Statements](wiki/Statements)
+    * [Statements](wiki/Statements)
+
 * [import keyword](wiki/import-keyword)
 * [JSON](wiki/JSON)
 * [Lambda Expression](wiki/Lambda-Expression)
@@ -67,10 +68,9 @@ There is also command shell [script runner](wiki/Console-Runner) available since
 #### Reference
 
 * [ScriptRunningMachine](wiki/ScriptRunningMachine)
-
- * [WorkMode](wiki/WorkMode)
- * [CoreFeatures](wiki/CoreFeatures)
-    * [DirectAccess](wiki/DirectAccess)
+     * [WorkMode](wiki/WorkMode)
+     * [CoreFeatures](wiki/CoreFeatures)
+     * [DirectAccess](wiki/DirectAccess)
 
 * [ObjectValue](wiki/ObjectValue)
 * [NativeFunctionObject](wiki/NativeFunctionObject)
