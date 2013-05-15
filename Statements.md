@@ -75,7 +75,7 @@ One or more variables or expression-statements could be used in _for_ statement:
 
 ### for...in
 
-for...in used to iterate over an object which could be enumerable. (supported by implements IEnumerable in .Net)
+for...in used to iterate over an object which must be enumerable. (supported by implements IEnumerable in .Net)
 
 By default the following built-in types in ReoScript could be enumerable:
 
