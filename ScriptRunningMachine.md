@@ -39,7 +39,7 @@ _Load_ method used to load script library, run script without return final resul
 
 ### Calculate Expression
 
-You may use _srm.CalcExpression_ to calculate an expression and get its result. (See [Language Specification](Language-Specification) to learn about ReoScript Expression)
+You may use _srm.CalcExpression_ to calculate an expression and get the result. (See [Language Specification](Language-Specification) about Expression)
 
     object result = srm.CalcExpression("2 * (3 + 4)");
 
@@ -158,7 +158,7 @@ And pass the owner object if there is function existed in an object:
 
 ### IsRunning
 
-IsRunning is a property of ScriptRunningMachine to indicate whether the script currently keeps running. See the example as below:
+IsRunning is a property of ScriptRunningMachine to indicate whether the script currently keeps running. For example:
 
     function check_run() {
       if(!request_quit) {
@@ -180,6 +180,42 @@ If script is running and you want to kill it, you may use _ForceStop_ method:
     {
         srm.ForceStop();
     }
+
+## Standard I/O Interface
+
+### Standard I/O Interface for script
+
+There is 4 built-in functions provided for script:
+
+    function __stdin__() {}      // read a char from Standard Input
+    function __stdout__() {}     // write a char to Standard Output
+    function __stdinln__() {}    // read a string line from Standard Input
+    function __stdoutln__() {}   // write a string line to Standard Output
+
+The _console_ object wraps these functions:
+
+    console.read = function() { return __stdin__(); };
+    console.readline = function() { return __stdinln__(); };
+
+    console.write = function(t) { __stdout__(t); };
+    console.log = function(t) { __stdoutln__(t); };
+
+### Standard I/O Interface for .Net
+
+There are two interface used in Standard I/O Interface in .Net:
+
+    interface IStandardInputProvider;
+    interface IStandardOutputListener;
+
+When data redirected by built-in standard i/o functions, the implementation of above interface will be invoked.
+
+Only one _IStandardInputProvider_ can be set to SRM using the following method:
+
+    srm.StandardInputProvider = new MyInputProvider();
+
+One or more _IStandardOutputListener_ could be added into SRM using the following method:
+
+    smr.AddStandardOutputListener(new MyOutputListener());
 
 ## Setting ScriptRunningMachine
 
