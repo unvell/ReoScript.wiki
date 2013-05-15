@@ -138,7 +138,7 @@ If there is function defined in script:
       alert('hello ' + arg + '!');
     }
 
-It is able to call it from .Net program by _srm.InvokeFunctionIfExisted_ method:
+It is able to call from .Net program by _srm.InvokeFunctionIfExisted_ method:
     
     srm.InvokeFunctionIfExisted(string functionName, params object[] args);
     
