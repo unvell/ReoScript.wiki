@@ -66,15 +66,15 @@ There is also command shell [script runner](wiki/Console-Runner) available since
 
 #### Reference
 
-* [ScriptRunningMachine](ScriptRunningMachine)
+* [ScriptRunningMachine](wiki/ScriptRunningMachine)
 
- * [WorkMode](WorkMode)
- * [CoreFeatures](CoreFeatures)
-    * [DirectAccess](DirectAccess)
+ * [WorkMode](wiki/WorkMode)
+ * [CoreFeatures](wiki/CoreFeatures)
+    * [DirectAccess](wiki/DirectAccess)
 
-* [ObjectValue](ObjectValue)
-* [NativeFunctionObject](NativeFunctionObject)
-* [Enumerator](Enumerator)
+* [ObjectValue](wiki/ObjectValue)
+* [NativeFunctionObject](wiki/NativeFunctionObject)
+* [Enumerator](wiki/Enumerator)
 
 ## Change Log
 
