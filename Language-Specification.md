@@ -71,8 +71,8 @@ The result is:
 3 internal types of data are managed and processed in ReoScript.
 
 - Primitive type (null, number, boolean, string)
-- Object Value
-- .Net Objects (available with DirectAccess)
+- [ObjectValue](ObjectValue)
+- .Net Objects (available with [DirectAccess](DirectAccess))
 
 ### Primitive type
 
