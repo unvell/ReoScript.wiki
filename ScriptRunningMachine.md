@@ -139,20 +139,17 @@ If there is function defined in script:
     }
 
 It is able to call it from .Net program by _srm.InvokeFunctionIfExisted_ method:
-
-   
-   srm.InvokeFunctionIfExisted(string functionName, param object[] args);
-
-   
+    
+    srm.InvokeFunctionIfExisted(string functionName, param object[] args);
+    
 e.g.
-
-   
-   srm.InvokeFunctionIfExisted("hello", "world");
+     
+    srm.InvokeFunctionIfExisted("hello", "world");
    
 The message box with the text below will be display:
-
-   hello world!
-   
+    
+    hello world!
+    
 ## Setting ScriptRunningMachine
 
 ### Change default WorkMode
