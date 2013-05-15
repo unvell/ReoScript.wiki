@@ -102,7 +102,7 @@ Modify SRM in .Net program:
 
     srm["k"] = 10;
 
-Then use this variable in ReoScript:
+Then use this variable in script:
 
     console.log(k);
 
@@ -126,7 +126,7 @@ For define a function in .Net program and use it in script, you may use [NativeF
 
 Then call this function in script:
 
-    exec("notepad.exe");
+    exec('notepad.exe');
 
 The Windows Notepad should be started up.
 
