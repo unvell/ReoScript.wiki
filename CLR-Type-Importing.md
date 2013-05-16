@@ -1,4 +1,4 @@
-ReoScript provides an ability to create and operate an instance of .Net Type in script. Before creating instance of .Net Type in script, the Type must be imported into [ScriptRunningMachine](ScriptRunningMachine).
+ReoScript provides an ability to create and operate an instance of .Net Type in script. After the Type or Namespaces to be imported into [ScriptRunningMachine](ScriptRunningMachine).
 
 ### Enable DirectAccess
 
