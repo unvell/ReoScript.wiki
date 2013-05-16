@@ -2,7 +2,7 @@ The built-in function **setTimeout** and **setInterval** calls specified functio
 
 The **setTimeout** and **setInterval** functions performs asynchronous calling in ReoScript.
 
-### setTimeout and clearTimeout
+### setTimeout
 
 _setTimeout_ function calls specified code **once** after a given milliseconds.
 
@@ -15,7 +15,7 @@ _setTimeout_ returns a counter which could be used when you want to cancel the a
     ...
     clearTimeout(id);
 
-### setInterval and clearInterval
+### setInterval
 
 _setInterval_ function calls specified code **every** given milliseconds.
 
