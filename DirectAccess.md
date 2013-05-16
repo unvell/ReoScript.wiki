@@ -1,6 +1,6 @@
 ReoScript supports directly to access .Net object in script. The following behavior are available:
 
-* [Improt .Net classes and namespaces](CLR-Type-Importing)
+* [Import .Net classes and namespaces](CLR-Type-Importing)
 * Create instance of .Net class
 * Access property of .Net instance
 * [Bind event of .Net instance](CLR-Event-Binding)
