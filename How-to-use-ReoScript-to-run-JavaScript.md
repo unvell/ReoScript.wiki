@@ -1,6 +1,6 @@
 ### Run JavaScript in .Net program
 
-Download ReoScript binary library or build source code. The following two DLLs should be added into target project.
+Download ReoScript binary library or build source code. The following two DLLs must be added into target project.
 
 * Antlr3.Runtime.dll
 * Unvell.ReoScript.dll
@@ -9,11 +9,11 @@ And import this namespace:
 
 * using Unvell.ReoScript;
 
-There is a main class named [ScriptRunningMachine](ScriptRunningMachine) available in ReoScript, you should use it to load/run JavaScript.
+There is a main class named [ScriptRunningMachine](ScriptRunningMachine) available in ReoScript, you need use it to load/run JavaScript.
 
     ScriptRunningMachine srm = new ScriptRunningMachine();
 
-Now there is a run-time machine and default context was be created. (Learn more about [ScriptRunningMachine](ScriptRunningMachine))
+Now there is a script run-time machine and default context was be created. (Learn more about [ScriptRunningMachine](ScriptRunningMachine))
 
     srm.Run("alert('hello world!');");
 
@@ -36,22 +36,46 @@ There is a brief of what the different between ReoScript and JavaScript:
         window.hello = function() { };         // JavaScript
         script.hello = function() { };         // ReoScript
 
-3. Iteration for...in over on Array returns element self 
+3. Iteration for...in works on Array will return element self 
 
         var arr = [1, 5, 'ok', false];
         for(e in arr) console.log(e);
 
-    The result is:
+    The difference is JavaScript returns index but ReoScript returns element self as below:
 
-        JavaScript    ReoScript
-        0             1
-        1             5
-        2             ok
-        3             false
+        JavaScript      ReoScript
+        0               1
+        1               5
+        2               ok
+        3               false
 
     See about [Enumerator](Enumerator).
 
 4. Regular Expressions currently not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
+
+### Merge script files
+
+In HTML and JavaScript we could use `<script>` tag to import another script file into current page. Once a script file was be imported, all variables and functions defined in that file will be available for current page. It is also possible to implement same effect in ReoScript by using [import keyword](import-keyword).
+
+Script File: common.rs
+
+    var MAX_PATH = 256;                           // global variable for all script files
+
+    function get_extension(filepath) {
+       var index = filepath.lastIndexOf('.');
+       return filePath.substr(index + 1);
+    }
+
+Script File: main.rs
+
+    import "common.rs";
+
+    var ext = get_extension('sample.txt');
+    console.log('extension is ' + ext);
+
+The result is:
+
+    extension is txt
 
 ### Run ReoScript in Windows Console
 
