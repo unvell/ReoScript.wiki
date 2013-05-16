@@ -18,7 +18,7 @@ Once the type was be imported, ReoScript could create the instance of Type in sc
 
     var link = new LinkLabel();
 
-> Knowledge: when ImportType be used to import a .Net Type, ScriptRunningMachine creates a standard JavaScript/ECMAScript constructor function which named .Net Type Name. The constructor would be registered in global object as below: 
+> When ImportType be used to import a .Net Type, ScriptRunningMachine creates a standard JavaScript/ECMAScript constructor function which named .Net Type Name. The constructor would be registered in global object as below: 
 
 >     function LinkLabel() { }
 
