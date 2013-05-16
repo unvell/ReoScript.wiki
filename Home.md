@@ -80,7 +80,7 @@ ReoScript also support run script file from Windows Console using [Console Runne
 
 ## What is the new?
 
-See (Change Log)(wiki/Change Log).
+See [Change Log](wiki/Change Log).
 
 ## Third-Party
 
