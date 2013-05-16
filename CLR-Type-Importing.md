@@ -8,6 +8,8 @@ Set [WorkMode](WorkMode) to enable [DirectAccess](DirectAccess):
 
 There are two ways to import the .Net Type into [ScriptRunningMachine](ScriptRunningMachine).
 
+## In .Net
+
 ### Import CLR Type in .Net program
 
 To import CLR Type in .Net program, use the ImportType method of [ScriptRunningMachine](ScriptRunningMachine) as below:
@@ -33,6 +35,8 @@ Once a .Net namespace was be imported into script, the Types belongs to the name
 In another side, script can also be able to request to import specified .Net Type or Namespace. But this works only the [WorkMode](WorkMode) of [ScriptRunningMachine](ScriptRunningMachine) to be set as below:
 
     srm.WorkMode |= MachineWorkMode.AllowImportTypeInScript;
+
+## In Script
 
 ### Import CLR Type and Namespace in Script
 
