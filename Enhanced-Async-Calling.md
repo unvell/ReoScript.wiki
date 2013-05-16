@@ -51,7 +51,7 @@ If running is true, it means script is running now. If you want to kill it immed
     srm.ForceStop();
 
   
-### Pass Arguments when calling setTimeout and setInterval 
+### Pass arguments when calling setTimeout and setInterval 
 
 ReoScript allows you pass arguments when you calling setTimeout or setInterval functions:
 
