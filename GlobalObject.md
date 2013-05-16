@@ -37,6 +37,6 @@ It is same as:
 
 ### Global object named 'script' in ReoScript
 
-Does not like JavaScript in Browsers since there is not a Window existed to ReoScript so the global object is implemented with name 'script'. 
+Does not like JavaScript in Browsers since there is not a Window existed in ReoScript so the global object is implemented with name 'script'. 
 
 In fact in most cases we don't need to use it by specifying its name explicitly. We could just ignore it.
