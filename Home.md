@@ -54,22 +54,28 @@ ReoScript also support run script file from Windows Console using [Console Runne
 * [How to extend function for script in .Net program](wiki/How-to-extend-function-for-script)
 * [How to run script in Windows Console](wiki/Console Runner)
 
-#### Documents
+#### Usage Documents
 
 * [Language Specification](wiki/Language-Specification)
     - [Statements](wiki/Statements)
-* [import keyword](wiki/import-keyword)
+    - [import keyword](wiki/import-keyword)
+    - [Lambda Expression](wiki/Lambda-Expression)
+    - [String Number and Boolean](wiki/String-Number-and-Boolean)
 * [JSON](wiki/JSON)
-* [Lambda Expression](wiki/Lambda-Expression)
-* [String Number and Boolean](wiki/String-Number-and-Boolean)
+* [Enumerator](wiki/Enumerator)
+* [Constructor And Initializer](Constructor And Initializer)
 * [Error Handling](wiki/Error-Handling)
 * [ScriptRunningMachine](wiki/ScriptRunningMachine)
     - [WorkMode](wiki/WorkMode)
     - [CoreFeatures](wiki/CoreFeatures)
-    - [DirectAccess](wiki/DirectAccess)
+
+#### Integrate with .Net
+
+* [DirectAccess](wiki/DirectAccess)
 * [ObjectValue](wiki/ObjectValue)
 * [NativeFunctionObject](wiki/NativeFunctionObject)
-* [Enumerator](wiki/Enumerator)
+* [Property Getter and Setter](Property-Getter-and-Setter)
+* [CLR Event Binding](CLR-Event-Binding)
 
 ## Change Log
 
