@@ -1,6 +1,6 @@
 [ObjectValue](ObjectValue) implements a base type to support object type in ReoScript with a key/value paired property list. ExternalProperty class defines an interface to implement data exchange between script and .Net program.
 
-Once an instance of ExternalProperty be added into (ObjectValue) instead of value of property, the getter and setter in this interface will be invoked when object to be accessed in script.
+Once an instance of ExternalProperty be added into [ObjectValue](ObjectValue) instead of value of property, the getter and setter in this interface will be invoked when object to be accessed in script.
 
 The definition to getter and setter of ExternalProperty as below:
 
@@ -9,7 +9,7 @@ The definition to getter and setter of ExternalProperty as below:
 
 #### Implement ExternalProperty
 
-Prepare (ScriptRunningMachine):
+Prepare [ScriptRunningMachine](ScriptRunningMachine):
 
     ScriptRunningMachine srm = new ScriptRunningMachine(); 
 
@@ -40,4 +40,3 @@ Change the value:
 The result is:
 
     yellow
-
