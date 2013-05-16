@@ -7,7 +7,7 @@ Download ReoScript binary library or build source code. The following two DLLs m
 
 And import this namespace:
 
-* using Unvell.ReoScript;
+    using Unvell.ReoScript;
 
 There is a main class named [ScriptRunningMachine](ScriptRunningMachine) available in ReoScript, you need use it to load/run JavaScript.
 
