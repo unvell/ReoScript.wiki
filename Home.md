@@ -16,7 +16,7 @@ ReoScript is a powerful JavaScript-like script language engine implemented in C#
 - Data exchange with .Net CLR
 - [Property Extension](wiki/Property-Getter-And-Setter) and [Function Extension](wiki/NativeFunctionObject)
 - Access .Net object with [DirectAccess](wiki/DirectAccess)
-- [Using .Net Types](wiki/CLRTypeImporting) and [Event Binding](wiki/CLR-Event-Binding)
+- [Using .Net Types](wiki/CLR-Type-Importing) and [Event Binding](wiki/CLR-Event-Binding)
 
 ReoScript is not completely compliant to JavaScript/ECMAScript standard, it has stricter syntax check and own additional syntax, function and object in order to enhance usability of data exchange. 
 
