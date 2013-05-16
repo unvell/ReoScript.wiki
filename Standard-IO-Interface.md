@@ -22,12 +22,13 @@ There are two interface used in Standard I/O Interface in .Net:
     interface IStandardInputProvider;
     interface IStandardOutputListener;
 
-When data redirected by built-in standard i/o functions, the implementation of above interface will be invoked.
+When data redirected by built-in standard I/O functions, the method in the implementation of above interface will be invoked. To provide standard input or listen standard output, you need implement your class and register them into [ScriptRunningMachine](ScriptRunningMachine).
 
-Only one _IStandardInputProvider_ can be set to SRM using the following method:
+Only one _IStandardInputProvider_ could be set to [ScriptRunningMachine](ScriptRunningMachine):
 
     srm.StandardInputProvider = new MyInputProvider();
 
-One or more _IStandardOutputListener_ could be added into SRM using the following method:
+But one or more _IStandardOutputListener_ could be added using following method:
 
     srm.AddStandardOutputListener(new MyOutputListener());
+
