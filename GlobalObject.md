@@ -6,7 +6,7 @@ There is a global object invisibly existed in script context in both JavaScript 
         if (window.opener != null) { }
     }
 
-According to Standard ECMAScript, the variable name to accessing the global object could be ignored.
+According to Standard ECMAScript, the variable name to access the global object could be ignored.
 
     debug.assert( window.opener == opener );
     debug.assert( window.onload == onload );
