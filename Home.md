@@ -63,14 +63,10 @@ ReoScript also support run script file from Windows Console using [Console Runne
 * [Lambda Expression](wiki/Lambda-Expression)
 * [String Number and Boolean](wiki/String-Number-and-Boolean)
 * [Error Handling](wiki/Error-Handling)
-
-#### Reference
-
 * [ScriptRunningMachine](wiki/ScriptRunningMachine)
     - [WorkMode](wiki/WorkMode)
     - [CoreFeatures](wiki/CoreFeatures)
     - [DirectAccess](wiki/DirectAccess)
-
 * [ObjectValue](wiki/ObjectValue)
 * [NativeFunctionObject](wiki/NativeFunctionObject)
 * [Enumerator](wiki/Enumerator)
