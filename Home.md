@@ -57,7 +57,7 @@ ReoScript also support run script file from Windows Console using [Console Runne
 #### Documents
 
 * [Language Specification](wiki/Language-Specification)
-    * [Statements](wiki/Statements)
+ * [Statements](wiki/Statements)
 
 * [import keyword](wiki/import-keyword)
 * [JSON](wiki/JSON)
@@ -68,9 +68,9 @@ ReoScript also support run script file from Windows Console using [Console Runne
 #### Reference
 
 * [ScriptRunningMachine](wiki/ScriptRunningMachine)
-     * [WorkMode](wiki/WorkMode)
-     * [CoreFeatures](wiki/CoreFeatures)
-     * [DirectAccess](wiki/DirectAccess)
+ * [WorkMode](wiki/WorkMode)
+ * [CoreFeatures](wiki/CoreFeatures)
+ * [DirectAccess](wiki/DirectAccess)
 
 * [ObjectValue](wiki/ObjectValue)
 * [NativeFunctionObject](wiki/NativeFunctionObject)
