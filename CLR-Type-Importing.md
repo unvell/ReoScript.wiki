@@ -43,5 +43,5 @@ Type or namespace can be imported in script using import keyword:
     
 Then an instance of Form can be created as below:
 
-    var f = new Form();  // create windows form
-    f.show();            // show form
+    var f = new Form();                 // create windows form
+    f.show();                           // show form
