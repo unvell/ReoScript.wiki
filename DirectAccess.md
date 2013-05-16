@@ -3,7 +3,7 @@ ReoScript supports directly to access .Net object in script. The following behav
 * Improt .Net classes and namespaces
 * Create instance of .Net class
 * Access property of .Net instance
-* Bind event of .Net instance
+* [Bind event of .Net instance](CLR-Event-Binding)
 
 ## Enable DirectAccess
 
