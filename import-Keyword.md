@@ -34,7 +34,7 @@ In addition, _import_ keyword will check whether a file has been already importe
 
 #### Relative path to find file
 
-The script file with relative path could be specified when using _import_ keyword. ReoScript convert any relative path to full path with workpath of ScriptRunningMachine. (See more about workpath)
+The script file with relative path could be specified when using _import_ keyword. ReoScript convert any relative path to full path with workpath of ScriptRunningMachine. (See more about [WorkPath](ScriptRunningMachine#workpath))
 
 ## Import .Net class or namespace into script
 
