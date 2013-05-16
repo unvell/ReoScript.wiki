@@ -7,7 +7,7 @@ ReoScript is a powerful JavaScript-like script language engine implemented in C#
 
 ## Features
 
-- Fully JavaScript statements and operators implement
+- [Fully JavaScript statements and operators implement](Statements)
 - [JSON](wiki/JSON) and Array literals
 - Fully prototype chain mechanism
 - [Lambda Expression](wiki/Lambda-Expression)
