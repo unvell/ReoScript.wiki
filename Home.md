@@ -71,7 +71,7 @@ ReoScript also support run script file from Windows Console using [Console Runne
 * [ScriptRunningMachine](wiki/ScriptRunningMachine)
     - [WorkMode](wiki/WorkMode)
     - [CoreFeatures](wiki/CoreFeatures)
-    - [Standard I/O Interface](Standard-IO-Interface)
+    - [Standard I/O Interface](wiki/Standard-IO-Interface)
 * [DirectAccess](wiki/DirectAccess)
 * [ObjectValue](wiki/ObjectValue)
 * [NativeFunctionObject](wiki/NativeFunctionObject)
