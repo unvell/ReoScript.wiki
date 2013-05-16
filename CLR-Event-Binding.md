@@ -41,7 +41,7 @@ Now bind 'click' event in script:
 
 Run this program, and click the LinkLabel, the event fired as shows:
 
-    ![CLR Event Fired](http://www.unvell.com/reoscript/images/topic_link_clicked.png)
+![CLR Event Fired](http://www.unvell.com/reoscript/images/topic_link_clicked.png)
 
 ### Detach Event
 
