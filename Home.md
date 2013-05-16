@@ -65,12 +65,12 @@ ReoScript also support run script file from Windows Console using [Console Runne
 * [Enumerator](wiki/Enumerator)
 * [Constructor And Initializer](Constructor And Initializer)
 * [Error Handling](wiki/Error-Handling)
-* [ScriptRunningMachine](wiki/ScriptRunningMachine)
-    - [WorkMode](wiki/WorkMode)
-    - [CoreFeatures](wiki/CoreFeatures)
 
 #### Integrate with .Net
 
+* [ScriptRunningMachine](wiki/ScriptRunningMachine)
+    - [WorkMode](wiki/WorkMode)
+    - [CoreFeatures](wiki/CoreFeatures)
 * [DirectAccess](wiki/DirectAccess)
 * [ObjectValue](wiki/ObjectValue)
 * [NativeFunctionObject](wiki/NativeFunctionObject)
