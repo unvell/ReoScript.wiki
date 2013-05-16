@@ -4,7 +4,7 @@ ReoScript provides iterating over an object if the .Net type of which object imp
 
 To iterate over an object you may use the **for ... in** syntax.
 
-The array in ReoScript could be iterated on every elements. (not index like JavaScript)
+The array in ReoScript could be iterated on every elements. (not as index like JavaScript)
 
     var arr = ['a', 'b', 10, 30];
 
