@@ -28,12 +28,12 @@ It's need to notice that the 'var' keyword only does not work when it be execute
 
 Same rule does apply even a function to be defined:
 
-   function hello() {
-   }
+    function hello() {
+    }
 
 It is same as:
 
-   window.hello = function() { }
+    window.hello = function() { }
 
 ### Global object named 'script' in ReoScript
 
