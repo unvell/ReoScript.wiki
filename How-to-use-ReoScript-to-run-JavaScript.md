@@ -9,7 +9,7 @@ And import this namespace:
 
     using Unvell.ReoScript;
 
-There is a main class named [ScriptRunningMachine](ScriptRunningMachine) available in ReoScript, you need use it to load/run JavaScript.
+There is a main class named [ScriptRunningMachine](ScriptRunningMachine) available in ReoScript, you need use it to load/run script.
 
     ScriptRunningMachine srm = new ScriptRunningMachine();
 
