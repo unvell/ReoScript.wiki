@@ -10,7 +10,7 @@ In HTML and JavaScript, we can use the `<script/>` to import a JavaScript file.
 
     <script language="JavaScript" src="js/common.js"/>     // in HTML
 
-But ReoScript can be executed with plain script and there is no other files like HTML needed. Any script file firstly to be executed could uses _import_ keyword to import other script files:
+But **ReoScript can be executed with plain script and there is no other files like HTML needed**. Any script file firstly to be executed could uses _import_ keyword to import other script files:
 
 common.js:
 
