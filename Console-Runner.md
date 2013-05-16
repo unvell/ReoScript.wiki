@@ -12,6 +12,8 @@ If you build ReoScript with Release configuration. The last folder should be 'Re
 
 1. Open Notepad, write following code and save as file named "Sample.rs":
 
+    Sample.rs:
+
         function hello() {
           console.log('Hello World!');
         }
