@@ -14,9 +14,9 @@ ReoScript is a powerful JavaScript-like script language engine implemented in C#
 - [Enhanced Array Enumerator](wiki/Enumerator) and Collection Operations
 - Enhanced Async-calling with arguments passing
 - Data exchange with .Net CLR
-- [Property Extension](http://www.unvell.com/ReoScript/topics/GetterAndSetter.aspx) and [Function Extension](http://www.unvell.com/ReoScript/topics/NativeFunctionValue.aspx)
-- Access .Net object with [DirectAccess](http://www.unvell.com/ReoScript/topics/DirectAccess.aspx)
-- [Using .Net Types](http://www.unvell.com/ReoScript/topics/TypeImporting.aspx) and [Event Binding](http://www.unvell.com/ReoScript/topics/EventBinding.aspx)
+- [Property Extension](wiki/Property-Getter-And-Setter) and [Function Extension](wiki/NativeFunctionObject)
+- Access .Net object with [DirectAccess](wiki/DirectAccess)
+- [Using .Net Types](wiki/CLRTypeImporting) and [Event Binding](wiki/CLR-Event-Binding)
 
 ReoScript is not completely compliant to JavaScript/ECMAScript standard, it has stricter syntax check and own additional syntax, function and object in order to enhance usability of data exchange. 
 
@@ -75,24 +75,22 @@ ReoScript also support run script file from Windows Console using [Console Runne
 * [DirectAccess](wiki/DirectAccess)
 * [ObjectValue](wiki/ObjectValue)
 * [NativeFunctionObject](wiki/NativeFunctionObject)
-* [Property Getter and Setter](Property-Getter-and-Setter)
-* [CLR Event Binding](CLR-Event-Binding)
+* [Property Getter and Setter](wiki/Property-Getter-and-Setter)
+* [CLR Event Binding](wiki/CLR-Event-Binding)
 
-## Change Log
+## What is the new?
 
-Here is [Change Log](wiki/Change Log).
+See (Change Log)(wiki/Change Log).
 
 ## Third-Party
 
 The following software may be included in this product:
 
-- [ANTLR v3](3rd-Party-Licenses)
-- [FastColoredTextBox](3rd-Party-Licenses)
+- [ANTLR v3](wiki/3rd-Party-Licenses)
+- [FastColoredTextBox](wiki/3rd-Party-Licenses)
 
 ## License
 
 GNU Lesser General Public License (LGPLv3).
-
 Jing, Lu (lujing@unvell.com) 
-
 Copyright(c) 2012-2013 unvell, All Rights Reserved.
