@@ -92,5 +92,7 @@ The following software may be included in this product:
 ## License
 
 GNU Lesser General Public License (LGPLv3).
+
 Jing, Lu (lujing@unvell.com) 
+
 Copyright(c) 2012-2013 unvell, All Rights Reserved.
