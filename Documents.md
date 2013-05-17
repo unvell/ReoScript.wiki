@@ -15,7 +15,7 @@
 * [JSON](JSON)
 * [Enumerator](Enumerator)
 * [Constructor And Initializer](Constructor And Initializer)
-* [Error Handling](wiki/Error-Handling)
+* [Error Handling](Error-Handling)
 
 #### Integrate with .Net
 
