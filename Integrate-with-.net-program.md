@@ -20,9 +20,15 @@ ReoScript provides the ability to execute script for your application. If you pl
 
 4. Decide how to run your script 
     * Run script from String
-    * Run script from Resource file
+            srm.Run(" console.log('hello world'); ");
+    * Run script from Internal Resource
+            using(MemoryStream ms = new MemoryStream(Resources.script)) {
+                 srm.Load(ms);
+            }
     * Run script from File
+            srm.Load("C:\\scripts\\main.rs");
     * Run script from Stream
+            srm.Load(new NetworkStream(...));
 
     See [ScriptRunningMachine](ScriptRunningMachine).
 
