@@ -61,6 +61,8 @@ There is a brief of what the different between ReoScript and JavaScript:
 
         setTimeout(run, 1000, {name: 'obj1'});
 
+   See about [Enhanced Async-Calling](Enhanced-Async-Calling)
+
 4. Regular Expressions currently not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
 
 ### Merge script files
