@@ -53,7 +53,11 @@ If running is true, it means script is running now. If you want to kill it immed
   
 ### Pass arguments when calling setTimeout and setInterval 
 
-ReoScript allows you pass arguments when you calling setTimeout or setInterval functions:
+ReoScript allows you pass arguments when you calling setTimeout or setInterval functions, the syntax is:
+
+    setTimeout( code, delays, arg1, arg2, ..., argn );
+
+In the example as below an object will be created and passed as argument 'obj' to function 'run':
 
     function run(obj) {
         console.log('Object is ' + obj.name);
