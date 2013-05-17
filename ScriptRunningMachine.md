@@ -35,7 +35,14 @@ _Load_ method used to load script library, run script without return final resul
 
 ### Run script from file
 
-    srm.Load("C:\folder\Script.rs");
+    srm.Load("C:\\folder\\Script.rs");
+
+### Run script from Internal Resource
+
+    using (MemoryStream ms = new MemoryStream(Resources.script))
+    {
+        srm.Load(ms);
+    }
 
 ### Calculate Expression
 
@@ -46,6 +53,14 @@ You may use _srm.CalcExpression_ to calculate an expression and get the result. 
 The result is:
 
     14
+
+### Run script repeatedly
+
+If you could expect your script will be executed for many times, per-execute your code will improve the executing speed. For example:
+
+    CompiledScript code = srm.Compile(script);
+    ...
+    srm.RunCompiledScript(code); 
 
 ## Data exchange with .Net program
 
@@ -185,7 +200,7 @@ If script is running and you want to kill it, you may use _ForceStop_ method:
 
 ### Standard I/O Interface for script
 
-There is 4 built-in functions provided for script:
+There are 4 built-in functions provided for script:
 
     function __stdin__() {}           // read a byte from Standard Input
     function __stdout__(obj) {}       // write an object to Standard Output
@@ -202,7 +217,7 @@ The _console_ object wraps these functions:
 
 ### Standard I/O Interface for .Net
 
-There are two interface used in Standard I/O Interface in .Net:
+There are two interfaces be used for Standard I/O Interface in .Net:
 
     interface IStandardInputProvider;
     interface IStandardOutputListener;
