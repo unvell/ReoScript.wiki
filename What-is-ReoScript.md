@@ -21,6 +21,6 @@ ReoScript contains the following main components:
 
 ReoScript runs specified script from string or file which specified by your application. Think about how do you plan to support script to be executed in your application.
 
-### Getting Started
+### Run script in your application
 
- * [Run script in your application](How to use ReoScript to run JavaScript)
+See [How to run script in your application](How to use ReoScript to run JavaScript)
