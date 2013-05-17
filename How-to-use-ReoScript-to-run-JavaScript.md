@@ -23,7 +23,7 @@ A message box with text 'hello world' will be display.
 
 There is a brief of what the difference between ReoScript and JavaScript:
 
-1. ReoScript requests more stricter syntax check. Except [block](Language-Specification#block) (non-anonymous function, if, for, switch and etc.), all [[Sentences]] in ReoScript should be end with semicolons.
+1. ReoScript requests more stricter syntax check. Except [block](Language-Specification#block) (non-anonymous function, if, for, switch and etc.), all [[Statements]] in ReoScript should be end with semicolons.
 
         function count() { return 10 }         // error
         function count() { return 10; }        // ok
