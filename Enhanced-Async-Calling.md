@@ -17,7 +17,7 @@ _setTimeout_ returns a counter which could be used when you want to cancel the a
 
 ### setInterval
 
-_setInterval_ function runs specified code at specified intervals (in milliseconds).
+_setInterval_ function runs specified code **repeatedly** at specified intervals (in milliseconds).
 
     function show_current_time() {
         console.log('the time is ' + new Date());
@@ -28,7 +28,7 @@ _setInterval_ function runs specified code at specified intervals (in millisecon
 Like _setTimeout_ the counter id could be used to cancel this calling:
 
     var id = setInterval(show_current_time, 1000);
-    clearTimeout(id);
+    clearInterval(id);
 
 ### Script will keeps running after Run
 
