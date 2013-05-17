@@ -193,7 +193,7 @@ In the following cases if you getting a return value from script, or deal with a
 
 And the following methods could be used to get a value from arguments of extended function:
 
-    int GetIntParam(object[] args, int index, long def)
+    int GetIntParam(object[] args, int index, int def)
     long GetLongParam(object[] args, int index, long def)
 
 ## Check ScriptRunningMachine status
