@@ -68,19 +68,19 @@ If you could expect your script will be executed for many times, per-execute you
 
 ### Understand GlobalObject
 
-There is a invisibility object existed in script context, see code below:
+There is an invisible object always existed in script context. For example:
 
-    a = 10;    // assume a does not exist
+    a = 10;    // assume 'a' does not exist
 
-If we use the following code to view the value of "a" in JavaScript:
+If we use the following code to view the value of 'a' in JavaScript:
 
     console.log(window.a);
 
-The '10' will be printed out in console:
+Then '10' will be printed out in console:
 
     10
 
-In fact, "a" was be defined as property existed in global object called _window_. In ReoScript, there is also global object but called _script_:
+In fact, 'a' is defined as a property which belongs to the global object _window_. In ReoScript, the global object called _script_:
 
     debug.assert( a === script.a );
 
@@ -106,7 +106,7 @@ Or call it using following syntax:
 
 ### Modify GlobalObject in .Net program
 
-GlobalObject can be accessed or modified directly from .Net program using these methods:
+[[GlobalObject]] can be accessed or modified directly from .Net program using these methods:
 
  * srm.SetGlobalVariable(string key, object object)
  * srm.GetGlobalVariable(string key)
