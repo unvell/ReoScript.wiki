@@ -59,12 +59,12 @@ ReoScript also support run script file from Windows Console using [Console Runne
 * [Language Specification](wiki/Language-Specification)
     - [Statements](wiki/Statements)
     - [String Number and Boolean](wiki/String-Number-and-Boolean)
-    - [import keyword](wiki/import-keyword)
     - [Constructor And Initializer](wiki/Constructor-And-Initializer)
+    - [Enumerator](wiki/Enumerator)
     - [Lambda Expression](wiki/Lambda-Expression)
+    - [import keyword](wiki/import-keyword)
     - [Error Handling](wiki/Error-Handling)
-* [JSON](wiki/JSON)
-* [Enumerator](wiki/Enumerator)
+    - [JSON](wiki/JSON)
 
 #### Integrate with .Net
 
