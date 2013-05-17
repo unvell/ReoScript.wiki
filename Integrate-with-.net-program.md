@@ -1,16 +1,9 @@
-### Architecture
+### Choose a way to using ReoScript
 
-ReoScript provides the ability to support script executing in your application. Before you integrate ReoScript with your application, it is have a think about what kind of script you want to execute and how the script you want to be executed.
+ReoScript provides the ability to support script executing in your application. If you planed to use ReoScript in your application, you should firstly consider how do you want to integrate ReoScript with your application. ReoScript commonly could be used in following cases:
 
-#### What ReoScript can do?
-
-The following features are available:
-
- * 
-
-#### What you want to do?
-
-According to your mind, 
+ 1. Software with Macro or Script feature is required to be available for end-user (like VBA in Excel)
+ 2. Make extensions for ReoScript in .Net Language, then write and run scripts to call your extensions. (like a shell script)
 
 ### How to integrate ReoScript with your application
 
@@ -33,8 +26,5 @@ According to your mind,
     * Run script from File
     * Run script from Stream
 
-### Something you may need to consider 
+    See [ScriptRunningMachine](ScriptRunningMachine).
 
-#### Change ScriptRunningMachine WorkMode
-
-#### Change ScriptRunningMachine CoreFeatures
