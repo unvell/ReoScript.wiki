@@ -147,7 +147,7 @@ Then call this function in script:
 
 The Windows Notepad should be started up.
 
-#### Call script function from .Net program
+#### Call script's function from .Net program
 
 If there is function defined in script:
 
