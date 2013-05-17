@@ -13,9 +13,9 @@
     - [Lambda Expression](Lambda-Expression)
     - [String Number and Boolean](String-Number-and-Boolean)
 * [[JSON]]
-* [Enumerator](Enumerator)
+* [[Enumerator]]
 * [Constructor And Initializer](Constructor And Initializer)
-* [Error Handling](Error-Handling)
+* [[Error Handling]]
 
 #### Integrate with .Net
 
