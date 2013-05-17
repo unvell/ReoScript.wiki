@@ -55,11 +55,11 @@ There is a brief of what the different between ReoScript and JavaScript:
 
     If you use setTimeout to call a function, you may pass arguments to the function as below:
 
-    function run(obj) {
-        console.log('Object is ' + obj.name);
-    }
+        function run(obj) {
+            console.log('Object is ' + obj.name);
+        }
 
-    setTimeout(run, 1000, {name: 'obj1'});
+        setTimeout(run, 1000, {name: 'obj1'});
 
 4. Regular Expressions currently not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
 
