@@ -190,6 +190,9 @@ In the following cases if you getting a return value from script, or deal with a
     float GetFloatValue(object obj);
     int GetIntValue(object obj);
     long GetLongValue(object obj);
+
+And the following methods could be used to get a value from arguments of extended function:
+
     int GetIntParam(object[] args, int index, long def)
     long GetLongParam(object[] args, int index, long def)
 
