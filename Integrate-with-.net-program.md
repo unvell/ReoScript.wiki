@@ -20,6 +20,7 @@ ReoScript provides the ability to execute script for your application. If you pl
 
 4. Run script from different source 
     * Run script from String
+
             srm.Run("console.log('hello world');");
     * Run script from Internal Resource
             using(MemoryStream ms = new MemoryStream(Resources.script)) {
