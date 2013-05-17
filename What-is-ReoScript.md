@@ -9,3 +9,6 @@ Application integrated with ReoScript engine will be able to do:
  * Provide an ability for your user to write scripts
  * Implement partial feature of entire application 
 
+## How does ReoScript work
+
+ReoScript runs specified script from string or file. 
