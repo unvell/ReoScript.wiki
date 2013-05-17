@@ -21,7 +21,7 @@ ReoScript provides the ability to execute script for your application. If you pl
 4. Run script from different source 
     * Run script from String
 
-             srm.Run(" console.log('hello world'); ");
+        srm.Run(" console.log('hello world'); ");
 
     * Run script from Internal Resource
 
@@ -35,4 +35,3 @@ ReoScript provides the ability to execute script for your application. If you pl
             srm.Load(new NetworkStream(...));
 
     See [ScriptRunningMachine](ScriptRunningMachine).
-
