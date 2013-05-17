@@ -184,14 +184,14 @@ In the following cases if you getting a return value from script, or deal with a
 
 [[ScriptRunningMachine]] provides the following **static** methods that may used to convert the data type:
 
-    string ScriptRunningMachine.ConvertToString(object obj);
-    bool ScriptRunningMachine.GetBoolValue(object obj);
-    double ScriptRunningMachine.GetDoubleValue(object obj);    
+    string ConvertToString(object obj);
+    bool GetBoolValue(object obj);
+    double GetDoubleValue(object obj);    
     float GetFloatValue(object obj);
     int GetIntValue(object obj);
     long GetLongValue(object obj);
-    int ScriptRunningMachine.GetIntParam(object[] args, int index, long def)
-    long ScriptRunningMachine.GetLongParam(object[] args, int index, long def)
+    int GetIntParam(object[] args, int index, long def)
+    long GetLongParam(object[] args, int index, long def)
 
 ## Check ScriptRunningMachine status
 
