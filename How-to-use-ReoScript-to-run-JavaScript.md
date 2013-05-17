@@ -9,11 +9,11 @@ And import this namespace:
 
     using Unvell.ReoScript;
 
-There is a main class named [ScriptRunningMachine](ScriptRunningMachine) available in ReoScript, you need use it to load/run script.
+There is a main class named [[ScriptRunningMachine]] available in ReoScript, you need use it to load/run script.
 
     ScriptRunningMachine srm = new ScriptRunningMachine();
 
-Now there is a script run-time machine and default context was be created. (Learn more about [ScriptRunningMachine](ScriptRunningMachine))
+Now there is a script run-time machine and default context was be created. (Learn more about [[ScriptRunningMachine]])
 
     srm.Run("alert('hello world!');");
 
@@ -21,9 +21,9 @@ A message box with text 'hello world' will be display.
 
 ### Difference between JavaScript and ReoScript
 
-There is a brief of what the different between ReoScript and JavaScript:
+There is a brief of what the difference between ReoScript and JavaScript:
 
-1. ReoScript requests more stricter syntax check. Except [block](Language-Specification) (non-anonymous function, if, for, switch and etc.), all [Sentences](Language-Specification) in ReoScript should be end with semicolons.
+1. ReoScript requests more stricter syntax check. Except [block](Language-Specification#block) (non-anonymous function, if, for, switch and etc.), all [[Sentences]] in ReoScript should be end with semicolons.
 
         function count() { return 10 }         // error
         function count() { return 10; }        // ok
