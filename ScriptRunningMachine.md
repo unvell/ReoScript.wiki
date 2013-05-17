@@ -173,7 +173,7 @@ And it is possible to call function that belongs to an object by passing the obj
 
 ### Retrieve data from script returning
 
-In the following cases you may getting a return value from script, or deal with an argument that passed from extended function, you should convert the data type into .Net type.
+In the following cases if you getting a return value from script, or deal with an argument that passed from extended function, you may need to convert the data type into .Net type.
 
     object result = srm.Run(string script);
     object result = srm.CalcExpression(string expression);
