@@ -23,4 +23,4 @@ ReoScript runs specified script from string or file which specified by your appl
 
 ### Run script in your application
 
-See [How to run script in your application](How to use ReoScript to run JavaScript).
+* See [How to run script in your application](How to use ReoScript to run JavaScript).
