@@ -9,6 +9,10 @@ Application integrated with ReoScript engine will be able to do:
  * Provide an ability for your user to write scripts
  * Implement partial feature of entire application 
 
-### How does ReoScript work
+ReoScript contains the following main components:
 
-ReoScript runs specified script from string or file. 
+ * ReoScript Core (Unvell.ReoScript.dll)
+ * ReoScript GUI Editor (Unvell.ReoScriptEditor.dll)
+ * ReoScript Console Runner (ReoScript.exe)
+
+ReoScript runs specified script from string or file which specified by your application. Think about how do you plan to support script to be executed in your application.
