@@ -60,12 +60,11 @@ ReoScript also support run script file from Windows Console using [Console Runne
     - [Statements](wiki/Statements)
     - [String Number and Boolean](wiki/String-Number-and-Boolean)
     - [import keyword](wiki/import-keyword)
-    - [Constructor And Initializer](Constructor-And-Initializer)
+    - [Constructor And Initializer](wiki/Constructor-And-Initializer)
     - [Lambda Expression](wiki/Lambda-Expression)
+    - [Error Handling](wiki/Error-Handling)
 * [JSON](wiki/JSON)
 * [Enumerator](wiki/Enumerator)
-* [Constructor And Initializer](Constructor And Initializer)
-* [Error Handling](wiki/Error-Handling)
 
 #### Integrate with .Net
 
