@@ -115,7 +115,7 @@ Or call it using following syntax:
 
 #### Add variable into GlobalObject
 
-Modify SRM in .Net program:
+To modify the global object in .Net program:
 
     srm["k"] = 10;
 
@@ -163,7 +163,7 @@ e.g.:
      
     srm.InvokeFunctionIfExisted("hello", "world");
    
-The message box with the text below will be display:
+The message box with the text below will be displayed:
     
     hello world!
 
