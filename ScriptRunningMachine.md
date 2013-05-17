@@ -170,7 +170,29 @@ The message box with the text below will be displayed:
 And it is possible to call function that belongs to an object by passing the object as below:
 
     srm.InvokeFunctionIfExisted(object, "hello", "world");
+
+### Retrieve data from script returning
+
+In the following cases you may getting a return value from script, or deal with an argument that passed from extended function, you should convert the data type into .Net type.
+
+    object result = srm.Run(string script);
+    object result = srm.CalcExpression(string expression);
     
+    srm["func"] = new NativeFunctionObject("func", (ctx, owner, args) => {
+        object arg1 = args[0];
+    });
+
+[[ScriptRunningMachine]] provides the following **static** methods that may used to convert the data type:
+
+    string ScriptRunningMachine.ConvertToString(object obj);
+    bool ScriptRunningMachine.GetBoolValue(object obj);
+    double ScriptRunningMachine.GetDoubleValue(object obj);    
+    float GetFloatValue(object obj);
+    int GetIntValue(object obj);
+    long GetLongValue(object obj);
+    int ScriptRunningMachine.GetIntParam(object[] args, int index, long def)
+    long ScriptRunningMachine.GetLongParam(object[] args, int index, long def)
+
 ## Check ScriptRunningMachine status
 
 ### IsRunning
