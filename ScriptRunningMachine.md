@@ -60,7 +60,9 @@ If you could expect your script will be executed for many times, per-execute you
 
     CompiledScript code = srm.Compile(script);
     ...
-    srm.RunCompiledScript(code); 
+    for (int i = 0; i < 10; i++) {
+        srm.RunCompiledScript(code); 
+    }
 
 ## Data exchange with .Net program
 
