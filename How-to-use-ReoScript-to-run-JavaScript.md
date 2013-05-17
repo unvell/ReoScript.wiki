@@ -19,7 +19,7 @@ Now there is a script run-time machine and default context was be created. (Lear
 
 A message box with text 'hello world' will be display.
 
-### Different between JavaScript and ReoScript
+### Difference between JavaScript and ReoScript
 
 There is a brief of what the different between ReoScript and JavaScript:
 
