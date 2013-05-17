@@ -1,10 +1,10 @@
-The built-in function **setTimeout** and **setInterval** calls specified function after a given milliseconds. These two functions forces the [ScriptRunningMachine](ScriptRunningMachine) to start a new thread to continue run script. 
+The built-in function **setTimeout** and **setInterval** calls specified function after a specified milliseconds. These two functions forces the [ScriptRunningMachine](ScriptRunningMachine) to start a new thread to continue run script. 
 
 The **setTimeout** and **setInterval** functions performs asynchronous calling in ReoScript.
 
 ### setTimeout
 
-_setTimeout_ function calls specified code **once** after a given milliseconds.
+_setTimeout_ function runs specified code **once** after a specified milliseconds.
 
     function start() { }
     setTimeout(start, 1000);        // call 'start' after one second
@@ -17,7 +17,7 @@ _setTimeout_ returns a counter which could be used when you want to cancel the a
 
 ### setInterval
 
-_setInterval_ function calls specified code **every** given milliseconds.
+_setInterval_ function runs specified code at specified intervals (in milliseconds).
 
     function show_current_time() {
         console.log('the time is ' + new Date());
@@ -60,4 +60,3 @@ ReoScript allows you pass arguments when you calling setTimeout or setInterval f
     }
 
     setTimeout(run, 1000, {name: 'obj1'});
-
