@@ -31,10 +31,14 @@ There is a brief of what the different between ReoScript and JavaScript:
         var a = function() { return 10; }      // error
         var a = function() { return 10; };     // ok
 
+    See about [Language Specification](Language-Specification).
+
 2. [GlobalObject](GlobalObject) named _window_ in JavaScript but named _script_ in ReoScript.
 
         window.hello = function() { };         // JavaScript
         script.hello = function() { };         // ReoScript
+
+    See about [GlobalObject](GlobalObject).
 
 3. Iteration for...in works on Array will return element self.
 
