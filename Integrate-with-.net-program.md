@@ -33,4 +33,5 @@ ReoScript provides the ability to execute script for your application. If you pl
     * Run script from Stream
 
             srm.Load(new NetworkStream(...));
+
 See [ScriptRunningMachine](ScriptRunningMachine).
