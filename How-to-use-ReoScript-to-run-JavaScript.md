@@ -36,7 +36,7 @@ There is a brief of what the different between ReoScript and JavaScript:
         window.hello = function() { };         // JavaScript
         script.hello = function() { };         // ReoScript
 
-3. Iteration for...in works on Array will return element self 
+3. Iteration for...in works on Array will return element self.
 
         var arr = [1, 5, 'ok', false];
         for(e in arr) console.log(e);
@@ -51,11 +51,21 @@ There is a brief of what the different between ReoScript and JavaScript:
 
     See about [Enumerator](Enumerator).
 
+5. setTimeout and setInterval in ReoScript supports to pass arguments.
+
+    If you use setTimeout to call a function, you may pass arguments to the function as below:
+
+    function run(obj) {
+        console.log('Object is ' + obj.name);
+    }
+
+    setTimeout(run, 1000, {name: 'obj1'});
+
 4. Regular Expressions currently not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
 
 ### Merge script files
 
-In HTML and JavaScript we could use `<script>` tag to import another script file into current page. Once a script file was be imported, all variables and functions defined in that file will be available for current page. It is also possible to implement same effect in ReoScript by using [import keyword](import-keyword).
+In HTML and JavaScript we could use `<script>` tag to import another script file into current page. Once a script file was be imported, all variables and functions defined in that file will be available for current page. It is also possible to implement same effect in ReoScript by using [import](import-keyword) keyword.
 
 Script File: common.rs
 
@@ -79,4 +89,4 @@ The result is:
 
 ### Run ReoScript in Windows Console
 
-You may also run a file that contains whole ReoScript in Windows Console by [ReoScript Runner](Console-Runner). It available since ReoScript v1.2. (See [ReoScript Runner](Console-Runner))
+You may also run a file that contains whole ReoScript in Windows Console by [ReoScript Runner](Console-Runner). It was available since ReoScript 1.2. (See [ReoScript Runner](Console-Runner))
