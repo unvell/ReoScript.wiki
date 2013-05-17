@@ -20,3 +20,7 @@ ReoScript contains the following main components:
  * ReoScript Console Runner (ReoScript.exe)
 
 ReoScript runs specified script from string or file which specified by your application. Think about how do you plan to support script to be executed in your application.
+
+### Getting Started
+
+ * [Run script in your application](How to use ReoScript to run JavaScript)
