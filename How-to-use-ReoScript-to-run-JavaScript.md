@@ -31,14 +31,14 @@ There is a brief of what the difference between ReoScript and JavaScript:
         var a = function() { return 10; }      // error
         var a = function() { return 10; };     // ok
 
-    See about [Language Specification](Language-Specification).
+    See about [[Language Specification]].
 
 2. [GlobalObject](GlobalObject) named _window_ in JavaScript but named _script_ in ReoScript.
 
         window.hello = function() { };         // JavaScript
         script.hello = function() { };         // ReoScript
 
-    See about [GlobalObject](GlobalObject).
+    See about [[GlobalObject]].
 
 3. Iteration for...in works on Array will return element self.
 
@@ -53,7 +53,7 @@ There is a brief of what the difference between ReoScript and JavaScript:
         2               ok
         3               false
 
-    See about [Enumerator](Enumerator).
+    See about [[Enumerator]].
 
 5. setTimeout and setInterval in ReoScript supports to pass arguments.
 
@@ -65,7 +65,7 @@ There is a brief of what the difference between ReoScript and JavaScript:
 
         setTimeout(run, 1000, {name: 'obj1'});
 
-   See about [Enhanced Async-Calling](Enhanced-Async-Calling).
+   See about [[Enhanced Async-Calling]].
 
 4. Regular Expressions currently not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
 
