@@ -1,22 +1,22 @@
 ### What is WorkMode
 
-WorkMode is a property of [ScriptRunningMachine](ScriptRunningMachine) to indicate what mode does [ScriptRunningMachine](ScriptRunningMachine) works on. Currently the following mode are available:
+WorkMode is a property of [[ScriptRunningMachine]] to indicate what mode does [[ScriptRunningMachine]] works on. Currently the following mode are available:
 
 * **AllowDirectAccess**
 
-    Allows script to access .Net object directly, such as getting or setting propery value, calling methods and binding events. (default is disable, See DirectAccess)
+    Allows script to access .Net object directly, such as getting or setting propery value, calling methods and binding events. (default is disable, See [[DirectAccess]])
 
 * **AllowImportTypeInScript**
 
-    Allows import .Net Namespaces and Classes in script using 'import' keyword. (default is disable, See CLR Type Importing)
+    Allows import .Net Namespaces and Classes in script using '[import](import-keyword)' keyword. (default is disable, See [[CLR Type Importing]])
 
 * **AutoImportRelationType**
 
-    Allows ReoScript to auto-import the relation types that may used in other imported type. (default is enable)
+    Allows ReoScript to auto-import the related types that may used in other imported type. (default is enable)
 
 * **AllowCLREventBind**
 
-    Allows to auto-bind CLR event. This option works only AllowDirectAccess. (default is disable, See Event Binding)
+    Allows to auto-bind CLR event. This option works only AllowDirectAccess. (default is disable, See [[Event Binding]])
 
 * **IgnoreCLRExceptions**
 
