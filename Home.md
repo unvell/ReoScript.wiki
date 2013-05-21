@@ -69,10 +69,10 @@ ReoScript also support run script file from Windows Console using [Console Runne
         - [WorkMode](wiki/WorkMode)
         - [CoreFeatures](wiki/CoreFeatures)
         - [Standard I/O Interface](wiki/Standard-IO-Interface)
-    * [DirectAccess](wiki/DirectAccess)
     * [ObjectValue](wiki/ObjectValue)
-    * [NativeFunctionObject](wiki/NativeFunctionObject)
+    * [DirectAccess](wiki/DirectAccess)
     * [Property Getter and Setter](wiki/Property-Getter-and-Setter)
+    * [NativeFunctionObject](wiki/NativeFunctionObject)
     * [CLR Event Binding](wiki/CLR-Event-Binding)
 
 ## What is the new?
