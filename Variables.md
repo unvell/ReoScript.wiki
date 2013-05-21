@@ -15,7 +15,7 @@ For example:
 
 ### Declaration List
 
-Variables be declared in same scope if _var_ keyword be specified.
+Variables be declared in same scope if _var_ keyword to be specified.
 
     var c = 20, d;      // declare 'c' and 'd' in current call-scope, set 'c' to 20 and 'd' to null
 
