@@ -6,7 +6,7 @@ where
 
  * **var** keyword used to declare whether the variable is required to store in current call-scope.
  * **identifier** is the name of variable, composed by digits, letters, $ and _.
- * **expression** used to initialize this variable. The value of expression will be evaluated. A null value will be null if expression is ignored.
+ * **expression** used to initialize this variable. The value of expression will be evaluated. A null value will be set if expression is ignored.
 
 For example:
 
