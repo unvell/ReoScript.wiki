@@ -21,4 +21,4 @@ ReoScript contains the following main components:
 
 #### Integrate with your application
 
-ReoScript runs specified scripts from string, file or other source that could be specified by your application. See how to [integrate ReoScript in your application](Integrate-with-.Net-program).
+ReoScript runs specified scripts from string, file or other source that could be specified by your application. See [How to integrate ReoScript in your application](Integrate-with-.Net-program).
