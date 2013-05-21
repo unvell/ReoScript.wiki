@@ -1,30 +1,27 @@
-#### How To
 
-* [How to use ReoScript to run JavaScript](How-to-use-ReoScript-to-run-JavaScript)
-* [How to integrate with .Net program](Integrate-with-.Net-program)
-* [How to extend function for script in .Net program](How-to-extend-function-for-script)
-* [How to run script in Windows Console](Console Runner)
-
-#### Usage
-
-* [Language Specification](Language-Specification)
-    - [Statements](Statements)
-    - [import keyword](import-keyword)
-    - [Lambda Expression](Lambda-Expression)
-    - [String Number and Boolean](String-Number-and-Boolean)
-* [[JSON]]
-* [[Enumerator]]
-* [Constructor And Initializer](Constructor And Initializer)
-* [[Error Handling]]
-
-#### Integrate with .Net
-
-* [ScriptRunningMachine](ScriptRunningMachine)
-    - [WorkMode](WorkMode)
-    - [CoreFeatures](CoreFeatures)
-    - [Standard I/O Interface](Standard-IO-Interface)
-* [DirectAccess](DirectAccess)
-* [ObjectValue](ObjectValue)
-* [NativeFunctionObject](NativeFunctionObject)
-* [Property Getter and Setter](Property-Getter-and-Setter)
-* [CLR Event Binding](CLR-Event-Binding)
+* Getting Started
+    * [[How to use ReoScript to run JavaScript]]
+    * [How to integrate with .Net program](wiki/Integrate-with-.Net-program)
+    * [How to extend function for script in .Net program](wiki/How-to-extend-function-for-script)
+    * [How to run script in Windows Console](wiki/Console Runner)
+* [Language Specification](wiki/Language-Specification)
+    - [[Statements]]
+    - [[Variables]]
+    - [[Functions]]
+    - [[String Number and Boolean]]
+    - [[Constructor And Initializer]]
+    - [[Enumerator]]
+    - [[Lambda Expression]]
+    - [[import keyword]]
+    - [[Error Handling]]
+    - [[JSON]]
+* Integrate with .Net
+    * [[ScriptRunningMachine]]
+        - [[WorkMode]]
+        - [[CoreFeatures]]
+        - [Standard I/O Interface](wiki/Standard-IO-Interface)
+    * [[ObjectValue]]
+    * [[DirectAccess]]
+    * [[Property Getter and Setter]]
+    * [[NativeFunctionObject]]
+    * [[CLR Event Binding]]
