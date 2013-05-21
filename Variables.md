@@ -21,7 +21,7 @@ Variables be declared in same scope if _var_ keyword be specified.
 
 ### Call-scope
 
-A call-scope is a list of call-scope session of function calling, which be created at starting to call function and destroyed  at ending to call function.
+A call-scope is a session of function calling, which be created at function calling start and destroyed at function calling end.
 
 For example, assume that there is 'hello' in script:
 
@@ -46,5 +46,21 @@ When we to call this function using `hello();`:
     // resume root call-scope
     ...
 
+#### Override 
 
+A variable declared with _var_ keyword in inner scope will always overrides a variable that declared in outer scope. For example:
+
+    var a = 10;
     
+    function hello() {
+        var a = 20;
+        console.log('a = ' + a);
+    }
+
+    hello();
+
+The result is:
+
+    a = 20
+
+
