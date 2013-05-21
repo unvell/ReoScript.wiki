@@ -49,15 +49,11 @@ ReoScript also support run script file from Windows Console using [Console Runne
 
 ### Development Documents
 
-#### How To
-
-* [How to use ReoScript to run JavaScript](wiki/How-to-use-ReoScript-to-run-JavaScript)
-* [How to integrate with .Net program](wiki/Integrate-with-.Net-program)
-* [How to extend function for script in .Net program](wiki/How-to-extend-function-for-script)
-* [How to run script in Windows Console](wiki/Console Runner)
-
-#### Usage
-
+* Getting Started
+    * [How to use ReoScript to run JavaScript](wiki/How-to-use-ReoScript-to-run-JavaScript)
+    * [How to integrate with .Net program](wiki/Integrate-with-.Net-program)
+    * [How to extend function for script in .Net program](wiki/How-to-extend-function-for-script)
+    * [How to run script in Windows Console](wiki/Console Runner)
 * [Language Specification](wiki/Language-Specification)
     - [Statements](wiki/Statements)
     - [String Number and Boolean](wiki/String-Number-and-Boolean)
@@ -67,18 +63,16 @@ ReoScript also support run script file from Windows Console using [Console Runne
     - [import keyword](wiki/import-keyword)
     - [Error Handling](wiki/Error-Handling)
     - [JSON](wiki/JSON)
-
-#### Integrate with .Net
-
-* [ScriptRunningMachine](wiki/ScriptRunningMachine)
-    - [WorkMode](wiki/WorkMode)
-    - [CoreFeatures](wiki/CoreFeatures)
-    - [Standard I/O Interface](wiki/Standard-IO-Interface)
-* [DirectAccess](wiki/DirectAccess)
-* [ObjectValue](wiki/ObjectValue)
-* [NativeFunctionObject](wiki/NativeFunctionObject)
-* [Property Getter and Setter](wiki/Property-Getter-and-Setter)
-* [CLR Event Binding](wiki/CLR-Event-Binding)
+* Integrate with .Net
+    * [ScriptRunningMachine](wiki/ScriptRunningMachine)
+        - [WorkMode](wiki/WorkMode)
+        - [CoreFeatures](wiki/CoreFeatures)
+        - [Standard I/O Interface](wiki/Standard-IO-Interface)
+    * [DirectAccess](wiki/DirectAccess)
+    * [ObjectValue](wiki/ObjectValue)
+    * [NativeFunctionObject](wiki/NativeFunctionObject)
+    * [Property Getter and Setter](wiki/Property-Getter-and-Setter)
+    * [CLR Event Binding](wiki/CLR-Event-Binding)
 
 ## What is the new?
 
