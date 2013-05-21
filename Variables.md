@@ -44,7 +44,20 @@ When we to call this function using `hello();`:
                        // 'a' will also be destoryed
 
     // resume root call-scope
-    ...
+    var c = hello();   // return value copied to 'c'
+    var c = a;         // null, there is no 'a'
+
+#### Scope Access
+
+All variables declared in outer scope could be available in inner scope.
+
+    var a = 10, b = 5;
+
+    function hello() {
+        return a + b;           // access 'a' and 'b' from outer scope
+    }
+
+    var c = hello();            // 'c' is 15
 
 #### Override 
 
@@ -63,4 +76,16 @@ The result is:
 
     a = 20
 
+#### Global Object
+
+Variable declared in most outer scope will be stored as property to global object, that could be used as global variable.
+
+    var a = 10;
+
+    function hello() {
+        var b = a + 5;         // 'a' is global variable
+        return b;
+    }
+
+    var c = hello();           // 'c' is 15
 
