@@ -55,6 +55,7 @@ ReoScript also support run script file from Windows Console using [Console Runne
     * [How to extend function for script in .Net program](wiki/How-to-extend-function-for-script)
     * [How to run script in Windows Console](wiki/Console Runner)
 * [Language Specification](wiki/Language-Specification)
+    - [[Variables]]
     - [Statements](wiki/Statements)
     - [String Number and Boolean](wiki/String-Number-and-Boolean)
     - [Constructor And Initializer](wiki/Constructor-And-Initializer)
