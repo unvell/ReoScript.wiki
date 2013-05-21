@@ -12,7 +12,7 @@ where _argument-list_ is
 
     variable[, variable]*
 
-See more about [[Statements]].
+See full [[Language Specification]].
 
 For example:
 
