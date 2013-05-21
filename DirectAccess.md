@@ -14,7 +14,7 @@ By default, [ScriptRunningMachine](ScriptRunningMachine) disallows script to acc
 
 ## Using DirectAccess
 
-For demo how to use DirectAccess, we define a class in .Net:
+Assume that we have a class in .Net as below:
 
     public class User 
     {
