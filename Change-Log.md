@@ -1,6 +1,6 @@
 v1.2  5/15/2013
  - New: [Error handling supported](Error Handling) (Error object and try/catch/finally/throw)
- - New: Add '[Boolean](String-Number-and-Boolean)' internal function
+ - New: Add `[Boolean](String-Number-and-Boolean)` internal function
  - New: Add 'instanceof' keyword, check whether object is instance of a constructor function
  - New: Add '===' and '!==' operators (strict compared by C# Runtime)
  - New: Add Array constructor to support elements
