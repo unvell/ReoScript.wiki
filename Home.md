@@ -50,30 +50,31 @@ ReoScript also support run script file from Windows Console using [Console Runne
 ### Development Documents
 
 * Getting Started
-    * [How to use ReoScript to run JavaScript](wiki/How-to-use-ReoScript-to-run-JavaScript)
+    * [[How to use ReoScript to run JavaScript]]
     * [How to integrate with .Net program](wiki/Integrate-with-.Net-program)
     * [How to extend function for script in .Net program](wiki/How-to-extend-function-for-script)
     * [How to run script in Windows Console](wiki/Console Runner)
 * [Language Specification](wiki/Language-Specification)
+    - [[Statements]]
     - [[Variables]]
-    - [Statements](wiki/Statements)
-    - [String Number and Boolean](wiki/String-Number-and-Boolean)
-    - [Constructor And Initializer](wiki/Constructor-And-Initializer)
-    - [Enumerator](wiki/Enumerator)
-    - [Lambda Expression](wiki/Lambda-Expression)
-    - [import keyword](wiki/import-keyword)
-    - [Error Handling](wiki/Error-Handling)
-    - [JSON](wiki/JSON)
+    - [[Functions]]
+    - [[String Number and Boolean]]
+    - [[Constructor And Initializer]]
+    - [[Enumerator]]
+    - [[Lambda Expression]]
+    - [[import keyword]]
+    - [[Error Handling]]
+    - [[JSON]]
 * Integrate with .Net
-    * [ScriptRunningMachine](wiki/ScriptRunningMachine)
-        - [WorkMode](wiki/WorkMode)
-        - [CoreFeatures](wiki/CoreFeatures)
+    * [[ScriptRunningMachine]]
+        - [[WorkMode]]
+        - [[CoreFeatures]]
         - [Standard I/O Interface](wiki/Standard-IO-Interface)
-    * [ObjectValue](wiki/ObjectValue)
-    * [DirectAccess](wiki/DirectAccess)
-    * [Property Getter and Setter](wiki/Property-Getter-and-Setter)
-    * [NativeFunctionObject](wiki/NativeFunctionObject)
-    * [CLR Event Binding](wiki/CLR-Event-Binding)
+    * [[ObjectValue]]
+    * [[DirectAccess]]
+    * [[Property Getter and Setter]]
+    * [[NativeFunctionObject]]
+    * [[CLR Event Binding]]
 
 ## What is the new?
 
