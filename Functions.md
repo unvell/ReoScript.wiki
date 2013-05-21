@@ -62,10 +62,10 @@ This function can also be called with different number of arguments:
 
     var z = plus(1, 2);           // calling is OK, but 'z' is NaN since 'c' is null
 
-Arguments that not specified in calling statement will be set to null automatically. The 'a + b + c' will returns NaN because 'c' is null(+ operation does not work with numbers and null). To solve this issue, you could:
+Arguments that not specified in calling statement will be set to null automatically. The `a + b + c` will returns `NaN` because `c` is null(+ operation does not work with numbers and null). To solve this issue, you could:
 
 1. Check arguments that be specified or not
-2. Use '__args__' system variable
+2. Use `__args__` system variable
 
 For example:
 
