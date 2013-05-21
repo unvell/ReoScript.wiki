@@ -19,8 +19,6 @@ ReoScript contains the following main components:
  * ReoScript GUI Editor (Unvell.ReoScriptEditor.dll)
  * ReoScript Console Runner (ReoScript.exe)
 
-ReoScript runs specified script from string or file which specified by your application. Think about how do you plan to support script to be executed in your application.
+#### Integrate with your application
 
-### Run script in your application
-
-* See [How to run script in your application](How to use ReoScript to run JavaScript).
+ReoScript runs specified scripts from string, file or other source that could be specified by your application. See how to [integrate ReoScript in your application](Integrate-with-.Net-program).
