@@ -24,7 +24,7 @@ ReoScript Core is main module and script engine of ReoScript which contains:
 
 * **[[ScriptRunningMachine]]** The class of run-time engine to run and manage scripts
 * **ScriptDebugger** A debugger used to debug ReoScript
-* **Lexer and Parser** implemented using [ANLTR 3](3rd-Party-Licenses)
+* **Lexer and Parser** implemented using [ANTLR 3](3rd-Party-Licenses)
 * **Core Script Library** Some core script library supported by ReoScript Core
     * core.rs - Core scripts (defining `Math.PI` and etc.)
     * debug.rs - Debugger scripts (defining `debug.assert` and etc.)
