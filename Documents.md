@@ -1,5 +1,5 @@
-
 * Getting Started
+    * [[What is ReoScript]]
     * [[How to use ReoScript to run JavaScript]]
     * [How to integrate with .Net program](wiki/Integrate-with-.Net-program)
     * [How to extend function for script in .Net program](wiki/How-to-extend-function-for-script)
