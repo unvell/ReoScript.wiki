@@ -75,13 +75,20 @@ For example:
     srm["MyClass"] = new TypedNativeFunctionObject(typeof(MyObject), "MyObject", (ctx, owner, args) =>
     {
         // code in here executed by normal function calling like 'MyClass()'
-        FunctionObject fun = owner as FunctionObject;
-        return fun;
+        MyObject obj = owner as MyObject;
+        return obj;
     }, (proto) =>
     {
         // code in here executed by prototype of this constructor to be created first time
         proto["method_in_prototype"] = new NativeFunctionObject(...);
     });
+
+Create instance in script as below:
+
+    var obj = new MyClass();
+
+    debug.assert(typeof obj == 'object');
+    debug.assert(obj instanceof MyClass);
 
 #### See Also
 
