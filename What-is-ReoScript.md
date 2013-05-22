@@ -22,7 +22,7 @@ ReoScript contains the following components:
 
 ReoScript Core is main module and script engine of ReoScript which contains:
 
-* **[[ScriptRunningMachine]]** Script run-time engine to run and manage scripts
+* **[[ScriptRunningMachine]]** The class of run-time engine to run and manage scripts
 * **ScriptDebugger** A debugger used to debug ReoScript
 * **Lexer and Parser** implemented using [ANLTR 3](3rd-Party-Licenses)
 * **Core Script Library** Some core script library supported by ReoScript Core
