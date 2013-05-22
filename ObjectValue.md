@@ -48,7 +48,7 @@ The result is:
 
 To add method into object in .Net program, see [NativeFunctionObject](NativeFunctionObject).
 
-### Using custom .Net type instead of ObjectValue
+## Using custom .Net type instead of ObjectValue
 
 To use your own .Net type instead of ObjectValue you need make your class inheriting from ObjectValue.
 
