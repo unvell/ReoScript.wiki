@@ -250,6 +250,10 @@ Method added into prototype of `Function` are available to all the functions:
 
     fun1.do();
 
+The output is:
+
+    hello world
+
 ### call Method 
 
 `call` method used to call a function and change its `this` by specified object. For example:
@@ -265,11 +269,9 @@ Method added into prototype of `Function` are available to all the functions:
 
 Call this function by following attempts:
 
-    obj1.whoami();      // 'I am Alfred'
-    whoami.call(obj1);  // 'I am Ken'
-    whoami.call(obj2);  // 'I am Ryu'
+    obj1.whoami();          // 'I am Alfred'    (normal method)
+    whoami.call(obj2);      // 'I am Ken'       (set owner by call method)
+    whoami.call(obj3);      // 'I am Ryu'       (set owner by call method)
     
-
-The result is:
 
    
