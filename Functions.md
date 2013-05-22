@@ -169,6 +169,49 @@ Anonymous function must be defined, assigned to a variable or property, or calle
     function() { };                   // error: not is a valid expression-statement, it needs left-hand
     function() { } ();                // OK: call an anonymous function immediately
 
+#### Method to object
+
+Anonymous function defined as property to an object can be used like method to an object. For example:
+
+    var obj = new Object();
+
+    obj.hello = function() { 
+         console.log('hello world');
+    };
+
+After calling this method, the `hello world` will be printed out in console.
+
+    obj.hello();
+
+Method is also a function and a variable so you could pass the function to another object:
+
+    var obj2 = new Object();
+    obj2.sayHello = obj.hello;
+
+Then call this method:
+
+    obj2.sayHello();
+
+The `hello world` will be printed out in console.
+
+#### this keyword
+
+`this` keyword used in function (also global scope) always points to the owner object of the function. For example:
+
+    var obj = new Object();
+    obj.name = 'guest';         // set property 'name' to 'guest'
+    obj.whoami = function() {
+        console.log("I am " + this.name);
+    };
+
+Then call this method:
+
+    obj.whoami();
+
+The output is:
+
+    I am guest
+
 #### Self-Executing Anonymous Function
 
 Self-Executing Anonymous Function allows to define an anonymous function and call it immediately. For example:
@@ -179,3 +222,54 @@ Self-Executing Anonymous Function allows to define an anonymous function and cal
     } ();
 
 The code runs in self-executing anonymous function will force the variables to be defined in inner function scope, the variables will do not effect the variables outside function scope.
+
+### Function wrapper object
+
+There is a function named `Function` existed in global object. The `Function` is the wrapper object to all of functions.
+
+    function Function() {
+    }
+
+All of functions are the instance of `Function`:
+
+    function fun1() { }
+    var fun2 = function() { };
+
+    debug.assert(fun1 instanceof Function);     // true
+    debug.assert(fun2 instanceof Function);     // true
+
+Method added into prototype of `Function` are available to all the functions:
+
+    Function.prototype.do = function() {
+        this();
+    };
+
+    var fun1 = function() {
+        console.log('hello world');
+    };
+
+    fun1.do();
+
+### call Method 
+
+`call` method used to call a function and change its `this` by specified object. For example:
+
+    function whoami() {
+        console.log('I am ' + this.name);    // use 'this' keyword to get name property from owner object
+    }
+
+    // we have two objects
+    var obj1 = {name: 'Alfred', whoami: whoami};
+    var obj2 = {name: 'Ken'};
+    var obj3 = {name: 'Ryu'};
+
+Call this function by following attempts:
+
+    obj1.whoami();      // 'I am Alfred'
+    whoami.call(obj1);  // 'I am Ken'
+    whoami.call(obj2);  // 'I am Ryu'
+    
+
+The result is:
+
+   
