@@ -85,6 +85,7 @@ For example:
 
 #### See Also
 
-* [JSON](JSON)
-* [DirectAccess](DirectAccess)
-* [WorkMode](WorkMode)
+* [[ScriptRunningMachine]]
+* [[WorkMode]]
+* [[DirectAccess]]
+* [[JSON]]
