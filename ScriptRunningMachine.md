@@ -10,7 +10,7 @@ ScriptRunningMachine will be created with default Standard Features. If you want
 
     ScriptRunningMachine srm = new ScriptRunningMachine(CoreFeatures.FullFeatures);
 
-See [CoreFeatures](CoreFeatures) for more details.
+See [[CoreFeatures]] for more details.
 
 ## Using ScriptRunningMachine to Run Script
 
@@ -27,7 +27,7 @@ ScriptRunningMachine provides two types of method to run script:
 * object Run(string script)
 * object Run(FileInfo fileInfo)
 
-_Load_ method used to load script library, run script without return final result. _Run_ method usually used to run a piece of code of script, such as invoking function of script and retrieving return value.
+`Load` method used to load script library, run script without return final result. `Run` method usually used to run a piece of code of script, such as invoking function of script and retrieving return value.
 
 ### Run script from string
 
@@ -46,7 +46,7 @@ _Load_ method used to load script library, run script without return final resul
 
 ### Calculate Expression
 
-You may use _srm.CalcExpression_ to calculate an expression and get the result. (See [Language Specification](Language-Specification) about Expression)
+You may use `srm.CalcExpression` to calculate an expression and retrieve its result. (See [[Language Specification]] about Expression)
 
     object result = srm.CalcExpression("2 * (3 + 4)");
 
@@ -72,15 +72,15 @@ There is an invisible object always existed in script context. For example:
 
     a = 10;    // assume 'a' does not exist
 
-If we use the following code to view the value of 'a' in JavaScript:
+If we use the following code to view the value of `a` in JavaScript:
 
     console.log(window.a);
 
-Then '10' will be printed out in console:
+Then `10` will be printed out in console:
 
     10
 
-In fact, 'a' is defined as a property which belongs to the global object _window_. In ReoScript, the global object called _script_:
+In fact, `a` is defined as a property which belongs to the global object `window`. In ReoScript, the global object called `script`:
 
     debug.assert( a === script.a );
 
@@ -129,7 +129,7 @@ The result is:
 
 #### Add function into GlobalObject
 
-To define a function which created in .Net but be used in script, you may use [NativeFunctionObject](NativeFunctionObject) class. 
+To define a function which created in .Net but be used in script, you may use [[NativeFunctionObject]] class. 
 
     srm["exec"] = new NativeFunctionObject("exec", (ctx, owner, args) =>
     {
@@ -155,7 +155,7 @@ If there is function defined in script:
       alert('hello ' + arg + '!');
     }
 
-It is able to call from .Net program by calling _srm.InvokeFunctionIfExisted_ method:
+It is able to call from .Net program by calling `srm.InvokeFunctionIfExisted` method:
     
     srm.InvokeFunctionIfExisted(string functionName, params object[] args);
     
@@ -208,7 +208,7 @@ IsRunning is a property of ScriptRunningMachine to indicate whether the script c
       }
     }
 
-This script will keep check _request_quit_ flag every one second. If _request_quit_ is false, _setTimeout_ will be invoked and an asynchronous-calling will be performed. This script will keeps running after _check_run_ be invoked until _request_quit_ be set to true, so we need to know whether the script executing is finished or not.
+This script will keep check `request_quit` flag every one second. If `request_quit` is false, `setTimeout` will be invoked and an asynchronous-calling will be performed. This script will keeps running after `check_run` be invoked until `request_quit` be set to true, so we need to know whether the script executing is finished or not.
 
     bool running = srm.IsRunning;
 
@@ -216,12 +216,14 @@ If running is true, it means script is running now.
 
 ### ForceStop
 
-If script is running and you want to kill it, you may use _ForceStop_ method:
+If script is running and you want to kill it, you may use `ForceStop` method:
 
     if (srm.IsRunning)
     {
         srm.ForceStop();
     }
+
+See [[Enhanced Async-Calling]].
 
 ## Standard I/O Interface
 
@@ -234,7 +236,7 @@ There are 4 built-in functions provided for script:
     function __stdinln__() {}         // read a string line from Standard Input
     function __stdoutln__(line) {}    // write a string line to Standard Output
 
-The _console_ object wraps these functions:
+The `console` object wraps these functions:
 
     console.read = function() { return __stdin__(); };
     console.readline = function() { return __stdinln__(); };
@@ -263,7 +265,7 @@ One or more _IStandardOutputListener_ could be added into SRM using the followin
 
 ### WorkMode
 
-[WorkMode](WorkMode) is a property of ScriptRunningMachine to decide how the mode does ScriptRunningMachine works on. Like enable or disable [DirectAccess](DirectAccess) feature. (See [WorkMode](WorkMode))
+[[WorkMode]] is a property of ScriptRunningMachine to decide how the mode does ScriptRunningMachine works on. Like enable or disable [[DirectAccess]] feature. (See [[WorkMode]])
 
 ### WorkPath
 
@@ -271,4 +273,4 @@ WorkPath is a property of ScriptRunningMachine to indicate if there is another s
 
 ### CoreFeatures
 
-[CoreFeatures](CoreFeatures) is a property of ScriptRunningMachine to decide what features can be supported for script executing. (See [CoreFeatures](CoreFeatures))
+[[CoreFeatures]] is a property of ScriptRunningMachine to decide what features can be supported for script executing. (See [[CoreFeatures]])
