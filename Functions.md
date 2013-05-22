@@ -98,7 +98,9 @@ The result is:
 
     The-Earth-and-Sun
 
-### Scope
+### Access Scope
+
+#### Available to inner scope
 
 Since function is also an object which be stored as variable or property to another object. The ruler of scope to access and call functions is same as [[Variables]]. All functions defined in outer scope can be called in inner scope. Functions can also defined in local call-scope. For example:
 
