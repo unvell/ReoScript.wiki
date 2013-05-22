@@ -98,6 +98,8 @@ The result is:
 
     The-Earth-and-Sun
 
+> `__args__` called `arguments` in JavaScript.
+
 ### Access Scope
 
 #### Available to inner scope
@@ -166,7 +168,7 @@ A function defined without a specified name is an anonymous function. For exampl
 Anonymous function must be defined, assigned to a variable or property, or called immediately.
 
     var hello = function() { };       // OK
-    function() { };                   // error: not is a valid expression-statement, it needs left-hand
+    function() { };                   // error: is not a valid expression-statement, it needs left-hand
     function() { } ();                // OK: call an anonymous function immediately
 
 #### Method to object
