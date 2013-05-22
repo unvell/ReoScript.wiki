@@ -254,7 +254,7 @@ The output is:
 
     hello world
 
-### call Method 
+### call method 
 
 `call` method used to call a function and change its `this` by specified object. For example:
 
@@ -273,5 +273,12 @@ Call this function by following attempts:
     whoami.call(obj2);      // 'I am Ken'       (set owner by call method)
     whoami.call(obj3);      // 'I am Ryu'       (set owner by call method)
     
+`call` method supports to pass arguments:
 
-   
+    whoami.call(obj2, arg1, arg2, ..., argn);
+
+#### apply method
+
+`apply` method is same as `call` method. only the arguments passed by an array:
+
+    func.apply(owner, [arg1, arg2, ..., argn]);
