@@ -70,8 +70,8 @@ The result is:
 
 3 internal types of data are managed and processed in ReoScript.
 
-- Primitive type (null, number, boolean, string)
-- [ObjectValue](ObjectValue)
+- Primitive type (null, number, boolean, string, object, function)
+- [[ObjectValue]]
 - .Net Objects (available with [DirectAccess](DirectAccess))
 
 ### Primitive type
@@ -82,7 +82,7 @@ ReoScript uses standard ECMAScript/JavaScript data types and wrapper objects.
 
 - Object
 - String
-- [Function](Functions)
+- Function
 - Boolean
 - Number
 - Array
