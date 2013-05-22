@@ -48,6 +48,41 @@ The result is:
 
 To add method into object in .Net program, see [NativeFunctionObject](NativeFunctionObject).
 
+### Using custom .Net type instead of ObjectValue
+
+To use your own .Net type instead of ObjectValue you need make your class inheriting from ObjectValue.
+
+    class MyObject : ObjectValue
+    {
+    }
+
+#### Create instance in .Net program
+
+Add instance into [[ScriptRunningMachine]]:
+
+    srm["obj"] = new MyObject();
+
+#### Create instance in script
+
+To allow script to create an instance of custom .Net type object, you need firstly add a constructor function into script, the constructor function defined in .Net program using TypedNativeFunctionObject class.
+
+Usage:
+
+    new TypedNativeFunctionObject(type, constructor_name, function_body, prototype_builder);
+
+For example:
+
+   srm["MyClass"] = new TypedNativeFunctionObject(typeof(MyObject), "MyObject", (ctx, owner, args) =>
+   {
+       // code in here executed by normal function calling like 'MyClass()'
+       FunctionObject fun = owner as FunctionObject;
+       return fun;
+   }, (proto) =>
+   {
+       // code in here executed by prototype of this constructor to be created first time
+       proto["method_in_prototype"] = new NativeFunctionObject(...);
+   });
+
 #### See Also
 
 * [JSON](JSON)
