@@ -169,3 +169,13 @@ Anonymous function must be defined, assigned to a variable or property, or calle
     function() { };                   // error: not is a valid expression-statement, it needs left-hand
     function() { } ();                // OK: call an anonymous function immediately
 
+#### Self-Executing Anonymous Function
+
+Self-Executing Anonymous Function allows to define an anonymous function and call it immediately. For example:
+
+    function() { 
+        var a = 10, b = 20;
+        console.log('c = ' + (a + b));
+    } ();
+
+The code runs in self-executing anonymous function will force the variables to be defined in inner function scope, the variables will do not effect the variables outside function scope.
