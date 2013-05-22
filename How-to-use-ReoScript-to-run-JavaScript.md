@@ -69,6 +69,8 @@ There is a brief of what the difference between ReoScript and JavaScript:
 
 4. Regular Expressions currently not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
 
+5. _with_ keyword is not supported in ReoScript.
+
 ### Merge script files
 
 In HTML and JavaScript we could use `<script>` tag to import another script file into current page. Once a script file was be imported, all variables and functions defined in that file will be available for current page. It is also possible to implement same effect in ReoScript by using [import](import-keyword) keyword.
