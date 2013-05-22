@@ -12,7 +12,7 @@ where _argument-list_ is
 
     identifier[, identifier]*
 
-See full [[Language Specification]].
+See [[Language Specification]].
 
 For example:
 
