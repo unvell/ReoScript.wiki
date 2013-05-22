@@ -145,7 +145,7 @@ Notice that `inner` is not a property of `outer`:
     outer.inner();             // error
 
 Since `outer.inner` is null so you will get an error `function outer() {...} has no method 'inner'`.
-There is *no way to call an inner function from outside scope*, the inner function is only available to the scope itself.
+There is *no way to call an inner function from outside scope*, the inner function is only available to the scope where contains itself.
 
 #### Recursive
 
