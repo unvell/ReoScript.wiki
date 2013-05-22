@@ -198,7 +198,7 @@ The `hello world` will be printed out in console.
 
 #### this keyword
 
-`this` keyword used in function (also global scope) always points to the owner object of the function. For example:
+The _this_ keyword used in function (also global scope) always points to the owner object of the function. For example:
 
     var obj = new Object();
     obj.name = 'guest';         // set property 'name' to 'guest'
@@ -223,7 +223,7 @@ Self-Executing Anonymous Function allows to define an anonymous function and cal
         console.log('c = ' + (a + b));
     } ();
 
-The code runs in self-executing anonymous function will force the variables to be defined in inner function scope, the variables will do not effect the variables outside function scope.
+The code runs in self-executing anonymous function will force the variables to be defined in inner function scope, the variables will do not effect the variables defined in outer function scope.
 
 ### Function wrapper object
 
