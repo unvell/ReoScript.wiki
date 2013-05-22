@@ -73,7 +73,7 @@ For example:
         return c == null ? (a + b) : (a + b + c);
     }
 
-Or you could use an argument array `__args__`, it is an array of all of variables:
+Or you could use an argument array `__args__`, it is an array contains all of variables:
 
     function plus(a, b, c) {
         return __args__.length == 3 ? (a + b + c) : (a + b);
