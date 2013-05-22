@@ -82,7 +82,7 @@ ReoScript uses standard ECMAScript/JavaScript data types and wrapper objects.
 
 - Object
 - String
-- [[Function]]
+- [Function](Functions)
 - Boolean
 - Number
 - Array
