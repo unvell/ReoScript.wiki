@@ -26,9 +26,9 @@ ReoScript Core is main module and script engine of ReoScript which contains:
 * **ScriptDebugger** A debugger used to debug ReoScript
 * **Lexer and Parser** implemented using [ANLTR 3](3rd-Party-Licenses)
 * **Core Script Library** Some core script library supported by ReoScript Core
-    * core.rs - Core scripts (defining Math.PI and etc.)
-    * debug.rs - Debugger scripts (defining debug.assert and etc.)
-    * array.rs - Linq-like array collection script library (defining Array.where and etc.)
+    * core.rs - Core scripts (defining `Math.PI` and etc.)
+    * debug.rs - Debugger scripts (defining `debug.assert` and etc.)
+    * array.rs - Linq-like array collection script library (defining `Array.where` and etc.)
 
 If you just need to run script without ReoScript Editor, you could only import Unvell.ReoScript.dll.
 
