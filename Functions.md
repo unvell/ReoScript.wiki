@@ -10,7 +10,7 @@ Function can be defined using following syntax:
 
 where _argument-list_ is
 
-    variable[, variable]*
+    identifier[, identifier]*
 
 See full [[Language Specification]].
 
