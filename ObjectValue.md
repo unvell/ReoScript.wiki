@@ -72,16 +72,16 @@ Usage:
 
 For example:
 
-   srm["MyClass"] = new TypedNativeFunctionObject(typeof(MyObject), "MyObject", (ctx, owner, args) =>
-   {
-       // code in here executed by normal function calling like 'MyClass()'
-       FunctionObject fun = owner as FunctionObject;
-       return fun;
-   }, (proto) =>
-   {
-       // code in here executed by prototype of this constructor to be created first time
-       proto["method_in_prototype"] = new NativeFunctionObject(...);
-   });
+    srm["MyClass"] = new TypedNativeFunctionObject(typeof(MyObject), "MyObject", (ctx, owner, args) =>
+    {
+        // code in here executed by normal function calling like 'MyClass()'
+        FunctionObject fun = owner as FunctionObject;
+        return fun;
+    }, (proto) =>
+    {
+        // code in here executed by prototype of this constructor to be created first time
+        proto["method_in_prototype"] = new NativeFunctionObject(...);
+    });
 
 #### See Also
 
