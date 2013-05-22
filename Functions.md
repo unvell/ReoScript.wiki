@@ -225,12 +225,12 @@ The code runs in self-executing anonymous function will force the variables to b
 
 ### Function wrapper object
 
-There is a function named `Function` existed in global object. The `Function` is the wrapper object to all of functions.
+There is a function named _Function_ existed in global object. The _Function_ is the wrapper object to all of functions.
 
     function Function() {
     }
 
-All of functions are the instance of `Function`:
+All of functions are the instance of _Function_:
 
     function fun1() { }
     var fun2 = function() { };
@@ -256,7 +256,7 @@ The output is:
 
 ### call method 
 
-`call` method used to call a function and change its `this` by specified object. For example:
+_call_ method used to call a function and change its _this_ by specified object. For example:
 
     function whoami() {
         console.log('I am ' + this.name);    // use 'this' keyword to get name property from owner object
@@ -273,12 +273,12 @@ Call this function by following attempts:
     whoami.call(obj2);      // 'I am Ken'       (set owner by call method)
     whoami.call(obj3);      // 'I am Ryu'       (set owner by call method)
     
-`call` method supports to pass arguments:
+_call_ method supports to pass arguments:
 
     whoami.call(obj2, arg1, arg2, ..., argn);
 
 #### apply method
 
-`apply` method is same as `call` method. only the arguments passed by an array:
+_apply_ method is same as _call_ method, only the arguments will be passed by an array:
 
     func.apply(owner, [arg1, arg2, ..., argn]);
