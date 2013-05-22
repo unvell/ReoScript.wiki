@@ -72,7 +72,7 @@ Usage:
 
 For example:
 
-    srm["MyClass"] = new TypedNativeFunctionObject(typeof(MyObject), "MyObject", (ctx, owner, args) =>
+    srm["MyClass"] = new TypedNativeFunctionObject(typeof(MyObject), "MyClass", (ctx, owner, args) =>
     {
         // code in here executed by normal function calling like 'MyClass()'
         MyObject obj = owner as MyObject;
