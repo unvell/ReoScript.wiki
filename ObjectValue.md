@@ -66,11 +66,11 @@ Add instance into [[ScriptRunningMachine]]:
 
 To allow script to create an instance of custom .Net type object, you need firstly add a constructor function into script, there is two ways to add constructor function for your custom type:
 
-1. **Use default constructor** Import a type into script with default constructor by using `srm.ImportType` method:
+1. **Use default constructor** - Import a type into script with default constructor by using `srm.ImportType` method:
 
         srm.ImportType(typeof(MyObject));
 
-2. **Use customized constructor** The customized constructor function can be defined in .Net program using TypedNativeFunctionObject class.
+2. **Use customized constructor** - The customized constructor function can be defined in .Net program using TypedNativeFunctionObject class.
 
     Usage:
 
