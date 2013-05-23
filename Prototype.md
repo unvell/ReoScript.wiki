@@ -9,7 +9,7 @@ All the properties belonging to an object will be available to another object, i
 The property `a` does not exist in `B`, but it is also available to B since A is prototype of B. Code for example:
 
     var arr = new Array();
-    arr.push(1);
+    arr.push(1);              // in fact 'push' does not belong to 'arr', it is method of Array.prototype
     console.log(arr);
 
 The result is:
