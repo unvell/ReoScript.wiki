@@ -2,7 +2,7 @@ The following features supported by only ReoScript are non-compatible to ECMAScr
 
 ### More simpler inheriting based on prototype mechanism 
 
-**This feature is planned to implement in next release**
+**This feature is planned to implement in next release**.
 
     function A () {
       this.a = 10;
