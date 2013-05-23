@@ -1,5 +1,3 @@
-## Language Feature of ReoScript
-
 ### More simpler inheriting based on prototype mechanism 
 
 **This feature is planned to implement in v1.3**
