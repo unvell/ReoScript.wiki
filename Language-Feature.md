@@ -45,6 +45,23 @@ See [[Lambda Expression]].
 
 See [[Enhanced Async-Calling]].
 
+### Import script file into current script context
+
+common.rs:
+
+    function check_login(usr, pwd) [
+        return (usr.password == hash(pwd));
+    }
+
+login.rs:
+
+    import "common.rs";
+
+    var usr = getCurrentUser();
+    check_login(usr, getInputtedPwd());
+
+See [[import keyword]].
+
 ### Binary literal supported (e.g. 0b1010)
 
     var num = 0b1010;
