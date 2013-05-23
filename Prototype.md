@@ -40,9 +40,9 @@ The output is:
 
     [object Object]
 
-> Notice that `User.prototype` is not in type `User`, it is just a normal object.
->     debug.assert(User.prototype instanceof User);      // false
->     debug.assert(User.prototype instanceof Object);    // OK
+**Notice** that `User.prototype` is not in type `User`, it is just a normal object.
+    debug.assert(User.prototype instanceof User);      // false
+    debug.assert(User.prototype instanceof Object);    // true
 
 Built-in constructor such as Array has also 'prototype' property so typically we could use it to extend for Array:
 
