@@ -28,7 +28,7 @@ The result is:
 
     21
 
-* setTimeout and setInterval supported to pass arguments
+### setTimeout and setInterval supported to pass arguments
 
     function check_alive(user) {
         if (...) {
@@ -41,7 +41,7 @@ The result is:
     var user = getCurrentUser();
     setTimeout(check_alive, 1000, user);
 
-* Binary literal supported (e.g. 0b1010)
+### Binary literal supported (e.g. 0b1010)
 
     var num = 0b1010;
     console.log(num);
