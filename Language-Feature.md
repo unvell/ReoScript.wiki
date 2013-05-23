@@ -28,6 +28,8 @@ The result is:
 
     21
 
+See [[Lambda Expression]].
+
 ### setTimeout and setInterval supported to pass arguments
 
     function check_alive(user) {
@@ -40,6 +42,8 @@ The result is:
 
     var user = getCurrentUser();
     setTimeout(check_alive, 1000, user);
+
+See [[Enhanced Async-Calling]].
 
 ### Binary literal supported (e.g. 0b1010)
 
