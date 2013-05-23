@@ -1,10 +1,10 @@
 All the properties belonging to an object will be available to another object, if the object is the prototype of the latter. 
 
-    object A         object B
-      +- a: 10         +- prototype: object A
+    object A             object B
+      +- a: 10             +- prototype: object A
 
-    A.a == 10         // true
-    B.a == 10         // true
+    A.a == 10      // true
+    B.a == 10      // true
 
 The property `a` does not exist in `B`, but it is also available to B since A is prototype of B. Code for example:
 
