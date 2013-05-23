@@ -78,7 +78,7 @@ To allow script to create an instance of custom .Net type object, you need first
 
     For example:
 
-        srm["MyClass"] = new TypedNativeFunctionObject(typeof(MyObject), "MyClass", (ctx, owner, args) =>
+        srm["MyObject"] = new TypedNativeFunctionObject(typeof(MyObject), "MyObject", (ctx, owner, args) =>
         {
             // code in here executed by normal function calling like 'MyClass()'
             MyObject obj = owner as MyObject;
@@ -91,10 +91,10 @@ To allow script to create an instance of custom .Net type object, you need first
 
 Once the constructor be added into script, you may create the instance of custom type in script as below:
 
-    var obj = new MyClass();
+    var obj = new MyObject();
 
     debug.assert(typeof obj == 'object');
-    debug.assert(obj instanceof MyClass);
+    debug.assert(obj instanceof MyObject);
 
 #### See Also
 
