@@ -16,9 +16,9 @@ The result is:
 
     [1]
 
-All constructors (functions) like `Array` has an property named 'prototype', that is the prototype of Array.
+All constructors (functions) like `Array` has a property named 'prototype', that is the prototype of Array.
 
-Since `arr` is instance of `Array` so the properties belonging to `Array.prototype` will be all available to `arra`. For example:
+Since `arr` is instance of `Array` so the properties belonging to `Array.prototype` will be all available to `arr`. For example:
 
     var arr = new Array();
     arr.push(1);
