@@ -1,6 +1,4 @@
-Language Feature in ReoScript
-
-Features supported by only ReoScript is non-compatible to ECMAScript/JavaScript standard.
+The following features supported by only ReoScript is non-compatible to ECMAScript/JavaScript standard.
 
 ### More simpler inheriting based on prototype mechanism 
 
