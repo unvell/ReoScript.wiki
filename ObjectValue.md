@@ -64,26 +64,32 @@ Add instance into [[ScriptRunningMachine]]:
 
 #### Create instance in script
 
-To allow script to create an instance of custom .Net type object, you need firstly add a constructor function into script, the constructor function defined in .Net program using TypedNativeFunctionObject class.
+To allow script to create an instance of custom .Net type object, you need firstly add a constructor function into script, there is two ways to add constructor function for your custom type:
 
-Usage:
+1. **Use default constructor** Import a type into script with default constructor by using `srm.ImportType` method:
 
-    new TypedNativeFunctionObject(type, constructor_name, function_body, prototype_builder);
+        srm.ImportType(typeof(MyObject));
 
-For example:
+2. **Use customized constructor** The customized constructor function can be defined in .Net program using TypedNativeFunctionObject class.
 
-    srm["MyClass"] = new TypedNativeFunctionObject(typeof(MyObject), "MyClass", (ctx, owner, args) =>
-    {
-        // code in here executed by normal function calling like 'MyClass()'
-        MyObject obj = owner as MyObject;
-        return obj;
-    }, (proto) =>
-    {
-        // code in here executed by prototype of this constructor to be created first time
-        proto["method_in_prototype"] = new NativeFunctionObject(...);
-    });
+    Usage:
 
-Create instance in script as below:
+        new TypedNativeFunctionObject(type, constructor_name, function_body, prototype_builder);
+
+    For example:
+
+        srm["MyClass"] = new TypedNativeFunctionObject(typeof(MyObject), "MyClass", (ctx, owner, args) =>
+        {
+            // code in here executed by normal function calling like 'MyClass()'
+            MyObject obj = owner as MyObject;
+            return obj;
+        }, (proto) =>
+        {
+            // code in here executed by prototype of this constructor to be created first time
+            proto["method_in_prototype"] = new NativeFunctionObject(...);
+        });
+
+Once the constructor be added into script, you may create the instance of custom type in script as below:
 
     var obj = new MyClass();
 
