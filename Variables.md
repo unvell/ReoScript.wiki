@@ -1,12 +1,12 @@
-The Variables can be defined by following syntax:
+Define variables using following syntax:
 
     [var] identifier[ = expression] [, identifier[ = expression]]+;
 
 where
 
- * **var** keyword used to declare whether the variable is required to store in current call-scope.
- * **identifier** is the name of variable, composed by digits, letters, $ and _.
- * **expression** used to initialize this variable. The value of expression will be evaluated. A null value will be set if expression is ignored.
+ * **var** keyword used to specify whether the variable is required to declare in current call-scope.
+ * **identifier** is name of variable, composed by digits, letters, $ and _.
+ * **expression** used to initialize variable. The value of expression will be evaluated immediately, or a null will be set to variable if expression is ignored.
 
 For example:
 
@@ -15,41 +15,41 @@ For example:
 
 ### Declaration List
 
-Variables be declared in same scope if _var_ keyword to be specified.
+Variables are declared in same scope when _var_ keyword is specified.
 
-    var c = 20, d;      // declare 'c' and 'd' in current call-scope, set 'c' to 20 and 'd' to null
+    var c = 20, d;      // declare 'c' and 'd' in current call-scope, and set 'c' to 20 and 'd' to null
 
 ### Call-scope
 
-A call-scope is a session of function calling, which be created at function calling start and destroyed at function calling end.
+A call-scope is a session of function calling, which be created from function calling and destroyed at  calling is finished.
 
-For example, assume that there is 'hello' in script:
+For example, assume that 'hello' function exists in script:
 
     function hello() {
         var a = 10;
         return a;
     }
 
-When we to call this function using `hello();`:
+When we to call this function using `hello()`:
 
     // root call-scpoe
     hello();
 
-    // new call-scope be created and pushed into call-stack
-    // call hello
+    // a new inner call-scope will be created and pushed into call-stack
+    // then body of function will be executed
     {
-    var a = 10;        // 'a' be declared in new call-scope 
-    return a;          // value of 'a' be returned 
-    }                  // calling finished, new call-scope will be destroyed 
-                       // 'a' will also be destoryed
+    var a = 10;        // 'a' is declared in inner call-scope 
+    return a;          // value of 'a' will be returned 
+    }                  // calling is finished, inner call-scope will be destroyed and popped
+                       // 'a' belongs to inner call-scope will also be destroyed
 
-    // resume root call-scope
+    // root call-scope is resumed
     var c = hello();   // return value copied to 'c'
-    var c = a;         // null, there is no 'a'
+    var d = a;         // 'd' will be null since no 'a' here
 
 #### Scope Access
 
-All variables declared in outer scope could be available in inner scope.
+All variables declared in outer scope could be available to inner scope.
 
     var a = 10, b = 5;
 
@@ -78,7 +78,7 @@ The result is:
 
 #### Global Object
 
-Variable declared in most outer scope will be stored as property to global object, that could be used as global variable.
+Variables declared in most outer scope will be stored as property to global object, that could be used as global variable.
 
     var a = 10;
 
@@ -89,3 +89,4 @@ Variable declared in most outer scope will be stored as property to global objec
 
     var c = hello();           // 'c' is 15
 
+See [[GlobalObject]].
