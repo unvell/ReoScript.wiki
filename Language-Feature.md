@@ -1,6 +1,8 @@
 ## Language Feature of ReoScript
 
-### More simpler inheriting based on prototype mechanism (planned to implement in v1.3)
+### More simpler inheriting based on prototype mechanism 
+
+**This feature is planned to implement in v1.3**
 
     function A () {
       this.a = 10;
