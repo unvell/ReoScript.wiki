@@ -72,9 +72,9 @@ A constructor is physically a normal function. Usually we called it _Constructor
 
 Function to be called using _new_ keyword will create a new object instance.
 
-    User()              // function call
-    new User            // create instance before function call
-    new User(a, b)      // create instance with arguments before function call
+    User()                // function call
+    new User              // create instance before function call
+    new User(a, b)        // create instance with arguments before function call
 
 The all of lines above are valid syntax to use a function, but notice that they does different things.
 
