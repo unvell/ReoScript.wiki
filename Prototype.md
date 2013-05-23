@@ -12,8 +12,8 @@ The property 'a' does not exist in B, but it is also available to B since A is p
 
 An object can be prototype of another object, even this object has also its prototype, that is prototype chain.
 
-    object A             object B             object C             object D
-      +- a: 10             +- prototype: A      +- prototype: B      +- prototype: C
+    object A               object B               object C               object D
+      +- a: 10               +- prototype: A        +- prototype: B        +- prototype: C
 
 When a property of object to be accessed, ReoScript run-time will firstly find the property in its owner object, if not found, then find it in its prototype, and so on, until there is no higher prototype anymore.
 
