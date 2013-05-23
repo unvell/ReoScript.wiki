@@ -83,13 +83,12 @@ The code below typically be used to create instance of a constructor.
 
     var usr1 = new User();
 
-The this code to be interpreted, ReoScript run-time performs the following actions:
+When this to be executed, ReoScript run-time performs the following actions:
 
  1. Create an new object instance
- 2. Make prototype of created object to User.prototype
+ 2. Set prototype of usr1 to User.prototype
  3. Set _this_ keyword to usr1
- 4. Call 'User' function, pass _this_ and function arguments
-
+ 4. Call 'User' function, pass _this_ and arguments
 
 #### this keyword in constructor
 
