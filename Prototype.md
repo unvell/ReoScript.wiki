@@ -15,7 +15,7 @@ An object can be prototype of another object, even this object has also its prot
     object A               object B               object C               object D
       +- a: 10               +- prototype: A        +- prototype: B        +- prototype: C
 
-When a property of object to be accessed, ReoScript run-time will firstly find the property in its owner object, if not found, then find it in its prototype, and so on, until there is no higher prototype anymore.
+When a property of object to be accessed, ReoScript run-time will firstly find the property in its owner object, if not found, then find it in its prototype, and so on, until there is no prototype anymore.
 
     console.log(A.a + ' ' + B.a + ' ' + C.a + ' ' + D.a);
 
@@ -23,39 +23,35 @@ The output is:
 
     10 10 10 10
 
-If set B.a to 20:
-
-    B.a = 20;
-    console.log(A.a + ' ' + B.a + ' ' + C.a + ' ' + D.a);
-
-The output is:
+If we do `B.a = 20`, the result will be:
 
     10 20 20 20
 
-So 
+#### All functions has prototype
 
- Code for example:
+When a function to be defined, the prototype object of this function will also be created automatically. For example:
 
-    var arr = new Array();
-    arr.push(1);              // in fact 'push' does not belong to 'arr', it is method of Array.prototype
-    console.log(arr);
+    function User() {
+    }
 
-The result is:
+    console.log(User.prototype);
 
-    [1]
+The output is:
 
-All constructors (functions) like `Array` has a property named 'prototype', that is the prototype of Array.
+    [object Object]
 
-Since `arr` is instance of `Array` so the properties belonging to `Array.prototype` will be all available to `arr`. For example:
+> Notice that `User.prototype` is not in type `User`, because it is just a normal object.
 
-    var arr = new Array();
-    arr.push(1);
+Built-in constructor such as Array has also 'prototype' property so typically we could use it to extend for Array:
 
     Array.prototype.add = function(element) {
       this.push(element);
     };
 
-    arr.add(2);
+    var arr = new Array();
+    arr.push(1);
+
+    arr.add(2);         // 'add' redirect to 'push'
     console.log(arr);
 
 The output is:
