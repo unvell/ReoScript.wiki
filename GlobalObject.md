@@ -1,12 +1,12 @@
-There is a global object invisibly existed in script context in both JavaScript and ReoScript. As you know you could use an object named 'window' in JavaScript anytime anywhere even you haven't create it. The global object created by script engine when the run-time machine to be created and it was be made can be accessed from anywhere.
+There is a invisible global object exists in script context (both JavaScript and ReoScript). As you know we could reference an object named 'window' in JavaScript anywhere even we haven't create it. The global object created by script engine automatically.
 
-    window.onload = function() { }
+    window.onload = function() { };
 
     function check_window() {
         if (window.opener != null) { }
     }
 
-According to Standard ECMAScript, the variable name to access the global object could be ignored.
+Usually the name of global object could be ignored when it be accessing.
 
     debug.assert( window.opener == opener );
     debug.assert( window.onload == onload );
