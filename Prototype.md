@@ -41,7 +41,6 @@ The output is:
     [object Object]
 
 > Notice that `User.prototype` is not in type `User`, it is just a normal object.
->
 >    debug.assert(User.prototype instanceof User);      // false
 >    debug.assert(User.prototype instanceof Object);    // true
 
