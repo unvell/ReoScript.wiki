@@ -79,7 +79,7 @@ The all of lines above are valid syntax to use a function, but notice that they 
 
 #### Create instance 
 
-The code below typically be used to create instance from a constructor.
+The code below typically be used to create instance of a constructor.
 
     var usr1 = new User();
 
