@@ -33,3 +33,10 @@ Since `arr` is instance of `Array` so the properties belonging to `Array.prototy
 The output is:
 
     [1, 2]
+
+### Constructor vs. Prototype
+
+#### What is Constructor
+
+A constructor is a normal function. Commonly we called it _Constructor_ because we planned to use it to create new object instance. And commonly we use first letter of its name in uppercase.
+
