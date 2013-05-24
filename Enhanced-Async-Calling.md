@@ -36,7 +36,7 @@ Assume that code in below will be executed:
 
     function check_run() {
         if (!request_quit) {
-          setTimeout(check_run, 1000);
+            setTimeout(check_run, 1000);
         }
     }
 
