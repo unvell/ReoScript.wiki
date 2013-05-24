@@ -1,4 +1,4 @@
-A brief of Language Specification of ReoScript.
+A brief Language Specification of ReoScript.
 
 ## Language Elements
 
