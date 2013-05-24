@@ -35,9 +35,9 @@ Like _setTimeout_ the counter id could be used to cancel this calling:
 Assume that code in below will be executed:
 
     function check_run() {
-      if (!request_quit) {
-        setTimeout(check_run, 1000);
-      }
+        if (!request_quit) {
+          setTimeout(check_run, 1000);
+        }
     }
 
 This script will keeps check the _request_quit_ flag per second. If _request_quit_ is false, _setTimeout_ will be invoked again and again. This script will keeps running after _check_run_ to be invoked until the _request_quit_ be set to true. 
