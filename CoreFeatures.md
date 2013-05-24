@@ -6,7 +6,7 @@ When you create [ScriptRunningMachine](ScriptRunningMachine), you may pass the C
 
     ScriptRunningMachine srm = new ScriptRunningMachine(CoreFeatures.StandardFeatures);
 
-Or if you want to enable all features:
+To change CoreFeatures to FullFeatures:
 
     ScriptRunningMachine srm = new ScriptRunningMachine(CoreFeatures.FullFeatures);
 
