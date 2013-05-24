@@ -45,6 +45,29 @@ See [Statements](Statements).
     func(1, 2);       // function calling expression
     return false;     // terminal expression
 
+#### Assignment Expression
+
+Syntax of Assignment Expression:
+
+    identifier = assignment-expression [= assignment-expression]*
+
+#### Function Call
+
+Syntax of Function Call:
+
+    identifier ( [expression [, expression]* )
+
+#### Unary Expression
+
+Unary Expression is one of following expression:
+
+    i++                 // post-self-increment-expression, equals i = i + 1, calc after accessing
+    ++i                 // pre-self-increment-expression, equals i = i + 1, calc before accessing
+    -i                  // minus operation
+    ~i                  // binary operation, bitwise not
+    new expression      // create instance (where expression should be function)
+    typeof expression   // retrieve type of object
+
 ### Block
 
 **Statement** and **Expression Statement** grouped in one scope within '{' and '}' is called **Block**:
