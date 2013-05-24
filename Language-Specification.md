@@ -49,7 +49,7 @@ See [Statements](Statements).
 
 Syntax of Assignment Expression:
 
-    identifier = assignment-expression [= assignment-expression]*
+    identifier = ( assignment-expression | expression )
 
 #### Function Call
 
