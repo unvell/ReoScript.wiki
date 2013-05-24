@@ -64,8 +64,9 @@ Unary Expression is one of following expression:
     i++                      // post-self-increment-expression, equals i = i + 1, calc after accessing
     ++i                      // pre-self-increment-expression, equals i = i + 1, calc before accessing
     -i                       // minus operation
-    ~i                       // binary operation, bitwise not
+    ~i                       // bitwise not operation
     new expression           // create instance (where expression should be function)
+    delete expression        // delete property from object
     typeof expression        // retrieve type of object
 
 ### Block
