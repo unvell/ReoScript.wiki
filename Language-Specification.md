@@ -66,7 +66,6 @@ Unary Expression is one of following expression:
     -i                       // minus operation
     ~i                       // bitwise not operation
     new expression           // create instance (where expression should be function)
-    delete expression        // delete property from object
     typeof expression        // retrieve type of object
 
 ### Block
