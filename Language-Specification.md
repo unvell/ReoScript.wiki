@@ -55,7 +55,7 @@ Syntax of Assignment Expression:
 
 Syntax of Function Call:
 
-    expression '(' [expression [, expression]* ')'
+    expression '(' [expression [, expression]*] ')'
 
 #### Unary Expression
 
