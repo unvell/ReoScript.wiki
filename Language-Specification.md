@@ -177,16 +177,16 @@ All relation operators return a boolean result.
 
 #### All Keywords
 
-    break                    case                     catch                       continue
-    default                  delete                   else                        finally
-    for                      function                 if                          in
-    instanceof               import                   new                         return 
-    switch                   this                     throw                       try 
-    typeof                   var                      while
+    break                       case                       catch                        continue
+    default                     delete                     else                         finally
+    for                         function                   if                           in
+    instanceof                  import                     new                          return 
+    switch                      this                       throw                        try 
+    typeof                      var                        while
 
 #### Keywords not be supported in ReoScript
 
-    debugger                 do                       with
+    debugger                    do                         with
 
 #### Keywords only be support by ReoScript
 
