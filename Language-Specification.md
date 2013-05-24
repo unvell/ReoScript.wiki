@@ -41,9 +41,9 @@ See [Statements](Statements).
 
 **Expression Statement** is an assignment statement, function call expression or unary expression, etc. Usually it means that an expression it could finish an completed operation without other descriptions. **Expression Statement** should end with a semicolon:
 
-    a = 10;           // assignment expression
-    func(1, 2);       // function calling expression
-    return false;     // terminal expression
+    a = 10;               // assignment expression
+    func(1, 2);           // function calling expression
+    return false;         // terminal expression
 
 #### Assignment Expression
 
@@ -61,12 +61,12 @@ Syntax of Function Call:
 
 Unary Expression is one of following expression:
 
-    i++                 // post-self-increment-expression, equals i = i + 1, calc after accessing
-    ++i                 // pre-self-increment-expression, equals i = i + 1, calc before accessing
-    -i                  // minus operation
-    ~i                  // binary operation, bitwise not
-    new expression      // create instance (where expression should be function)
-    typeof expression   // retrieve type of object
+    i++                      // post-self-increment-expression, equals i = i + 1, calc after accessing
+    ++i                      // pre-self-increment-expression, equals i = i + 1, calc before accessing
+    -i                       // minus operation
+    ~i                       // binary operation, bitwise not
+    new expression           // create instance (where expression should be function)
+    typeof expression        // retrieve type of object
 
 ### Block
 
@@ -83,7 +83,7 @@ Unary Expression is one of following expression:
       var a = 10;
     }
 
-    console.log(a);       // access variable outside a block
+    console.log(a);           // access variable outside a block
 
 The result is:
 
@@ -130,43 +130,43 @@ See more about [wrapper object](String-Number-and-Boolean).
 
 #### Unary Operators
 
-    -a                 // minus operator
-    ++a                // pre-self-increment operator (calc before accessing)
-    a++                // post-self-increment operator (calc after accessing)
-    --a                // pre-self-decrement operator (calc before accessing)
-    a--                // post-self-decrement operator (calc after accessing)
-    a()                // function call operator
-    new expression     // creating instance operator
-    typeof expression  // retrieving data type operator
+    -a                      // minus operator
+    ++a                     // pre-self-increment operator (calc before accessing)
+    a++                     // post-self-increment operator (calc after accessing)
+    --a                     // pre-self-decrement operator (calc before accessing)
+    a--                     // post-self-decrement operator (calc after accessing)
+    a()                     // function call operator
+    new expression          // creating instance operator
+    typeof expression       // retrieving data type operator
 
 #### Calculating Operators
 
-    a + b              // add a and b, or combine object a and b
-    a - b              // subtract b from a
-    a * b              // multiply a by b
-    a / b              // divide a by b
-    a % b              // get the remainder of division of a by b
+    a + b                   // add a and b, or combine object a and b
+    a - b                   // subtract b from a
+    a * b                   // multiply a by b
+    a / b                   // divide a by b
+    a % b                   // get the remainder of division of a by b
     
 #### Bitwise operators
  
-    ~a                 // bitwise NOT - Inverts the bits of its operand.
-    a & b              // bitwise a AND b
-    a | b              // bitwise a OR b
-    a ^ b              // bitwise a XOR b
-    a << b             // shift a by b bits to the left
-    a >> b             // shift a by b bits to the right
+    ~a                      // bitwise NOT - Inverts the bits of its operand.
+    a & b                   // bitwise a AND b
+    a | b                   // bitwise a OR b
+    a ^ b                   // bitwise a XOR b
+    a << b                  // shift a by b bits to the left
+    a >> b                  // shift a by b bits to the right
 
 #### Relation operators
 
 All relation operators return a boolean result.
 
-    a > b              // check whether a is greater than b
-    a < b              // check whether a is less than b
-    a == b             // check whether a is equal to b
-    a >= b             // check whether a is greater than or equal to b
-    a <= b             // check whether a is less than or equal to b 
-    a === b            // strict compare two operands (value and type)
-    a !== b            // strict compare two operands NOT (value and type)
+    a > b                   // check whether a is greater than b
+    a < b                   // check whether a is less than b
+    a == b                  // check whether a is equal to b
+    a >= b                  // check whether a is greater than or equal to b
+    a <= b                  // check whether a is less than or equal to b 
+    a === b                 // strict compare two operands (value and type)
+    a !== b                 // strict compare two operands NOT (value and type)
 
 #### Condition control operator
     
@@ -176,20 +176,22 @@ All relation operators return a boolean result.
 
 #### All Keywords
 
-    break                 case                  catch                    continue
-    default               delete                else                     finally
-    for                   function              if                       in
-    instanceof            import                new                      return 
-    switch                this                  throw                    try 
-    typeof                var                   while
+    break                    case                     catch                       continue
+    default                  delete                   else                        finally
+    for                      function                 if                          in
+    instanceof               import                   new                         return 
+    switch                   this                     throw                       try 
+    typeof                   var                      while
 
 #### Keywords not be supported in ReoScript
 
-    debugger              do                    with
+    debugger                 do                       with
 
 #### Keywords only be support by ReoScript
 
     import
+
+See [[import keyword]].
 
 #### See Also
 
