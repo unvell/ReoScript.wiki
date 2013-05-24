@@ -91,7 +91,7 @@ The result is:
 
 ## Data Types
 
-3 internal types of data are managed and processed in ReoScript.
+The 3 kind of data type are managed and can be processed in ReoScript.
 
 - Primitive type (null, number, boolean, string, object, function)
 - ReoScript Object (implemented by .Net type [[ObjectValue]])
@@ -103,14 +103,17 @@ The result is:
 
 ReoScript uses standard ECMAScript/JavaScript data types and wrapper objects.
 
-The following data types is primitive type:
+The following types are primitive type:
 
 - object
 - number (contains single, int, long, float, double)
 - string
 - boolean
+- function
 
-And the following data types is wrapper object, it all has mapped constructor:
+**NOTE**: _typeof_ keyword can only return the primitive type above.
+
+The following data types are wrapper objects, they all has mapped constructor:
 
 - Object
 - String
@@ -167,9 +170,11 @@ All relation operators return a boolean result.
 
 #### Condition control operator
     
+    boolean-expression ? expression : expression
 
 ## Keywords
 
+    
 
 #### See Also
 
