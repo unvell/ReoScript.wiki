@@ -136,8 +136,9 @@ See more about [wrapper object](String-Number-and-Boolean).
     --a                     // pre-self-decrement operator (calc before accessing)
     a--                     // post-self-decrement operator (calc after accessing)
     a()                     // function call operator
-    new expression          // creating instance operator
-    typeof expression       // retrieving data type operator
+    new                     // creating instance operator
+    delete                  // delete property from object
+    typeof                  // retrieving data type operator
 
 #### Calculating Operators
 
@@ -192,6 +193,80 @@ All relation operators return a boolean result.
     import
 
 See [[import keyword]].
+
+## Built-in Objects
+
+#### Math
+
+Math object contains:
+
+    Math.PI     = 3.141592653589793
+    Math.E      = 2.71828182845904
+    Math.LN     = 0.6931471805599453
+    Math.LN10   = 2.302585092994046
+    
+    Math.min = function(a, b) { return a > b ? b : a; };
+    Math.max = function(a, b) { return a > b ? a : b; };
+
+    Math.random(max)
+    Math.round(number)
+    Math.floor(number)
+    Math.sin(angle)
+    Math.cos(angle)
+    Math.tan(angle)
+    Math.abs(number)
+    Math.pow(number, pow)
+
+#### console object
+
+    console.write(object)
+    console.log(object)
+    console.read()
+    console.readline()
+    console.clear()
+
+#### debug object
+
+_debug_ object is available when [[ScriptDebugger]] is created for [[ScriptRunningMachine]].
+
+    debug.assert(boolean)
+    debug.assert(but, expect)
+    debug.Stopwatch
+
+#### JSON object
+
+    JSON.parse(string[, handler])
+    JSON.stringify(object[, handler])
+
+See [[JSON]].
+
+#### Built-in Functions
+
+Built-in Standard I/O functions:
+
+    __stdin__                  __stdinln__                 __stdout__                 __stdoutln__
+
+Wrapper object and type converting functions:
+
+    Object                     Function                    String                     Number
+    Array                      Date                        Boolean                    Error
+    parseInt                   isNaN
+
+Evaluation functions:
+
+    eval
+
+Async-calling functions:
+
+    setTimeout                 clearTimeout               setInterval                 clearInterval              
+
+See [[Enhanced Async-calling]].
+
+User interacting functions:
+
+    alert                      confirm                    
+
+**Tip**: Some built-in objects and functions could be disabled by setting [[CoreFeatures]].
 
 #### See Also
 
