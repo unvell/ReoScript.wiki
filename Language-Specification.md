@@ -39,7 +39,7 @@ See [Statements](Statements).
     
 ### Expression Statement
 
-**Expression Statement** contains an assignment statement, unary expression and etc. Usually that means an expression it could finish a whole operation without other descriptions. **Expression Statement** should end with semicolon:
+**Expression Statement** is an assignment statement, function call expression or unary expression, etc. Usually it means that an expression it could finish an completed operation without other descriptions. **Expression Statement** should end with a semicolon:
 
     a = 10;           // assignment expression
     func(1, 2);       // function calling expression
@@ -70,20 +70,20 @@ Unary Expression is one of following expression:
 
 ### Block
 
-**Statement** and **Expression Statement** grouped in one scope within '{' and '}' is called **Block**:
+**Statement** and **Expression Statement** grouped in a scope within '{' and '}' is called **Block**:
 
     {
         a = func() * (1 + 2);
         console.log(a);
     }
 
-**Note**: Same as ECMAScript/JavaScript, there is no variable scope according to block level in ReoScript.
+**Note**: It is same as ECMAScript/JavaScript, a block is not a variable scope. Only functions has call-scope, see more about [[Functions]].
 
     if (true) {
       var a = 10;
     }
 
-    console.log(a);
+    console.log(a);       // access variable outside a block
 
 The result is:
 
@@ -94,14 +94,23 @@ The result is:
 3 internal types of data are managed and processed in ReoScript.
 
 - Primitive type (null, number, boolean, string, object, function)
-- [[ObjectValue]]
-- .Net Objects (available with [DirectAccess](DirectAccess))
+- ReoScript Object (implemented by .Net type [[ObjectValue]])
+- Any .Net Objects (available with [[DirectAccess]])
 
 ### Primitive type
 
 ### Object Value
 
 ReoScript uses standard ECMAScript/JavaScript data types and wrapper objects.
+
+The following data types is primitive type:
+
+- object
+- number (contains single, int, long, float, double)
+- string
+- boolean
+
+And the following data types is wrapper object, it all has mapped constructor:
 
 - Object
 - String
@@ -112,7 +121,55 @@ ReoScript uses standard ECMAScript/JavaScript data types and wrapper objects.
 - Date
 - Error
 
-See more details about [wrapper object](String-Number-and-Boolean).
+See more about [wrapper object](String-Number-and-Boolean).
+
+## Operators
+
+#### Unary Operators
+
+    -a                 // minus operator
+    ++a                // pre-self-increment operator (calc before accessing)
+    a++                // post-self-increment operator (calc after accessing)
+    --a                // pre-self-decrement operator (calc before accessing)
+    a--                // post-self-decrement operator (calc after accessing)
+    a()                // function call operator
+    new expression     // creating instance operator
+    typeof expression  // retrieving data type operator
+
+#### Calculating Operators
+
+    a + b              // add a and b, or combine object a and b
+    a - b              // subtract b from a
+    a * b              // multiply a by b
+    a / b              // divide a by b
+    a % b              // get the remainder of division of a by b
+    
+#### Bitwise operators
+ 
+    ~a                 // bitwise NOT - Inverts the bits of its operand.
+    a & b              // bitwise a AND b
+    a | b              // bitwise a OR b
+    a ^ b              // bitwise a XOR b
+    a << b             // shift a by b bits to the left
+    a >> b             // shift a by b bits to the right
+
+#### Relation operators
+
+All relation operators return a boolean result.
+
+    a > b              // check whether a is greater than b
+    a < b              // check whether a is less than b
+    a == b             // check whether a is equal to b
+    a >= b             // check whether a is greater than or equal to b
+    a <= b             // check whether a is less than or equal to b 
+    a === b            // strict compare two operands (value and type)
+    a !== b            // strict compare two operands NOT (value and type)
+
+#### Condition control operator
+    
+
+## Keywords
+
 
 #### See Also
 
