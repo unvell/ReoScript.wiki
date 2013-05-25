@@ -32,7 +32,7 @@ Here is a function named 'where' which find matched element over an array by giv
       return result;
     };
 
-Now use 'where' to find numbers greater than 10:
+Now use 'where' to find numbers that is greater than 10:
 
     var arr = [1, 2, 5, 7, 8, 10, 12, 15, 17, 18, 19];
     var result = arr.where(n => n > 10);
@@ -41,7 +41,7 @@ The result is:
 
     [12, 15, 17, 18, 19]
 
-If element of array is object type, there is selector lambda to return which property should be used. e.g.:
+If element in array is of object type, a _selector_ lambda used to return which property to be used. e.g.:
 
     Array.prototype.sum = selector => {
       var total = 0;
@@ -53,7 +53,7 @@ If element of array is object type, there is selector lambda to return which pro
       return total;
     };
 
-Lambda _selector_ be used to retrieve property of an object:
+Lambda _selector_ returns property from an object:
 
     function Sales(year, amount) {
       this.year = year;
