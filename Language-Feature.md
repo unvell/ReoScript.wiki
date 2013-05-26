@@ -4,11 +4,11 @@ The following features supported by only ReoScript are non-compatible to ECMAScr
 
 **This feature is planned to implement in next release**.
 
-    function A () {
+    function A() {
       this.a = 10;
     }
 
-    function B : A () {
+    function B() : A {
       this.b = 20;
     }
 
