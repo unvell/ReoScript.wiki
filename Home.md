@@ -65,6 +65,7 @@ ReoScript also support run script file from Windows Console using [Console Runne
     - [[import keyword]]
     - [[Error Handling]]
     - [[JSON]]
+    - [[Language Feature]]
 * Integrate with .Net
     * [[ScriptRunningMachine]]
         - [[WorkMode]]
