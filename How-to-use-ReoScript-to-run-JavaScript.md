@@ -2,8 +2,8 @@
 
 Download ReoScript binary library or build source code. The following two DLLs must be added into target project.
 
-* Antlr3.Runtime.dll
-* Unvell.ReoScript.dll
+    Antlr3.Runtime.dll
+    Unvell.ReoScript.dll
 
 And import this namespace:
 
