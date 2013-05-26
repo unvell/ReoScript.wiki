@@ -4,7 +4,7 @@ Although ReoScript was designed and implemented according to Standard ECMAScript
 
 Application integrated with ReoScript engine will be able to do:
 
- * Run script language like JavaScript
+ * Run script language 
  * Extend script language (add own function, object type, etc...)
  * Easy to custom work flow by writing scripts
  * Provide an ability for your user to write scripts
