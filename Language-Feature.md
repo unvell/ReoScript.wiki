@@ -66,8 +66,6 @@ See [[import keyword]].
 
 ### Initailizer
 
-### Initializer
-
 Initializer used to simplify the code that merging construction and property settings:
 
     var newApple = new Apple() {
