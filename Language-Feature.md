@@ -21,6 +21,8 @@ The output is:
 
 ### Lambda Expression and Enhanced Collection Operations
 
+Lambda based where, sum, min, max and etc. are available in Array operations.
+
     var arr = [1, 5, 7, 8, 10, 13, 20, 24, 26];
     var result = arr.where(n => n < 10).sum();
 
@@ -61,6 +63,21 @@ login.rs:
     check_login(usr, getInputtedPwd());
 
 See [[import keyword]].
+
+### Initailizer
+
+### Initializer
+
+Initializer used to simplify the code that merging construction and property settings:
+
+    var newApple = new Apple() {
+        color : 'red',
+    };
+	
+It is same as:
+
+    var newApple = new Apple();
+    newApple.color = 'red';
 
 ### Binary literal supported (e.g. 0b1010)
 
