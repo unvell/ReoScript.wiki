@@ -20,7 +20,7 @@ It is same as below:
     var apple = new Apple();
     apple.color = 'red';
 
-See more about [Constructor](Functions)
+See more about [Constructor](Functions).
 
 ### Initializer
 
