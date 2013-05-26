@@ -1,28 +1,30 @@
 ### Constructor
 
-Actually a constructor in script is a normal function, that is, any function could create new instance if it be called using 'new' keyword.
+Actually a constructor in script is a normal function, that is, any function can create new instance when it be called using _new_ keyword.
 
-So the syntax of constructor is same as the function:
+The syntax of constructor is same as the function:
 
     function Apple() {
     }
 
-Commonly we just use first letter in uppercase to identify that function will be used as constructor.
+Usually we use first uppercase letter to identify that function will be used as constructor.
 
-A constructor could be used to create new instance only when it be called by new keyword. Likewise, the 'this' keyword always point to its owner to a function. So we use 'this' keyword in constructor to modify the object itself:
+A constructor can be used to create new instance when it be called by _new_ keyword. The 'this' keyword used in constructor will always point to the instance. For example:
 
     function Apple() {
         this.color = 'red';
     }
 
-It absolutely done same things as below:
+It is same as below:
 
     var apple = new Apple();
     apple.color = 'red';
 
+See more about [Constructor](Functions)
+
 ### Initializer
 
-Initializer is a feature only available in ReoScript to simplify the code by merging construction and property settings.
+Initializer is a syntax only available in ReoScript. Initializer used to simplify the code that merging construction and property settings. For example:
 
     var newApple = new Apple() {
         color : 'red',
