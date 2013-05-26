@@ -13,11 +13,11 @@ The following features supported by only ReoScript are non-compatible to ECMAScr
     }
 
     var b = new B;
-    console.log(b.a);
+    console.log(b.a + b.a);
 
 The output is:
    
-    10
+    30
 
 ### Lambda Expression and Enhanced Collection Operations
 
