@@ -28,9 +28,11 @@ Initializer is a syntax only available in ReoScript. Initializer used to simplif
 
     var newApple = new Apple() {
         color : 'red',
+        price : 1.2,
     };
 	
 It is same as:
 
     var newApple = new Apple();
     newApple.color = 'red';
+    newApple.price = 1.2;
