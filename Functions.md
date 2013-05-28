@@ -98,7 +98,7 @@ The result is:
 
     The-Earth-and-Sun
 
-> `__args__` called `arguments` in JavaScript.
+> `__args__` is called `arguments` in JavaScript.
 
 ### Access Scope
 
