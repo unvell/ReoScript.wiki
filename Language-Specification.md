@@ -112,12 +112,12 @@ ReoScript uses standard ECMAScript/JavaScript data types and wrapper objects.
 The following types are primitive type:
 
 - object
-- number (contains single, int, long, float, double)
+- number (contains char, byte, int, long, float, double)
 - string
 - boolean
 - function
 
-**NOTE**: _typeof_ keyword can only return the primitive type above.
+**NOTE**: _typeof_ keyword can only return the primitive types above.
 
 The following data types are wrapper objects, they all has mapped constructor:
 
