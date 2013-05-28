@@ -93,5 +93,6 @@ See [[GlobalObject]].
 
 #### See Also
 
+* [[Language Specification]]
 * [[Functions]]
 
