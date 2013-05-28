@@ -95,6 +95,8 @@ The result is:
 
     10
 
+See [[Variables]] and [[Functions]].
+
 ## Data Types
 
 The 3 kind of data type are managed and can be processed in ReoScript.
@@ -276,4 +278,10 @@ User interacting functions:
 
 #### See Also
 
+* [[Statements]]
+* [[Variables]]
+* [[Functions]]
+* [[Constructor and Initializer]]
+* [[JSON]]
+* [[Lambda Expression]]
 * [How to run script in .Net program](How to use ReoScript to run JavaScript)
