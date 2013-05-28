@@ -1,4 +1,4 @@
-CoreFeatures is an Enum to indicate what built-in features could be provided by ReoScript run-time for script executing.
+CoreFeatures is an Enum to indicate what built-in features can be provided by ReoScript run-time for script executing.
 
 ### Change CoreFeatures
 
