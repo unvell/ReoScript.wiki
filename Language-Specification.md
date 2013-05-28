@@ -11,11 +11,11 @@ A brief Language Specification of ReoScript.
 
 An expression contains Mathematical operations, variable assignment, function calling and **primary expression**. Expression should not end with semicolon:
 
-    1 + 2 + 3
-    a = 10
-    func()
-    [1, 2, 3]
-    {key: 'value'}
+    1 + 2 + 3           // mathematical expression
+    a = 10              // assignment expression
+    func()              // function call expression
+    [1, 2, 3]           // array literal expression
+    {key: 'value'}      // object literal expression
 
 Expression can be nested within '(' and ')':
 
