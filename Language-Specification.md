@@ -51,6 +51,12 @@ Syntax of Assignment Expression:
 
     identifier = ( assignment-expression | expression )
 
+For example:
+
+    a = 10;             // OK
+    a = b = 10;         // OK (right to left)
+    10 = 10;            // error: const value can not be assigned
+
 #### Function Call
 
 Syntax of Function Call:
@@ -59,7 +65,7 @@ Syntax of Function Call:
 
 #### Unary Expression
 
-Unary Expression is one of following expression:
+Unary Expression is one of following expressions:
 
     i++                      // post-self-increment-expression, equals i = i + 1, calc after accessing
     ++i                      // pre-self-increment-expression, equals i = i + 1, calc before accessing
