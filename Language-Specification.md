@@ -11,11 +11,11 @@ A brief Language Specification of ReoScript.
 
 An expression contains Mathematical operations, variable assignment, function calling and **primary expression**. Expression should not end with semicolon:
 
-    1 + 2 + 3           // mathematical expression
-    a = 10              // assignment expression
-    func()              // function call expression
-    [1, 2, 3]           // array literal expression
-    {key: 'value'}      // object literal expression
+    1 + 2 + 3               // mathematical expression
+    a = 10                  // assignment expression
+    func()                  // function call expression
+    [1, 2, 3]               // array literal expression
+    {key: 'value'}          // object literal expression
 
 Expression can be nested within '(' and ')':
 
@@ -25,13 +25,13 @@ Expression can be nested within '(' and ')':
 
 Primary expression is a variable, digits const, object literal, array literal and etc. Primary expression used to build an entire **expression**.
 
-    a                 // variable
-    true              // bool const
-    13.5              // number const
-    0xA2F0            // hex const
-    0b1101            // binary const
-    [1,2,3]           // array literal
-    {key:'value'}     // object literal
+    a                       // variable
+    true                    // bool const
+    13.5                    // number const
+    0xA2F0                  // hex const
+    0b1101                  // binary const
+    [1,2,3]                 // array literal
+    {key:'value'}           // object literal
 
 **Expression** could not be executed directly, it should be contained by **Statement** or **Expression Statement**.
 
@@ -55,9 +55,9 @@ See [Statements](Statements).
 
 **Expression Statement** is an assignment statement, function call expression or unary expression, etc. Usually it means that an expression it could finish an completed operation without other descriptions. **Expression Statement** should end with a semicolon:
 
-    a = 10;               // assignment expression statement
-    func(1, 2);           // function call expression statement
-    return false;         // terminal and return expression statement
+    a = 10;                  // assignment expression statement
+    func(1, 2);              // function call expression statement
+    return false;            // terminal and return expression statement
 
 #### Assignment Expression
 
@@ -67,9 +67,9 @@ Syntax of Assignment Expression:
 
 For example:
 
-    a = 10;             // OK
-    a = b = 10;         // OK (right to left)
-    10 = 10;            // error: const value can not be assigned
+    a = 10;                  // OK
+    a = b = 10;              // OK (right to left)
+    10 = 10;                 // error: const value can not be assigned
 
 #### Function Call
 
@@ -103,7 +103,7 @@ Unary Expression is one of following expressions:
       var a = 10;
     }
 
-    console.log(a);           // access variable outside a block
+    console.log(a);          // access variable outside a block
 
 The result is:
 
@@ -152,44 +152,44 @@ See more about [wrapper object](String-Number-and-Boolean).
 
 #### Unary Operators
 
-    -a                      // minus operator
-    ++a                     // pre-self-increment operator (calc before accessing)
-    a++                     // post-self-increment operator (calc after accessing)
-    --a                     // pre-self-decrement operator (calc before accessing)
-    a--                     // post-self-decrement operator (calc after accessing)
-    a()                     // function call operator
-    new                     // creating instance operator
-    delete                  // delete property from object
-    typeof                  // retrieving data type operator
+    -a                       // minus operator
+    ++a                      // pre-self-increment operator (calc before accessing)
+    a++                      // post-self-increment operator (calc after accessing)
+    --a                      // pre-self-decrement operator (calc before accessing)
+    a--                      // post-self-decrement operator (calc after accessing)
+    a()                      // function call operator
+    new                      // creating instance operator
+    delete                   // delete property from object
+    typeof                   // retrieving data type operator
 
 #### Calculating Operators
 
-    a + b                   // add a and b, or combine object a and b
-    a - b                   // subtract b from a
-    a * b                   // multiply a by b
-    a / b                   // divide a by b
-    a % b                   // get the remainder of division of a by b
+    a + b                    // add a and b, or combine object a and b
+    a - b                    // subtract b from a
+    a * b                    // multiply a by b
+    a / b                    // divide a by b
+    a % b                    // get the remainder of division of a by b
     
 #### Bitwise operators
  
-    ~a                      // bitwise NOT - Inverts the bits of its operand.
-    a & b                   // bitwise a AND b
-    a | b                   // bitwise a OR b
-    a ^ b                   // bitwise a XOR b
-    a << b                  // shift a by b bits to the left
-    a >> b                  // shift a by b bits to the right
+    ~a                       // bitwise NOT - Inverts the bits of its operand.
+    a & b                    // bitwise a AND b
+    a | b                    // bitwise a OR b
+    a ^ b                    // bitwise a XOR b
+    a << b                   // shift a by b bits to the left
+    a >> b                   // shift a by b bits to the right
 
 #### Relation operators
 
 All relation operators return a boolean result.
 
-    a > b                   // check whether a is greater than b
-    a < b                   // check whether a is less than b
-    a == b                  // check whether a is equal to b
-    a >= b                  // check whether a is greater than or equal to b
-    a <= b                  // check whether a is less than or equal to b 
-    a === b                 // strict compare two operands (value and type)
-    a !== b                 // strict compare two operands NOT (value and type)
+    a > b                    // check whether a is greater than b
+    a < b                    // check whether a is less than b
+    a == b                   // check whether a is equal to b
+    a >= b                   // check whether a is greater than or equal to b
+    a <= b                   // check whether a is less than or equal to b 
+    a === b                  // strict compare two operands (value and type)
+    a !== b                  // strict compare two operands NOT (value and type)
 
 #### Condition control operator
     
