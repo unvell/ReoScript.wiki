@@ -9,15 +9,29 @@ A brief Language Specification of ReoScript.
 
 ### Expression
 
-An expression contains Mathematical operations, variable assignment, function calling and etc. Expression should not end with semicolon:
+An expression contains Mathematical operations, variable assignment, function calling and **primary expression**. Expression should not end with semicolon:
 
     1 + 2 + 3
     a = 10
     func()
+    [1, 2, 3]
+    {key: 'value'}
 
 Expression can be nested within '(' and ')':
 
     func() * (1 + 2)
+
+#### Primary Expression
+
+Primary expression is a variable, digits const, object literal, array literal and etc. Primary expression used to build an entire **expression**.
+
+    a                 // variable
+    true              // bool const
+    13.5              // number const
+    0xA2F0            // hex const
+    0b1101            // binary const
+    [1,2,3]           // array literal
+    {key:'value'}     // object literal
 
 **Expression** could not be executed directly, it should be contained by **Statement** or **Expression Statement**.
 
@@ -180,6 +194,14 @@ All relation operators return a boolean result.
 #### Condition control operator
     
     boolean-expression ? expression : expression
+
+#### Index access operator
+
+    expression '[' expression ']' 
+
+#### Property access operator
+
+    expression '.' identifier
 
 ## Keywords
 
