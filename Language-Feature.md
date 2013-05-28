@@ -77,6 +77,8 @@ It is same as:
     var newApple = new Apple();
     newApple.color = 'red';
 
+See [[Constructor and Initializer]].
+
 ### Binary literal supported (e.g. 0b1010)
 
     var num = 0b1010;
