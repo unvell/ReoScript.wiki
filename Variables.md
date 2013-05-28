@@ -90,3 +90,8 @@ Variables declared in most outer scope will be stored as property to global obje
     var c = hello();           // 'c' is 15
 
 See [[GlobalObject]].
+
+#### See Also
+
+* [[Functions]]
+
