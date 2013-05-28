@@ -27,7 +27,7 @@ ScriptRunningMachine provides two types of method to run script:
 * object Run(string script)
 * object Run(FileInfo fileInfo)
 
-`Load` method used to load script library, run script without return final result. `Run` method usually used to run a piece of code of script, such as invoking function of script and retrieving return value.
+_Load_ method used to load script library (file or resource), it runs script without retrieving return value. _Run_ method usually used to run a piece of code of script, call a function and get the return value.
 
 ### Run script from string
 
