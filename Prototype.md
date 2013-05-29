@@ -126,6 +126,11 @@ When we accessing a property from `obj` but the property does not exist in `obj`
 
 > Constructor is function, but prototype is object, all instances from a constructor has a same prototype object.
 
+#### See Also
+
+* [[Language Specification]]
+* [[Variables]]
+* [[Functions]]
    
 
 
