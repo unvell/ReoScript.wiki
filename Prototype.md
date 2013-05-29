@@ -109,18 +109,18 @@ The output is:
 
 Constructor is a function, used to create a new instance. Constructor is not a prototype to any instances, Constructor has a property called `prototype`, that is the prototype to any instances. The property `prototype` of Constructor be created when a constructor has declared.
 
-function Apple() {
-}
+    function Apple() {
+    }
 
-debug.assert(Apple.prototype != null);                 // true
+    debug.assert(Apple.prototype != null);                 // true
 
 When an instance be created from a constructor, the prototype to the instance will be prototype of the constructor. System keeps the prototype of instance in system property `__proto__`.
 
-function Apple() {
-}
-var obj = new Apple();
+    function Apple() {
+    }
+    var obj = new Apple();
 
-debug.assert(obj.__proto__ === Apple.prototype);       // true
+    debug.assert(obj.__proto__ === Apple.prototype);       // true
 
 When we accessing a property from `obj` but the property does not exist in `obj`, ReoScript interpreter will trying to find the property from `obj.__proto__`, if not found, then `obj.__proto__.__proto__`, etc...
 
