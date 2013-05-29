@@ -61,6 +61,7 @@ ReoScript also support run script file from Windows Console using [Console Runne
     - [[Functions]]
     - [[String Number and Boolean]]
     - [[Constructor And Initializer]]
+    - [[Prototype]]
     - [[Enumerator]]
     - [[Lambda Expression]]
     - [[import keyword]]
