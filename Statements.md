@@ -220,4 +220,4 @@ See [Error handling](Error-handling).
 * [Language Specification](Language Specification)
 * [[Variables]]
 * [[Functions]]
-* [[Prototypes]]
+* [[Prototype]]
