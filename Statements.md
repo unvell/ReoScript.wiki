@@ -30,19 +30,22 @@ But an ambiguous statement as below is **not** recommended:
 
     if (a < 5) 
       return 20;
-    else if (a < 10)           // not good sample
-      return 30;
-    else 
-      return 40;
+    else
+      if (b == 10)           // not good sample
+        return 30;
+      else 
+        return 40;
 
 Always use block instead of expression-statement is strongly recommended:
 
     if (a < 5) {
       return 20;
-    } else if (a < 10) {       // good sample
-      return 30;
     } else {
-      return 40;
+      if (b == 10) {       // good sample
+        return 30;
+      } else {
+        return 40;
+      }
     }
 
 ### for
