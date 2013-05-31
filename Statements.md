@@ -41,7 +41,7 @@ Always use block instead of expression-statement is strongly recommended:
     if (a < 5) {
       return 20;
     } else {
-      if (b == 10) {       // good sample
+      if (b == 10) {         // good sample
         return 30;
       } else {
         return 40;
@@ -218,3 +218,6 @@ See [Error handling](Error-handling).
 #### See Also
 
 * [Language Specification](Language Specification)
+* [[Variables]]
+* [[Functions]]
+* [[Prototypes]]
