@@ -64,3 +64,7 @@ In the example as below an object will be created and passed as argument 'obj' t
     }
 
     setTimeout(run, 1000, {name: 'obj1'});
+
+After waiting one second, the following text will be printed out:
+
+    Object is obj1
