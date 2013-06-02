@@ -3,7 +3,7 @@ v1.2.2 - 6/3/2013
  - New: [[DirectAccess]] test cases added
  - New: Add 'apply' method to prototype of Function
  - New: Add 'join' method to prototype of Array
- - New: Wrapper objects ([[String, Number and Boolean]]) is fully supported
+ - New: Wrapper objects ([String, Number and Boolean](String Number and Boolean)) is fully supported
  - Fixed: 'return' in 'for' does not work
  - Fixed: string.split method returns unexpected result when limit argument
  - Change: Using .Net primitive types of string instead of StringObject
