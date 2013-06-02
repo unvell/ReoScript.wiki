@@ -1,4 +1,4 @@
-v1.2.2  6/3/2013
+v1.2.2 - 6/3/2013
  - New: Performance improving
  - New: DirectAccess test cases added
  - New: Add 'apply' method to prototype of Function
