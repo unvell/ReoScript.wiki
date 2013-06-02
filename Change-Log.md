@@ -10,7 +10,7 @@ v1.2.2 - 6/3/2013
  - Change: Index of array to modify a string is no longer supported 
  - Change: ScriptEditor enable debug-mode by default
 
-v1.2  5/15/2013
+v1.2 - 5/15/2013
  - New: [Error handling supported](Error Handling) (Error object and try/catch/finally/throw)
  - New: Add [`Boolean`](String-Number-and-Boolean) internal function
  - New: Add 'instanceof' keyword, check whether object is instance of a constructor function
@@ -28,7 +28,7 @@ v1.2  5/15/2013
  - Changed: change String, Number and Boolean to construct primitive value wrap
  - Changed: eval function using current runtime context
 
-v1.1.5  4/11/2013
+v1.1.5 - 4/11/2013
  - New: Add NaN keyword
  - New: Add import file default path (workpath)
  - New: Add toString method in root prototype object
@@ -38,7 +38,7 @@ v1.1.5  4/11/2013
  - Fixed: Convert to float failed in GetFloatValue of SRM
  - Changed: 'import' keyword using path of current file
 
-v1.1.4  3/24/2013
+v1.1.4 - 3/24/2013
  - New: setTimeout, setInterval supported to pass parameters
  - New: Multi-context to thread safety improving
  - New: delete keyword to delete property is available
@@ -52,7 +52,7 @@ v1.1.4  3/24/2013
  - Changed: Rename srm.DeleteGlobalVariable to srm.RemoveGlobalVariable
  - Changed: Replace SRM to ScriptContext in NativeFunctionObject invoking
 
-v1.1.2  3/21/2013
+v1.1.2 - 3/21/2013
  - New: Add setInterval, clearTimeout, clearInterval support
  - New: ^ operator is available to find properties existed in both A and B object
  - New: Add error position info in Runtime Exception
@@ -62,7 +62,7 @@ v1.1.2  3/21/2013
  - Fixed: Other bugs (and test-cases)
  - Changed: Make ArrayObject public
 
-v1.1  3/16/2013
+v1.1 - 3/16/2013
  - New: Improved performance for async-calling
  - New: Lambda Expression is available
  - New: Fully prototype mechanism supported
@@ -78,16 +78,16 @@ v1.1  3/16/2013
  - Fixed: Check and return the value from ReturnNode in Run method
  - Changed: Rename NativeFunctionValue to NativeFunctionObject
 
-v1.0.4  3/11/2013
+v1.0.4 - 3/11/2013
  - New: Enumeration supported (for ... in)
  - New: Precompiling supported
  - New: Plus(+) operator to combine two objects
  - Fixed: string can be used as identifier to an object literal
  - Fixed: return an incorrect string type after combining two strings
 
-v1.0.3  2/12/2013
+v1.0.3 - 2/12/2013
  - New: Event Binding supported
  
-v1.0  2/1/2013
+v1.0 - 2/1/2013
  - ReoScript released
  
