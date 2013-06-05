@@ -56,20 +56,20 @@ But if you reformed your .Net program, like renaming the method, the script will
 
 1. Create wrapper object - create a class inherit from [[ObjectValue]], keep an instance of original object. And add methods that you want to provide for script.
 
-    public class ApplicationObject : ObjectValue 
-    {
-        public Application Application { get; set; }
+        public class ApplicationObject : ObjectValue 
+        {
+            public Application Application { get; set; }
 
-        public ApplicationObject() {
-            // keep original instance
-            this.Application = new Application();
+            public ApplicationObject() {
+                // keep original instance
+                this.Application = new Application();
  
-            // add wrapper method
-            this.Application["start"] = new NativeFunctionObject("start", (ctx, owner, args)=> {
-                this.Application.Application.Start();
-            });
+                // add wrapper method
+                this.Application["start"] = new NativeFunctionObject("start", (ctx, owner, args)=> {
+                    this.Application.Application.Start();
+                });
+            }
         }
-    }
 
 2. Import this wrapper object type into script context
 
