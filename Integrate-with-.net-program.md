@@ -40,7 +40,7 @@ See [ScriptRunningMachine](ScriptRunningMachine).
 
 Although ReoScript provides [[DirectAccess]] mechanism to access .Net object directly, it is recommended that writing wrapper object and method for script in your application. 
 
-For example, assume that there is a .Net object with method:
+For example, assume that there is a .Net object with a method:
 
     public class Application
     {
