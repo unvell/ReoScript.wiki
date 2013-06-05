@@ -52,7 +52,7 @@ With [[DirectAccess]], you would be able to call 'Start' method from script dire
     var app = new Application();
     app.start(); 
 
-But if you reformed your .Net program, like renaming method, the script will be unavailable. For usability I recommended that writing wrapper method for your application and script. 
+But if you reformed your .Net program, like renaming method, the script will be unavailable. For usability It is recommended that writing wrapper method for your application and script. 
 
 1. Create wrapper object - create a class inheriting from [[ObjectValue]], keep an instance of original object. And add methods that you want to provide for script.
 
