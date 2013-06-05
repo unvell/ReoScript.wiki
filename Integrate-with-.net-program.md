@@ -65,7 +65,7 @@ But if you reformed your .Net program, like renaming method, the script will be 
                 this.Application = new Application();
  
                 // add wrapper method
-                this.Application["start"] = new NativeFunctionObject("start", (ctx, owner, args)=> {
+                this["start"] = new NativeFunctionObject("start", (ctx, owner, args)=> {
                     this.Application.Application.Start();
                 });
             }
