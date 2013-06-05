@@ -71,6 +71,8 @@ But if you reformed your .Net program, like renaming method, the script will be 
             }
         }
 
+    About function extension please see [[NativeFunctionObject]].
+
 2. Import this wrapper object type into script context
 
         // prepare srm
