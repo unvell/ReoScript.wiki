@@ -73,11 +73,11 @@ But if you reformed your .Net program, like renaming the method, the script will
 
 2. Import this wrapper object type into script context
 
-    // prepare srm
-    ScriptRunningMachine srm = new ScriptRunningMachine();
+        // prepare srm
+        ScriptRunningMachine srm = new ScriptRunningMachine();
 
-    // import .Net type into srm
-    srm.ImportType(typeof(ApplicationObject), "Application");
+        // import .Net type into srm
+        srm.ImportType(typeof(ApplicationObject), "Application");
 
 Then the Application class will be available to script.
 
