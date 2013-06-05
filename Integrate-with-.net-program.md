@@ -35,3 +35,55 @@ ReoScript provides the ability to execute script for your application. If you pl
             srm.Load(new NetworkStream(...));
 
 See [ScriptRunningMachine](ScriptRunningMachine).
+
+### Method to extend ReoScript for your application
+
+Although ReoScript provides [[DirectAccess]] mechanism to access .Net object directly, it is recommended that writing wrapper object and method for script in your application. 
+
+For example, assume that there is a .Net object with method:
+
+    public class Application
+    {
+        public void Start() { ... }
+    }
+
+With [[DirectAccess]], you would be able to call 'Start' method from script directly:
+
+    var app = new Application();
+    app.start(); 
+
+But if you reformed your .Net program, like renaming the method, the script will be unavailable. For usability I recommended that writing wrapper method for your application and script. 
+
+1. Create wrapper object - create a class inherit from [[ObjectValue]], keep an instance of original object. And add methods that you want to provide for script.
+
+    public class ApplicationObject : ObjectValue 
+    {
+        public Application Application { get; set; }
+
+        public ApplicationObject() {
+            // keep original instance
+            this.Application = new Application();
+ 
+            // add wrapper method
+            this.Application["start"] = new NativeFunctionObject("start", (ctx, owner, args)=> {
+                this.Application.Application.Start();
+            });
+        }
+    }
+
+2. Import this wrapper object type into script context
+
+    // prepare srm
+    ScriptRunningMachine srm = new ScriptRunningMachine();
+
+    // import .Net type into srm
+    srm.ImportType(typeof(ApplicationObject), "Application");
+
+Then the Application class will be available to script.
+
+    var app = new Application();
+    app.start();
+
+    
+    
+         
