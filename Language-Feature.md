@@ -8,7 +8,7 @@ The following features supported by only ReoScript are non-compatible to ECMAScr
       this.a = 10;
     }
 
-    function B() : A {
+    function B() : A() {
       this.b = 20;
     }
 
