@@ -55,9 +55,9 @@ There is a brief of what the difference between ReoScript and JavaScript:
 
     See about [[Enumerator]].
 
-5. setTimeout and setInterval in ReoScript supports to pass arguments.
+5. setTimeout and setInterval supports to pass arguments.
 
-    If you use setTimeout to call a function, you may pass arguments to the function as below:
+    It is possible to pass arguments when calling a function by setTimeout or setInterval, for example:
 
         function run(obj) {
             console.log('Object is ' + obj.name);
@@ -71,7 +71,7 @@ There is a brief of what the difference between ReoScript and JavaScript:
 
 5. _with_ keyword is not supported in ReoScript.
 
-6. ReoScript provides several own feature, see [[Language Feature]].
+6. ReoScript provides several own features, see [[Language Feature]].
 
 ### Merge script files
 
