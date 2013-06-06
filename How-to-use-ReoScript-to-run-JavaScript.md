@@ -71,7 +71,7 @@ There is a brief of what the difference between ReoScript and JavaScript:
 
 5. _with_ keyword is not supported in ReoScript.
 
-6. ReoScript provides several own feature, see [[Language Features]].
+6. ReoScript provides several own feature, see [[Language Feature]].
 
 ### Merge script files
 
