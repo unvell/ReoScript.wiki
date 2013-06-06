@@ -71,6 +71,8 @@ There is a brief of what the difference between ReoScript and JavaScript:
 
 5. _with_ keyword is not supported in ReoScript.
 
+6. ReoScript provides several own feature, see [[Language Features]].
+
 ### Merge script files
 
 In HTML and JavaScript we could use `<script>` tag to import another script file into current page. Once a script file was be imported, all variables and functions defined in that file will be available for current page. It is also possible to implement same effect in ReoScript by using [import](import-keyword) keyword.
