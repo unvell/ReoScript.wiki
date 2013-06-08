@@ -51,8 +51,8 @@ See [[Enhanced Async-Calling]].
 
 common.rs:
 
-    function check_login(usr, pwd) [
-        return (usr.password == hash(pwd));
+    function check_login(usr, pwd) {
+        return (usr.password == hashed(pwd));
     }
 
 login.rs:
