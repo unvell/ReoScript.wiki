@@ -91,7 +91,7 @@ For example:
     function func3() {
         return function() { }; 
     }
-    func3();                 // OK
+    func3()();               // OK
 
 #### Unary Expression
 
