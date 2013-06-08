@@ -53,7 +53,7 @@ See [Statements](Statements).
     
 ### Expression Statement
 
-**Expression Statement** is an assignment statement, function call expression or unary expression, etc. Usually it means that an expression could finish an completed operation without other descriptions. **Expression Statement** should end with a semicolon:
+**Expression Statement** is an assignment statement, function call expression or unary expression, etc. Unlike **expression**, an **expression statement** can finish an completed operation without other descriptions. **Expression Statement** should end with a semicolon:
 
     a = 10;                  // assignment expression statement
     func(1, 2);              // function call expression statement
