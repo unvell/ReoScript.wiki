@@ -100,7 +100,7 @@ Unary Expression is one of following expressions:
 **Note**: It is same as ECMAScript/JavaScript, a block is not a variable scope. Only functions has call-scope, see more about [[Functions]].
 
     if (true) {
-      var a = 10;
+        var a = 10;
     }
 
     console.log(a);          // access variable outside a block
