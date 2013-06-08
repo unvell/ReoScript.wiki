@@ -77,6 +77,22 @@ Syntax of Function Call:
 
     expression '(' [expression [, expression]*] ')'
 
+For example:
+
+    function func1() { }
+    func1();                 // OK
+
+    var func2 = function() { };
+    func2();                 // OK
+
+    var arr = [ function() { } ];
+    arr[0]();                // OK
+
+    function func3() {
+        return function() { }; 
+    }
+    func3();                 // OK
+
 #### Unary Expression
 
 Unary Expression is one of following expressions:
