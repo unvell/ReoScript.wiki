@@ -69,7 +69,7 @@ For example:
 
     a = 10;                  // OK
     a = b = 10;              // OK (right to left)
-    10 = 10;                 // error: const value can not be assigned
+    10 = 10;                 // error: const value cannot be assigned
 
 #### Function Call
 
