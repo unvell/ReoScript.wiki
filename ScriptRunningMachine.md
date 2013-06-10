@@ -195,6 +195,7 @@ And the following methods could be used to get a value from arguments of extende
 
     int GetIntParam(object[] args, int index, int def)
     long GetLongParam(object[] args, int index, long def)
+    float GetIntParam(object[] args, int index, float def)
 
 ## Check ScriptRunningMachine status
 
@@ -216,7 +217,7 @@ If running is true, it means script is running now.
 
 ### ForceStop
 
-If script is running and you want to kill it, you may use `ForceStop` method:
+If you want to kill the script running, you may use `ForceStop` method:
 
     if (srm.IsRunning)
     {
