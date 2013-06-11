@@ -223,12 +223,15 @@ All relation operators return a boolean result.
 
 #### All Keywords
 
-    break                       case                       catch                        continue
-    default                     delete                     else                         finally
-    for                         function                   if                           in
-    instanceof                  import                     new                          return 
-    switch                      this                       throw                        try 
-    typeof                      var                        while
+    break                       case                        catch                       continue
+    default                     delete                      else                        finally
+    for                         function                    if                          in
+    instanceof                  import                      new                         null
+    return                      switch                      this                        throw
+    try                         typeof                      undefined                   var
+    while
+
+> 'undefined' is absolutely same as 'null' keyword.
 
 #### Keywords not be supported in ReoScript
 
@@ -239,6 +242,10 @@ All relation operators return a boolean result.
     import
 
 See [[import keyword]].
+
+#### Reserved Keywords
+
+    public                     protected                   internal                     private
 
 ## Built-in Objects
 
