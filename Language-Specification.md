@@ -233,11 +233,11 @@ All relation operators return a boolean result.
 
 > 'undefined' is absolutely same as 'null' keyword in ReoScript.
 
-#### Keywords not be supported
+#### Keywords not be supported by ReoScript
 
     debugger                    do                         with
 
-#### Keywords only be support
+#### Keywords only be supported by ReoScript
 
     import
 
