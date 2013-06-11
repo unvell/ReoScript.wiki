@@ -231,13 +231,13 @@ All relation operators return a boolean result.
     try                         typeof                      undefined                   var
     while
 
-> 'undefined' is absolutely same as 'null' keyword.
+> 'undefined' is absolutely same as 'null' keyword in ReoScript.
 
-#### Keywords not be supported in ReoScript
+#### Keywords not be supported
 
     debugger                    do                         with
 
-#### Keywords only be support by ReoScript
+#### Keywords only be support
 
     import
 
