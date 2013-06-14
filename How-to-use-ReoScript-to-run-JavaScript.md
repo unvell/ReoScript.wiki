@@ -45,7 +45,7 @@ There is a brief of what the difference between ReoScript and JavaScript:
         var arr = [1, 5, 'ok', false];
         for(e in arr) console.log(e);
 
-    The difference is JavaScript returns index but ReoScript returns element self as below:
+    The difference is JavaScript returns index but ReoScript returns element itself as below:
 
         JavaScript:             ReoScript:
         0                       1
