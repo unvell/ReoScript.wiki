@@ -75,7 +75,7 @@ There is a brief of what the difference between ReoScript and JavaScript:
             console.log(arguments.length);              console.log(__args__.length);
         }                                           }
 
-5. Regular Expressions currently not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
+5. Regular Expressions currently is not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
 
 6. _with_ keyword is not supported in ReoScript.
 
