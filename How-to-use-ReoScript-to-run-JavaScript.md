@@ -47,12 +47,11 @@ There is a brief of what the difference between ReoScript and JavaScript:
 
     The difference is JavaScript returns index but ReoScript returns element self as below:
 
-        JavaScript      ReoScript
-        -----------     -----------
-        0               1
-        1               5
-        2               ok
-        3               false
+        JavaScript:             ReoScript:
+        0                       1
+        1                       5
+        2                       ok
+        3                       false
 
     See about [[Enumerator]].
 
@@ -70,8 +69,8 @@ There is a brief of what the difference between ReoScript and JavaScript:
 
 4. Argument list of a function is called __args__ in ReoScript but 'arguments' in JavaScript.
 
-        JavaScript                                  ReoScript
-        --------------------------------            --------------------------------
+        JavaScript:                                 ReoScript:
+
         function hello() {                          function hello() {
             console.log(__args__.length);               console.log(arguments.length);
         }                                           }
