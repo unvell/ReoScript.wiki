@@ -25,18 +25,18 @@ There is a brief of what the difference between ReoScript and JavaScript:
 
 1. ReoScript requests more stricter syntax check. Except [block](Language-Specification#block) (non-anonymous function, if, for, switch and etc.), all [[Statements]] in ReoScript should be end with semicolons.
 
-        function count() { return 10 }         // error
-        function count() { return 10; }        // ok
+        function count() { return 10 }              // error
+        function count() { return 10; }             // ok
 
-        var a = function() { return 10; }      // error
-        var a = function() { return 10; };     // ok
+        var a = function() { return 10; }           // error
+        var a = function() { return 10; };          // ok
 
     See about [[Language Specification]].
 
 2. [GlobalObject](GlobalObject) named _window_ in JavaScript but named _script_ in ReoScript.
 
-        window.hello = function() { };         // JavaScript
-        script.hello = function() { };         // ReoScript
+        window.hello = function() { };              // JavaScript
+        script.hello = function() { };              // ReoScript
 
     See about [[GlobalObject]].
 
@@ -67,7 +67,7 @@ There is a brief of what the difference between ReoScript and JavaScript:
 
    See about [[Enhanced Async-Calling]].
 
-4. Argument list of a function is called __args__ in ReoScript but 'arguments' in JavaScript.
+4. Argument list of a function is called `arguments` in JavaScript but called `__args__` in ReoScript.
 
         JavaScript:                                 ReoScript:
 
