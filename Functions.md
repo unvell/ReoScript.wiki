@@ -171,6 +171,12 @@ Anonymous function must be defined, assigned to a variable or property, or calle
     function() { };                   // error: is not a valid expression-statement, it needs left-hand
     function() { } ();                // OK: call an anonymous function immediately
 
+[[Lambda Expression]] is a simplified syntax to declare anonymous function.
+
+    var plus = (a, b) => a + b;
+
+See [[Lambda Expression]].
+
 #### Method to object
 
 Anonymous function defined as property to an object can be used like method to an object. For example:
