@@ -1,6 +1,6 @@
 Define variables using following syntax:
 
-    [var] identifier[ = expression] [, identifier[ = expression]]+;
+    [var] identifier[ = expression] [, identifier[ = expression]]*;
 
 where
 
