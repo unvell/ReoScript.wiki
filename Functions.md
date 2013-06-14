@@ -1,4 +1,4 @@
-Function is a one of object type that could be called by '(' and ')' paired operation. 
+Function is a one of type of object that can be called by '(' and ')' paired operator. 
 
 ### Define
 
