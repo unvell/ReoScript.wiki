@@ -48,6 +48,7 @@ There is a brief of what the difference between ReoScript and JavaScript:
     The difference is JavaScript returns index but ReoScript returns element self as below:
 
         JavaScript      ReoScript
+        -----------     -----------
         0               1
         1               5
         2               ok
@@ -67,11 +68,19 @@ There is a brief of what the difference between ReoScript and JavaScript:
 
    See about [[Enhanced Async-Calling]].
 
-4. Regular Expressions currently not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
+4. Argument list of a function is called __args__ in ReoScript but 'arguments' in JavaScript.
 
-5. _with_ keyword is not supported in ReoScript.
+        JavaScript                                  ReoScript
+        --------------------------------            --------------------------------
+        function hello() {                          function hello() {
+            console.log(__args__.length);               console.log(arguments.length);
+        }                                           }
 
-6. ReoScript provides several own features, see [[Language Feature]].
+5. Regular Expressions currently not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
+
+6. _with_ keyword is not supported in ReoScript.
+
+7. ReoScript provides several own features, see [[Language Feature]].
 
 ### Merge script files
 
