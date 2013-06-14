@@ -65,7 +65,7 @@ The _str_ will be:
 
 ### Convert .Net object to JSON string
 
-DotNetObject is a .Net class defined in C#:
+'Fruit' is a .Net class defined in C#:
 
     public class Fruit
     {
