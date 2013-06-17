@@ -1,6 +1,21 @@
+## Error handling in .NET
+
+### Get errors from script execution
+
+#### Get errors at compile-time
+
+#### Get errors at run-time
+
+### Get errors from Console Runner
+
+
+
+
+## Error Handling in script
+
 Standard ECMAScript try/catch/finally/throw are supported by ReoScript.
 
-## Catch Error
+### Catch Error
 
 Any errors could be caught using try catch syntax:
 
@@ -12,7 +27,7 @@ Any errors could be caught using try catch syntax:
       alert(e.message);
     }
 
-## Finally
+### Finally
 
 Does not matter what result about try block, the finally block always be executed.
 
@@ -27,7 +42,7 @@ Does not matter what result about try block, the finally block always be execute
       releaseMemory();
     }
 
-## Custom Error
+### Custom Error
 
 You may throw a customize error with message.
 
@@ -39,7 +54,7 @@ You may throw a customize error with message.
       alert(e.message)     // 'error anyway'
     }
 
-## Nested Try Catch
+### Nested Try Catch
 
 Errors could be thrown again, or with new one instead of old.
 
