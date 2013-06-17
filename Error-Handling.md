@@ -151,7 +151,7 @@ Any errors could be caught using try catch syntax:
 
 ### Finally
 
-Does not matter what result about try block, the finally block always be executed.
+Does not matter what is the result of try block, run the finally block anyway.
 
     allocMemory();
    
