@@ -33,7 +33,7 @@ Using `srm.Compile(script)` to parse this script, it returns a CompiledScript in
     ScriptRunningMachine srm = new ScriptRunningMachine();
     CompiledScript cs = srm.Compile(script);
 
-Since the ECMAScript/JavaScript can handle the nested function, the script construction information returned in a tree-style:
+According to ECMAScript/JavaScript, ReoScript can also handle the nested function, the script construction information returned in a tree-style:
  
     CompiledScript
         +- Functions 1
