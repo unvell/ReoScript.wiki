@@ -43,7 +43,7 @@ There is two ways to get errors at compiling-time.
         cs = srm.Compile(@"
             var hello = function() {
                 console.log('hello');    
-            }                            /* error: missing ; */
+            }                              /* error: missing ; */
 
             hello();
 
