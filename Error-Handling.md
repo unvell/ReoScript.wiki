@@ -1,4 +1,4 @@
-Any errors happened in ReoScript will be thrown as ReoScriptException. 
+Any errors happened in ReoScript will be thrown as following exceptions. 
 
     ReoScriptException
         +- ReoScriptRuntimeException
