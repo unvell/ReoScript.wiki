@@ -54,6 +54,8 @@ There is two ways to get errors at compiling-time.
             fun1();
         ", true);
 
+    When the compiling is finished, enumerate over the list to get errors.
+
         foreach (ErrorObject e in cs.CompilingErrors)
         {
             Console.WriteLine(e.Message);
