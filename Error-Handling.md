@@ -77,9 +77,9 @@ All ReoScript exceptions may contains an ErrorObject which used in both .NET and
     foreach (ErrorObject e in cs.CompilingErrors)
     {
         sb.AppendLine(string.Format("Message     : {0}", e.Message));
-	sb.AppendLine(string.Format("Char Index  : {0}", e.CharIndex));
-	sb.AppendLine(string.Format("Line        : {0}", e.Line));
-	sb.AppendLine();
+        sb.AppendLine(string.Format("Char Index  : {0}", e.CharIndex));
+        sb.AppendLine(string.Format("Line        : {0}", e.Line));
+        sb.AppendLine();
     }
 
     Console.WriteLine(sb.ToString());
