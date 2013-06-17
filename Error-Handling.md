@@ -4,11 +4,11 @@
 
 #### Get errors at compile-time
 
-ReoScript support to pre-interpret the script in text and converts it into a syntax-tree in memory (like compiling). During this operation, all the syntax errors can be detected and handled.
+ReoScript support to pre-interpret a script in text and converts it into a syntax-tree in memory (like compiling). During this operation, all the syntax errors can be detected and handled.
 
-There is three ways to get errors at compiling-time.
+There is two ways to get errors at compiling-time.
 
-1. Catch compiling exception
+1. Catch error instantly
 
     When the syntax-error is detected, ReoScript throws the ReoScriptCompilingException and terminates the compiling operation instantly. 
 
@@ -24,26 +24,26 @@ There is three ways to get errors at compiling-time.
             MessageBox.Show(ex.Message);
         }
 
-The message displayed as below:
+    The message displayed as below:
 
         syntax error at char 16 on line 1, unexpected token <EOF>
 
-2. Try compiling the whole script, and get an error list after compiling is finished
+2. Attempt to compile the whole script, get an error list after compiling is finished
 
-    By passing the second parameter as true to srm.Compile method indicates ReoScript to put any detected syntax-error into an error list.
+    By passing the second parameter as **true** to `srm.Compile` indicates that ReoScript putting any detected error in a list.
 
         cs = srm.Compile(@"
-        var hello = function() {
-            console.log('hello');    
-        }                            /* error: missing ; */
+            var hello = function() {
+                console.log('hello');    
+            }                            /* error: missing ; */
 
-        hello();
+            hello();
 
-        function fun1() {
-            return function() {        /* error: missing } */
-        };
+            function fun1() {
+                return function() {        /* error: missing } */
+            };
 
-        fun1();
+            fun1();
         ", true);
 
         foreach (ErrorObject e in cs.CompilingErrors)
@@ -51,21 +51,65 @@ The message displayed as below:
             Console.WriteLine(e.Message);
         }
 
-1. Get an error list after pre-interpret is finished
+    The errors will be printed out like:
 
-    ScriptRunningMachine srm = new ScriptRunningMachine();
-    CompiledScript cs = srm.Compile("console.log('a')");
+        syntax error at char 1 on line 6, missing SEMI
+        syntax error at char 0 on line 14, expect RCURLY
 
-    foreach(ErrorObject e in cs.ErrorList)
+#### Get Error Information
+
+    All ReoScript exceptions may contains an ErrorObject which used in both .NET and script. ErrorObject contains error information such as Line number, char position in the line or call-stack information.
+
+    StringBuilder sb = new StringBuilder();
+
+    foreach (ErrorObject e in cs.CompilingErrors)
     {
+        sb.AppendLine(string.Format("Message     : {0}", e.Message));
+	sb.AppendLine(string.Format("Char Index  : {0}", e.CharIndex));
+	sb.AppendLine(string.Format("Line        : {0}", e.Line));
+	sb.AppendLine();
     }
 
-#### Get errors at run-time
+    Console.WriteLine(sb.ToString());
 
-### Get errors from Console Runner
+#### Display call-stack information at runtime
 
+    The full call-stack information can be displayed as below:
 
+        try
+        {
+            srm.Run(@"
+                function get_system_path(key) {
+                    get_env('path=' + key);       // throw exception: get_env is not defined
+                }
 
+                function get_current_instance() {
+                    get_system_path('startup-path');
+                }
+
+                function get_login_user() {
+                    get_system_path();
+                }
+
+                get_login_user();
+            ");
+         }
+         catch (ReoScriptException ex)
+         {
+              ErrorObject e = ex.ErrorObject;
+
+              if (e != null)
+              {
+                  Console.WriteLine(e.GetFullErrorInfo());
+              }
+         }
+
+    The error information will be displayed as below:
+
+        Error: Function is not defined: get_env
+            at get_system_path (4:2)
+            at get_login_user (12:2)
+            at __entry__ (15:0)
 
 ## Error Handling in script
 
