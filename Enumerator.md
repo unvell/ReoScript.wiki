@@ -72,3 +72,9 @@ The result is:
     l
     l
     o
+
+ExpandoObject class available in Dynamic Language Runtime provides the ability to add or remove property members at .NET Runtime, which implements the IDictionary<string, object> interface so can also be enumerated in ReoScript.
+
+For example:
+
+
