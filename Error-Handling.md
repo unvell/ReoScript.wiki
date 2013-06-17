@@ -70,7 +70,7 @@ There is two ways to get errors at compiling-time.
 
 #### Get Error Information
 
-    All ReoScript exceptions may contains an ErrorObject which used in both .NET and script. ErrorObject contains error information such as Line number, char position in the line or call-stack information.
+All ReoScript exceptions may contains an ErrorObject which used in both .NET and script. ErrorObject contains error information such as line number, char position in the line and call-stack information.
 
     StringBuilder sb = new StringBuilder();
 
@@ -84,9 +84,19 @@ There is two ways to get errors at compiling-time.
 
     Console.WriteLine(sb.ToString());
 
+The output is:
+
+    Message     : syntax error at char 1 on line 6, missing SEMI
+    Char Index  : 1
+    Line        : 6
+
+    Message     : syntax error at char 0 on line 14, expect RCURLY
+    Char Index  : 0
+    Line        : 14
+
 #### Display call-stack information at runtime
 
-    The full call-stack information can be displayed as below:
+    Call-stack information stored in ErrorObject only script is running. The full call-stack information can be displayed using `GetAllErrorInfo()` or `DumpCallStack()`. For example:
 
         try
         {
@@ -116,7 +126,7 @@ There is two ways to get errors at compiling-time.
               }
          }
 
-    The error information will be displayed as below:
+    The call-stack information will also be displayed as below:
 
         Error: Function is not defined: get_env
             at get_system_path (4:2)
