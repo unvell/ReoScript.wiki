@@ -1,3 +1,11 @@
+Any errors happened in ReoScript will be thrown as ReoScriptException. 
+
+    ReoScriptException
+        +- ReoScriptRuntimeException
+            +- ReoScriptAssertionException
+            +- CallStackOverflowException
+        +- ReoScriptCompilingException
+
 ## Error handling in .NET
 
 ### Get errors from script execution
