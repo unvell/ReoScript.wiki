@@ -1,10 +1,10 @@
-ReoScript provides iterating over an object if the .Net type of which object implements the _IEnumerable_ interface.
+ReoScript support to enumerate over an object which implementing the _IEnumerable_ interface in .NET.
 
 ### Iterator Syntax
 
-To iterate over an object you may use the **for ... in** syntax.
+To iterate over an object using the **for ... in** syntax.
 
-The array in ReoScript could be iterated on every elements. (not as index in JavaScript)
+The array in ReoScript can be enumerated over every elements. (doesn't like JavaScript)
 
     var arr = ['a', 'b', 10, 30];
 
@@ -20,7 +20,7 @@ The result is:
     10
     30
 
-Iterating over an object to retrieve all of property names.
+Enumerate over an object to get all the names of property.
 
     var obj = { a: 10, b: 20 };
     
@@ -33,11 +33,11 @@ The result is:
     a : 10
     b : 20
 
-String can also be iterated on every characters.
+String can also be enumerated over every characters.
 
 ### Enumerator Extension
 
-.Net type could be implemented to support the iterator in script by _IEnumerable_ interface.
+.NET type implements IEnumerable interface will be available to enumerate in script.
 
     public class StringObject : ObjectValue, IEnumerable
     {
