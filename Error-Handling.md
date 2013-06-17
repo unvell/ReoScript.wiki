@@ -36,7 +36,7 @@ There is two ways to get errors at compiling-time.
 
         syntax error at char 16 on line 1, unexpected token <EOF>
 
-**2. Attempt to compile the entire script, get the errors from a list after compiling is finished.**
+2. **Attempt to compile the entire script, get the errors from a list after compiling is finished.**
 
     By passing the second parameter as **true** to `srm.Compile` indicates that ReoScript putting any detected error in a list.
 
