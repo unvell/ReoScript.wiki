@@ -3,7 +3,7 @@ v1.3 - 6/17/2013
  - New: New [[error handling]] method
  - New: Handle or throw syntax errors at pre-interpret-time
  - New: Handle const values at pre-interpret-time
- - New: Inner function can cache its outer call-scope ([#1](issues/1))
+ - New: Inner function can cache its outer call-scope ([#1](../issues/1))
  - New: Inner function can be pre-interpreted (call before define is available) (#2)
  - New: Max call-stack detection added
  - New: Minus operator can be used to calculate elapsed milliseconds with two date objects
