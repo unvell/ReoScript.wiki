@@ -38,7 +38,7 @@ There is two ways to get errors at compiling-time.
 
 2. **Attempt to compile the entire script, get the errors from a list after compiling is finished.**
 
-    By passing the second parameter as **true** to `srm.Compile` indicates that ReoScript putting any detected error in a list.
+    By passing the second parameter as **true** to `srm.Compile` indicates that ReoScript putting any errors in a list.
 
         cs = srm.Compile(@"
             var hello = function() {
