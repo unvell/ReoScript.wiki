@@ -7,7 +7,7 @@ v1.3 - 6/17/2013
  - New: Inner function can be pre-interpreted (call before define is available) ([#2](../issues/2))
  - New: Max call-stack detection added
  - New: Minus operator can be used to calculate elapsed milliseconds with two date objects
- - New: IDirectory<string, object> interface is available to property access and [enumeration](Enumerator) (Thanks Brad! [#4](../issues/4))
+ - New: IDirectory<string, object> interface is available to property access and [enumeration](Enumerator) (Thanks Brad Murry! [#4](../issues/4))
  - New: Information about functions and variables is available after compiling
  - Fixed: Function scope and call-scope has been fixed
  - Fixed: Exception caused when array resizing has been fixed
