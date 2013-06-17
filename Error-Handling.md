@@ -36,7 +36,7 @@ There is two ways to get errors at compiling-time.
 
         syntax error at char 16 on line 1, unexpected token <EOF>
 
-2. Attempt to compile the whole script, get an error list after compiling is finished
+2. Attempt to compile the entire script, get the errors from a list after compiling is finished.
 
     By passing the second parameter as **true** to `srm.Compile` indicates that ReoScript putting any detected error in a list.
 
@@ -63,6 +63,8 @@ There is two ways to get errors at compiling-time.
 
         syntax error at char 1 on line 6, missing SEMI
         syntax error at char 0 on line 14, expect RCURLY
+
+> Some errors does not effect the script execution even it happened. ReoScript try to complete the syntax-tree after an error happening. In the above example the script still can be executed.
 
 #### Get Error Information
 
