@@ -126,7 +126,7 @@ Call-stack information stored in ErrorObject only script is running. The full ca
         }
     }
 
-The call-stack information will also be displayed as below:
+The error information will be printed out with call-stack information:
 
     Error: Function is not defined: get_env
         at get_system_path (4:2)
