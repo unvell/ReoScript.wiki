@@ -39,7 +39,7 @@ String can also be enumerated over every characters.
 
 Any .NET type implements IEnumerable interface will be available to enumerate in script. ReoScript support to enumerate the following interface:
 
-* IEnumerable
+* `IEnumerable`
 * `IDictionary<string, object>`
 
 For example:
