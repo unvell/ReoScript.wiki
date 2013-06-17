@@ -20,8 +20,9 @@
     * [[ScriptRunningMachine]]
         - [[WorkMode]]
         - [[CoreFeatures]]
-        - [Standard I/O Interface](wiki/Standard-IO-Interface)
+        - [Standard I/O Interface](Standard-IO-Interface)
     * [[ObjectValue]]
+    * [[Reflection]]
     * [[DirectAccess]]
     * [[Property Getter and Setter]]
     * [[NativeFunctionObject]]
