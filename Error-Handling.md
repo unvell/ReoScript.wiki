@@ -96,42 +96,42 @@ The output is:
 
 #### Display call-stack information at runtime
 
-    Call-stack information stored in ErrorObject only script is running. The full call-stack information can be displayed using `GetAllErrorInfo()` or `DumpCallStack()`. For example:
+Call-stack information stored in ErrorObject only script is running. The full call-stack information can be displayed using `GetAllErrorInfo()` or `DumpCallStack()`. For example:
 
-        try
+    try
+    {
+        srm.Run(@"
+            function get_system_path(key) {
+                get_env('path=' + key);       // throw exception: get_env is not defined
+            }
+
+            function get_current_instance() {
+                get_system_path('startup-path');
+            }
+
+            function get_login_user() {
+                get_system_path();
+            }
+
+            get_login_user();
+        ");
+    }
+    catch (ReoScriptException ex)
+    {
+        ErrorObject e = ex.ErrorObject;
+
+        if (e != null)
         {
-            srm.Run(@"
-                function get_system_path(key) {
-                    get_env('path=' + key);       // throw exception: get_env is not defined
-                }
+            Console.WriteLine(e.GetFullErrorInfo());
+        }
+    }
 
-                function get_current_instance() {
-                    get_system_path('startup-path');
-                }
+The call-stack information will also be displayed as below:
 
-                function get_login_user() {
-                    get_system_path();
-                }
-
-                get_login_user();
-            ");
-         }
-         catch (ReoScriptException ex)
-         {
-              ErrorObject e = ex.ErrorObject;
-
-              if (e != null)
-              {
-                  Console.WriteLine(e.GetFullErrorInfo());
-              }
-         }
-
-    The call-stack information will also be displayed as below:
-
-        Error: Function is not defined: get_env
-            at get_system_path (4:2)
-            at get_login_user (12:2)
-            at __entry__ (15:0)
+    Error: Function is not defined: get_env
+        at get_system_path (4:2)
+        at get_login_user (12:2)
+        at __entry__ (15:0)
 
 ## Error Handling in script
 
