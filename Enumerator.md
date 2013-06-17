@@ -20,7 +20,7 @@ The result is:
     10
     30
 
-Enumerate over an object to get all the names of property.
+Enumerate over an object to get all names of property.
 
     var obj = { a: 10, b: 20 };
     
@@ -35,9 +35,14 @@ The result is:
 
 String can also be enumerated over every characters.
 
-### Enumerator Extension
+### Enumerator Support and Extension
 
-.NET type implements IEnumerable interface will be available to enumerate in script.
+Any .NET type implements IEnumerable interface will be available to enumerate in script. ReoScript support to enumerate the following interface:
+
+* IEnumerable
+* IDictionary<string, object>
+
+For example:
 
     public class StringObject : ObjectValue, IEnumerable
     {
@@ -54,7 +59,7 @@ String can also be enumerated over every characters.
 
 Now _StringObject_ supported to iterate using **for...in** syntax:
 
-    var a = 'welcome';
+    var a = 'hello';
     
     for(c in a) {
       console.log(c);
@@ -62,10 +67,8 @@ Now _StringObject_ supported to iterate using **for...in** syntax:
 
 The result is:
 
-    w
+    h
     e
     l
-    c
+    l
     o
-    m
-    e
