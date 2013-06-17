@@ -77,7 +77,7 @@ ReoScript also support run script file from Windows Console using [Console Runne
     * [[Property Getter and Setter]]
     * [[NativeFunctionObject]]
     * [[CLR Event Binding]]
-    * [[Relfection]]
+    * [[Reflection]]
 
 ## What is the new?
 
