@@ -64,7 +64,7 @@ To connect the two worlds between script and .NET, the wrapper objects, properti
                   |                  .NET Application                   |
                   +-----------------------------------------------------+
 
-I called this as 'Manual Mode' because anything you want to provide for script are controlled precisely by yourself. This mode is recommended if you are planning to support script execution is available for your end-user.
+I called this as 'Manual Mode' because anything you want to provide for script are controllable precisely. Your end-user can only use the functions what you want to be used. This mode is recommended if you are planning to support script execution is available for your end-user.
 
 To write wrapper objects, properties and methods, you may use the following classes in .NET program.
 
