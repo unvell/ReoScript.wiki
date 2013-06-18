@@ -12,7 +12,7 @@ ReoScript provides the ability to execute script in your application. It usually
 
     Some batch process program, Daily build, File publish or something else. You are able to make extensions for ReoScript in .NET program, and writing and running the script in console.
 
-## Setup ReoScript
+## Setup Started
 
 1. Download ReoScript binary or build source file. Add the following DLLs into reference list of your project.
 
