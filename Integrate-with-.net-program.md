@@ -72,7 +72,7 @@ To write wrapper objects, properties and methods, you may use the following clas
 - [ExternalProperty](Property-Getter-and-Setter) - Make any external property for an object which used in script
 - [[NativeFunctionObject]] - Make native method extension for an object which used in script
 
-### DirectAccess (Automatic Mode)
+#### DirectAccess (Automatic Mode)
 
                   +-----------------------------------------------------+
                   |                       Script                        |
