@@ -48,6 +48,7 @@ ReoScript provides the ability to execute script in your application. It usually
 ### The practices to integrate ReoScript in your application
 
 There are two practices to integrate ReoScript in your application.
+
 1. Wrapper Objects, Properties and Methods (**Manual Mode**)
 2. [[DirectAccess]] (**Automatic Mode**)
 
