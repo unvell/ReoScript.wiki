@@ -54,7 +54,7 @@ There are two practices to integrate ReoScript into your application.
 
 ### Manual Mode (writing wrapper objects, properties or methods)
 
-To connect the two worlds between script and .NET, the wrapper objects, properties and methods may be necessary to be written.
+To connect the two worlds between script and .NET, the wrapper objects, properties and methods may be necessary to write.
 
                   +-----------------------------------------------------+
                   |                       Script                        |
