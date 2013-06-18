@@ -51,7 +51,7 @@ ReoScript also support run script file from Windows Console using [Console Runne
 
 * Getting Started
     * [[How to use ReoScript to run JavaScript]]
-    * [How to integrate with .NET program](wiki/Integrate-with-.NET-program)
+    * [How to integrate into .NET Application](wiki/Integrate-with-.NET-program)
     * [How to extend function for script in .NET program](wiki/How-to-extend-function-for-script)
     * [How to run script in Windows Console](wiki/Console Runner)
     * [[Language Feature]]
@@ -67,7 +67,7 @@ ReoScript also support run script file from Windows Console using [Console Runne
     - [[import keyword]]
     - [[Error Handling]]
     - [[JSON]]
-* [Integrate with .NET Application](wiki/Integrate-with-.NET-program)
+* [Integrate into .NET Application](wiki/Integrate-with-.NET-program)
     * [[ScriptRunningMachine]]
         - [[WorkMode]]
         - [[CoreFeatures]]
