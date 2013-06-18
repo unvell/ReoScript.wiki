@@ -99,6 +99,8 @@ The text will be printed out in console:
     var func = function() { };      // create an anonymous function
     obj.myfunc = func;              // set func into obj as its property (now it more likes a method)
 
+See [[NativeFunctionObject]].
+
 ### Automatic Mode (using DirectAccess)
 
 All the objects, types, properties and methods which requested to use in script are all mapping to .NET Runtime automatically by ReoScript engine. In this Automatic Mode, you basically nothing to do.
