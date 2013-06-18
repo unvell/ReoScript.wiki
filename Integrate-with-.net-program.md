@@ -45,11 +45,22 @@ ReoScript provides the ability to execute script in your application. It usually
 
     See [[ScriptRunningMachine]].
 
-### Two integration methods to plug ReoScript in your Application
+### The practices to integrate ReoScript in your application
 
-There is two ways to plug ReoScript in your application.
-- Wrapper Objects and Methods
-- [[DirectAccess]]
+There are two practices to integrate ReoScript in your application.
+- Wrapper Objects, Properties and Methods (Manual Mode)
+- [[DirectAccess]] (Automatic Mode)
+
+#### Wrapper Objects, Properties and Methods (Manual Mode)
+
+To connect the script world and .NET world, the wrapper objects, properites and methods are necessary to be written.
+
+                  +-----------------------------------------------+
+                  +                 Script world                  +
+                  +--- Wrapper objects, properties and methods ---+  
+                  +               .NET Application                +
+                  +-----------------------------------------------+
+ 
 
 Although ReoScript provides [[DirectAccess]] mechanism to access .NET object directly, it is recommended that writing wrapper objects and methods for script in your application. 
 
