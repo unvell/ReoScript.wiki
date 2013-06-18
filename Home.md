@@ -11,7 +11,7 @@ See [[What is ReoScript]].
 
 - Fully JavaScript [Statements](wiki/Statements) and operators implement
 - [JSON](wiki/JSON) and Array literals
-- Fully prototype chain mechanism
+- Fully [[prototype]] chain mechanism
 - [Lambda Expression](wiki/Lambda-Expression)
 - [Enhanced Array Enumerator](wiki/Enumerator) and Collection Operations
 - [Enhanced Async-calling](wiki/Enhanced-Async-Calling) with arguments passing
