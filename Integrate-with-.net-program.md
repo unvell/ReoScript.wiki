@@ -91,9 +91,9 @@ The text will be printed out in console:
 
 > In ReoScript, everything even a function are objects, and one object can be added into another object as its property by a given name. For example:
 
-        var obj = new Object();         // create an object instance
-        var func = function() { };      // create an anonymous function
-        obj.myfunc = func;              // set func into obj as its property (now it more likes a method)
+    var obj = new Object();         // create an object instance
+    var func = function() { };      // create an anonymous function
+    obj.myfunc = func;              // set func into obj as its property (now it more likes a method)
 
 ### Automatic Mode (using DirectAccess)
 
