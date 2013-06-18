@@ -28,18 +28,18 @@ ReoScript provides the ability to execute script in your application. It usually
         ScriptRunningMachine srm = new ScriptRunningMachine();
 
 4. Run script from different source 
-    * Run script from String
+    * Run script in text
 
             srm.Run("console.log('hello world');");
-    * Run script from Internal Resource
+    * Run script from internal resource
 
             using(MemoryStream ms = new MemoryStream(Resources.script)) {
                 srm.Load(ms);
             }
-    * Run script from File
+    * Run script from specified file
 
             srm.Load("C:\\scripts\\main.rs");
-    * Run script from Stream
+    * Run script from specified stream (could be a network, or unzipped stream etc.)
 
             srm.Load(new NetworkStream(...));
 
