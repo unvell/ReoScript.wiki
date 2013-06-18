@@ -72,7 +72,7 @@ To write wrapper objects, properties and methods, the following classes you may 
 - [ExternalProperty](Property-Getter-and-Setter) - Make any external property for an object which used in script
 - [[NativeFunctionObject]] - Make native method extension for an object which used in script
 
-Once the script execution context([[ScriptRunningMachine]]) is created, ReoScript keep an global object until the context is destroying. Global object can be understood as a root object in the context, all objects to be used in script should be added into global object firstly. Once the object(even a function) has been added into global object, it will be available to all scopes of functions in a context. (See [[GlobalObject]])
+Once the script execution context([[ScriptRunningMachine]]) is created, ReoScript keeps an global object until the context is destroying. Global object can be understood as a root object in the context, all objects to be used in script should be added into global object firstly. Once the object(even a function) has been added into global object, it will be available to all scopes of functions in a context. (See [[GlobalObject]])
 
 If you want to add a function for script, you may create a NativeFunctionObject instance and add it into global object. For example:
 
@@ -89,11 +89,11 @@ The text will be printed out in console:
 
     myfunc called!
 
-> In ReoScript, everything also a function is object, and one object can be added into another object as its property by a given name. For example:
+> In ReoScript, everything even a function are objects, and one object can be added into another object as its property by a given name. For example:
 
-    var obj = new Object();         // create an object instance
-    var func = function() { };      // create an anonymous function
-    obj.myfunc = func;              // set func into obj as its property (now it more likes a method)
+        var obj = new Object();         // create an object instance
+        var func = function() { };      // create an anonymous function
+        obj.myfunc = func;              // set func into obj as its property (now it more likes a method)
 
 ### Automatic Mode (using DirectAccess)
 
