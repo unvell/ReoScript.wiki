@@ -48,19 +48,19 @@ ReoScript provides the ability to execute script in your application. It usually
 ### The practices to integrate ReoScript in your application
 
 There are two practices to integrate ReoScript in your application.
-- Wrapper Objects, Properties and Methods (Manual Mode)
-- [[DirectAccess]] (Automatic Mode)
+1. Wrapper Objects, Properties and Methods (**Manual Mode**)
+2. [[DirectAccess]] (**Automatic Mode**)
 
 #### Wrapper Objects, Properties and Methods (Manual Mode)
 
 To connect the two worlds between script and .NET, the wrapper objects, properties and methods are necessary to be written.
 
                   +-----------------------------------------------------+
-                  |                     Script                          |
+                  |                      Script                         |
                   |    +-------------------------------------------+    |
                   +--- |  Wrapper objects, properties and methods  | ---+  
                   |    +-------------------------------------------+    |
-                  |                .NET Application                     |
+                  |                 .NET Application                    |
                   +-----------------------------------------------------+
 
 I called this as 'Manual Mode' because anything you want to provide for script are controlled precisely by yourself. This mode is recommended if you are planning to support script execution is available for your end-user.
