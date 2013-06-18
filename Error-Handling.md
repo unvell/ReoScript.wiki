@@ -14,7 +14,7 @@ Any errors happened in ReoScript will be thrown as following exceptions.
 
 ReoScript support to pre-interpret a script in text and converts it into a syntax-tree in memory (like compiling). During this operation, all the syntax errors can be detected and handled.
 
-There is two ways to get errors at compiling-time.
+There is three ways to get errors at compiling-time.
 
 1. **Catch error instantly**
 
@@ -36,7 +36,7 @@ There is two ways to get errors at compiling-time.
 
         syntax error at char 16 on line 1, unexpected token <EOF>
 
-2. **Attempt to compile the entire script, get the errors from a list after compiling is finished.**
+2. **Try to compile the entire script, get the errors from a list after compiling is finished**
 
     By passing the second parameter as **true** to `srm.Compile` indicates that ReoScript putting any errors in a list.
 
@@ -67,6 +67,12 @@ There is two ways to get errors at compiling-time.
         syntax error at char 0 on line 14, expect RCURLY
 
 > Some errors does not effect the script execution even it detected in compile-time. ReoScript try to complete the syntax-tree after an error happening. In the above example the script still can be executed.
+
+3. **Try to compile the entire script, and get the error instantly**
+
+    By passing the second parameter as CompilingErrorHandler anonymous function to handle the error once it happened. 
+
+        srm.Compile(script, e=>{ MessageBox.Show(e.GetFullErrorInfo()); });
 
 #### Get Error Information
 
