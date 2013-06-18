@@ -1,9 +1,10 @@
-ReoScript provides the ability to execute script for your application. If you planed to use ReoScript in your application, you should firstly consider about how do you want to use ReoScript in your application. ReoScript commonly could be used in following cases:
+ReoScript provides the ability to execute script for your application. It usually could be used in the following cases:
 
-* **Application with script executing** - Software with Macro or Script is required to be available for end-user. (like VBA in Excel)
-* **Console Script** - Make extensions for ReoScript in .Net Language, then write and call ReoScript engine to run scripts to call your extensions. 
+* **Application with script execution** - Software with Macro or Script execution is required to be available for end-user. (like VBA in Excel)
+* **Script to be ran under a native library that is provided by your Application** - You have a library written in .NET program, and you want to your end-user can use them by writing script.
+* **Console Script Execution** - Some batch process program, Daily build, File publish or something else, You could make many extensions for ReoScript in .NET Language, and write and run the script in console.
 
-### How to integrate ReoScript with your application
+### Setup ReoScript
 
 1. Download ReoScript binary or build source file. Add the following DLLs into reference list of your project.
 
@@ -14,7 +15,7 @@ ReoScript provides the ability to execute script for your application. If you pl
 
         using Unvell.ReoScript;
 
-3. Create [ScriptRunningMachine](ScriptRunningMachine) and keep it in your application session
+3. Create [[ScriptRunningMachine]]] and keep the instance
 
         ScriptRunningMachine srm = new ScriptRunningMachine();
 
@@ -34,25 +35,34 @@ ReoScript provides the ability to execute script for your application. If you pl
 
             srm.Load(new NetworkStream(...));
 
-See [ScriptRunningMachine](ScriptRunningMachine).
+See [[ScriptRunningMachine]].
 
-### Method to extend ReoScript for your application
+### Two integration methods to plug ReoScript in your Application
 
-Although ReoScript provides [[DirectAccess]] mechanism to access .Net object directly, it is recommended that writing wrapper object and method for script in your application. 
+There is two ways to plug ReoScript in your application.
+- Wrapper Objects and Methods
+- [[DirectAccess]]
 
-For example, assume that there is a .Net object with a method:
+Although ReoScript provides [[DirectAccess]] mechanism to access .NET object directly, it is recommended that writing wrapper objects and methods for script in your application. 
+
+For example, assuming there is a .NET object with one method and property:
 
     public class Application
     {
         public void Start() { ... }
+        public string Name { get; set; }
     }
 
 With [[DirectAccess]], you would be able to call 'Start' method from script directly:
 
     var app = new Application();
-    app.start(); 
+    app.start();
 
-But if you reformed your .Net program, like renaming method, the script will be unavailable. For usability it is recommended that writing wrapper method for your application and script. 
+Or access its property like:
+
+    app.name = 'stuff';
+
+But if you reformed your .NET program, like renaming method, the script will be unavailable. For usability it is recommended that writing wrapper method for your application and script. 
 
 1. Create wrapper object - create a class inheriting from [[ObjectValue]], keep an instance of original object. And add methods that you want to provide for script.
 
