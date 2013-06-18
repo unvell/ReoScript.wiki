@@ -53,16 +53,31 @@ There are two practices to integrate ReoScript in your application.
 
 #### Wrapper Objects, Properties and Methods (Manual Mode)
 
-To connect the script world and .NET world, the wrapper objects, properites and methods are necessary to be written.
+To connect the two worlds between script and .NET, the wrapper objects, properties and methods are necessary to be written.
 
-                  +-----------------------------------------------+
-                  +                 Script world                  +
-                  +--- Wrapper objects, properties and methods ---+  
-                  +               .NET Application                +
-                  +-----------------------------------------------+
- 
+                  +-----------------------------------------------------+
+                  |                     Script                          |
+                  |    +-------------------------------------------+    |
+                  +--- |  Wrapper objects, properties and methods  | ---+  
+                  |    +-------------------------------------------+    |
+                  |                .NET Application                     |
+                  +-----------------------------------------------------+
 
-Although ReoScript provides [[DirectAccess]] mechanism to access .NET object directly, it is recommended that writing wrapper objects and methods for script in your application. 
+I called this as 'Manual Mode' because anything you want to provide for script are controlled precisely by yourself. This mode is recommended if you are planning to support script execution is available for your end-user.
+
+To write wrapper objects, properties and methods, you may use the following classes in .NET program.
+
+- [[ObjectValue]] - Make your own customized object type
+- [[ExternalProperty]] - Make any external property for an object which used in script
+- [[NativeFunctionObject]] - Make native method extension for an object which used in script
+
+### DirectAccess (Automatic Mode)
+
+Please refer to [[DirectAccess]].
+
+### My Suggestion
+
+Although ReoScript provides [[DirectAccess]] mechanism to access .NET object directly, it is recommended that writing wrapper objects, properties and methods if you are planning to make script execution to be available for your end-user. 
 
 For example, assuming there is a .NET object with one method and property:
 
