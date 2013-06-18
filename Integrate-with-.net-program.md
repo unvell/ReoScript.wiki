@@ -3,12 +3,14 @@ ReoScript provides the ability to execute script in your application. It usually
 * **Application with script execution** 
 
     Software with Macro or Script execution is required to be available for end-user. (like VBA in Excel)
+
 * **Script to be ran under a native library that is provided by your Application**
 
     You have a library written in .NET program, and you want to your end-user can use them by writing script.
+
 * **Console Script Execution**
 
-    Some batch process program, Daily build, File publish or something else, You could make many extensions for ReoScript in .NET Language, and write and run the script in console.
+    Some batch process program, Daily build, File publish or something else. You are able to make extensions for ReoScript in .NET program, and writing and running the script in console.
 
 ### Setup ReoScript
 
@@ -102,6 +104,6 @@ Then the Application class will be available to script.
     var app = new Application();
     app.start();
 
-    
+
     
          
