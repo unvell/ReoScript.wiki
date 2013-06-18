@@ -1,5 +1,5 @@
 ## ReoScript
-**Script language engine for .Net programs**
+**Script language engine for .NET Application**
 
 ReoScript is a powerful JavaScript-like script language engine implemented in C#. It was designed for inclusion in applications that require a built-in, easy to use script language with high scalability and no dependencies other language like C/C++.
 
@@ -15,7 +15,7 @@ See [[What is ReoScript]].
 - [Lambda Expression](wiki/Lambda-Expression)
 - [Enhanced Array Enumerator](wiki/Enumerator) and Collection Operations
 - [Enhanced Async-calling](wiki/Enhanced-Async-Calling) with arguments passing
-- Data exchange with .Net CLR
+- Data exchange with .NET CLR
 - [Property Extension](wiki/Property-Getter-And-Setter) and [Function Extension](wiki/NativeFunctionObject)
 - Access .Net object with [DirectAccess](wiki/DirectAccess)
 - [Using .Net Types](wiki/CLR-Type-Importing) and [Event Binding](wiki/CLR-Event-Binding)
