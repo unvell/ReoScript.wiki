@@ -74,6 +74,8 @@ To write wrapper objects, properties and methods, you may use the following clas
 
 #### DirectAccess (Automatic Mode)
 
+All the objects, types, properties and methods which requested to use in script are all mapping to .NET Runtime automatically by ReoScript engine. In this Automatic Mode, you basically nothing to do.
+
                   +-----------------------------------------------------+
                   |                       Script                        |
                   |    +-------------------------------------------+    |
