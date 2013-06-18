@@ -72,11 +72,11 @@ To write wrapper objects, properties and methods, the following classes you may 
 - [ExternalProperty](Property-Getter-and-Setter) - Make any external property for an object which used in script
 - [[NativeFunctionObject]] - Make native method extension for an object which used in script
 
-##### About Global Object 
+##### About global object 
 
 Once the script execution context([[ScriptRunningMachine]]) is created, ReoScript keeps an global object until the context is destroying. Global object can be understood as a root object in the context, all objects to be used in script should be added into global object firstly. Once the object(even a function) has been added into global object, it will be available to all scopes of functions in a context. (See [[GlobalObject]])
 
-##### Add own customized function
+##### Add own customize function
 
 If you want to add a function for script, you may create a NativeFunctionObject instance and add it into global object. For example:
 
