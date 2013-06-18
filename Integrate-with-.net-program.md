@@ -59,7 +59,7 @@ To connect the two worlds between script and .NET, the wrapper objects, properti
                   +-----------------------------------------------------+
                   |                       Script                        |
                   |    +-------------------------------------------+    |
-                  +--- |  Wrapper objects, properties and methods  | ---+    <- You have to do
+                  +--- |  Wrapper objects, properties and methods  | ---+       <--- You have to do
                   |    +-------------------------------------------+    |
                   |                  .NET Application                   |
                   +-----------------------------------------------------+
@@ -77,7 +77,7 @@ To write wrapper objects, properties and methods, you may use the following clas
                   +-----------------------------------------------------+
                   |                       Script                        |
                   |    +-------------------------------------------+    |
-                  +--- |     .NET Reflection / ReoScript Engine    | ---+    <- You haven't to do
+                  +--- |     .NET Reflection / ReoScript Engine    | ---+        <--- You haven't to do
                   |    +-------------------------------------------+    |
                   |                  .NET Application                   |
                   +-----------------------------------------------------+
