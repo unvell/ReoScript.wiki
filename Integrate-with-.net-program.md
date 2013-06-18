@@ -12,7 +12,7 @@ ReoScript provides the ability to execute script in your application. It usually
 
     Some batch process program, Daily build, File publish or something else. You are able to make extensions for ReoScript in .NET program, and writing and running the script in console.
 
-### Setup ReoScript
+## Setup ReoScript
 
 1. Download ReoScript binary or build source file. Add the following DLLs into reference list of your project.
 
@@ -45,14 +45,14 @@ ReoScript provides the ability to execute script in your application. It usually
 
     See [[ScriptRunningMachine]].
 
-### The practices to integrate ReoScript in your application
+## The practices to integrate ReoScript in your application
 
 There are two practices to integrate ReoScript in your application.
 
 1. Wrapper Objects, Properties and Methods (Manual Mode)
 2. [[DirectAccess]] (Automatic Mode)
 
-#### Wrapper Objects, Properties and Methods (Manual Mode)
+### Wrapper Objects, Properties and Methods (Manual Mode)
 
 To connect the two worlds between script and .NET, the wrapper objects, properties and methods are necessary to be written.
 
@@ -72,7 +72,7 @@ To write wrapper objects, properties and methods, you may use the following clas
 - [ExternalProperty](Property-Getter-and-Setter) - Make any external property for an object which used in script
 - [[NativeFunctionObject]] - Make native method extension for an object which used in script
 
-#### DirectAccess (Automatic Mode)
+### DirectAccess (Automatic Mode)
 
 All the objects, types, properties and methods which requested to use in script are all mapping to .NET Runtime automatically by ReoScript engine. In this Automatic Mode, you basically nothing to do.
 
