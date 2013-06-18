@@ -103,7 +103,7 @@ See [[NativeFunctionObject]].
 
 ### Automatic Mode (using DirectAccess)
 
-All the objects, types, properties and methods which requested to use in script are all mapping to .NET Runtime automatically by ReoScript engine. In this Automatic Mode, you basically nothing to do.
+All the objects, types, properties and methods which requested to use in script are all mapping to .NET Runtime automatically by ReoScript engine. In this Automatic Mode, the intermediate wrapper objects is unnecessary.
 
                   +-----------------------------------------------------+
                   |                       Script                        |
@@ -113,7 +113,9 @@ All the objects, types, properties and methods which requested to use in script 
                   |                  .NET Application                   |
                   +-----------------------------------------------------+
 
-Please refer to [[DirectAccess]].
+DirectAccess allows script to access the property of .NET object by .NET Reflection Technology. Although this feature can be a very simple way to integrate ReoScript, but it may also became a potential risk at script run-time. Unless you uses script inside your application, please consider about the Manual Mode as 'My Suggestion'. 
+
+About more DirectAccess please refer to [here](DirectAccess).
 
 ### My Suggestion
 
