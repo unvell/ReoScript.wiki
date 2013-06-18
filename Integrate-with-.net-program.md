@@ -64,13 +64,18 @@ To connect the two worlds between script and .NET, the wrapper objects, properti
                   |                  .NET Application                   |
                   +-----------------------------------------------------+
 
-I called this as 'Manual Mode' because anything you want to provide for script are controllable precisely. Your end-user can only use the functions what you want to be used. This mode is recommended if you are planning to support script execution is available for your end-user.
+I called this as 'Manual Mode' because anything you want to provide for script are all controllable precisely. Your end-user can only uses the functions that you want to be used. This practice is more safer and stable than Automatic Mode, it is also recommended usage if you are planning to make script execution  is available to your end-user.
 
-To write wrapper objects, properties and methods, you may use the following classes in .NET program.
+To write wrapper objects, properties and methods, the following classes you may need to use in .NET program.
 
 - [[ObjectValue]] - Make your own customized object type
 - [ExternalProperty](Property-Getter-and-Setter) - Make any external property for an object which used in script
 - [[NativeFunctionObject]] - Make native method extension for an object which used in script
+
+Once the script execution context([[ScriptRunningMachine]]) is created, ReoScript keep an global object until the context is destroying. Global object can be understood as a root object in the context, all objects to be used in script should be added into global object firstly. Once the object(even a function) has been added into global object, it will be available to all scopes of functions in a context.
+
+See [[GlobalObject]].
+
 
 ### Automatic Mode (using DirectAccess)
 
