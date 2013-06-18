@@ -1,4 +1,4 @@
-ReoScript provides the ability to execute script in your application. It usually can be used in the following cases:
+ReoScript provides the ability to execute JavaScript-like script in your application. It usually can be used in the following cases:
 
 * **Application with script execution** 
 
