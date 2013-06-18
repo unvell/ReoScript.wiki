@@ -17,8 +17,8 @@ See [[What is ReoScript]].
 - [Enhanced Async-calling](wiki/Enhanced-Async-Calling) with arguments passing
 - Data exchange with .NET CLR
 - [Property Extension](wiki/Property-Getter-And-Setter) and [Function Extension](wiki/NativeFunctionObject)
-- Access .Net object with [DirectAccess](wiki/DirectAccess)
-- [Using .Net Types](wiki/CLR-Type-Importing) and [Event Binding](wiki/CLR-Event-Binding)
+- Access .NET object with [DirectAccess](wiki/DirectAccess)
+- [Using .NET Types](wiki/CLR-Type-Importing) and [Event Binding](wiki/CLR-Event-Binding)
 
 ReoScript is not completely compliant to JavaScript/ECMAScript standard, it has stricter syntax check and own additional syntax, function and object in order to enhance usability of data exchange. 
 
@@ -51,8 +51,8 @@ ReoScript also support run script file from Windows Console using [Console Runne
 
 * Getting Started
     * [[How to use ReoScript to run JavaScript]]
-    * [How to integrate with .Net program](wiki/Integrate-with-.Net-program)
-    * [How to extend function for script in .Net program](wiki/How-to-extend-function-for-script)
+    * [How to integrate with .NET program](wiki/Integrate-with-.NET-program)
+    * [How to extend function for script in .NET program](wiki/How-to-extend-function-for-script)
     * [How to run script in Windows Console](wiki/Console Runner)
     * [[Language Feature]]
 * [Language Specification](wiki/Language-Specification)
@@ -67,7 +67,7 @@ ReoScript also support run script file from Windows Console using [Console Runne
     - [[import keyword]]
     - [[Error Handling]]
     - [[JSON]]
-* Integrate with .Net
+* Integrate with .NET Application
     * [[ScriptRunningMachine]]
         - [[WorkMode]]
         - [[CoreFeatures]]
