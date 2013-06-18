@@ -76,18 +76,18 @@ Once the script execution context([[ScriptRunningMachine]]) is created, ReoScrip
 
 If you want to add a function for script, you may create a NativeFunctionObject instance and add it into global object. For example:
 
-   ScriptRunningMachine srm = new ScriptRunningMachine();
-   srm["myfunc"] = new NativeFunctionObject("myfunc", (ctx, owner, args) => {
-       Console.WriteLine('myfunc called!');
-   });
+    ScriptRunningMachine srm = new ScriptRunningMachine();
+    srm["myfunc"] = new NativeFunctionObject("myfunc", (ctx, owner, args) => {
+        Console.WriteLine('myfunc called!');
+    });
 
 Now use this function in script:
 
-   myfunc();
+    myfunc();
 
 The text will be printed out in console:
 
-   myfunc called!
+    myfunc called!
 
 > In ReoScript, everything also a function is object, and one object can be added into another object as its property by a given name. For example:
 
