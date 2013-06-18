@@ -6,11 +6,11 @@ ReoScript provides the ability to execute script in your application. It usually
 
 * **Script to be ran under a native library that is provided by your Application**
 
-    You have a library written in .NET program, and you want to your end-user can use them by writing script.
+    You have a library written in .NET Application, and you want to your end-user can use them by writing script.
 
 * **Console Script Execution**
 
-    Some batch process program, Daily build, File publish or something else. You are able to make extensions for ReoScript in .NET program, and writing and running the script in console.
+    Some batch process program, Daily build, File publish or something else. You are able to make extensions for ReoScript in .NET Application, and writing and running the script in console.
 
 ## Setup ReoScript
 
@@ -47,7 +47,7 @@ ReoScript provides the ability to execute script in your application. It usually
 
 ## Practices to integrate ReoScript into your application
 
-There are two practices to integrate ReoScript in your application.
+There are two practices to integrate ReoScript into your application.
 
 1. Manual Mode (writing wrapper objects, properties or methods)
 2. Automatic Mode (using [[DirectAccess]])
@@ -66,7 +66,7 @@ To connect the two worlds between script and .NET, the wrapper objects, properti
 
 I called this as 'Manual Mode' because anything you want to provide for script are all controllable precisely. Your end-user can only uses the functions that you want to be used. This practice is more safer and stable than Automatic Mode, it is also recommended usage if you are planning to make script execution  is available to your end-user.
 
-To write wrapper objects, properties and methods, the following classes you may need to use in .NET program.
+To write wrapper objects, properties and methods, the following classes you may need to use in .NET Application.
 
 - [[ObjectValue]] - Make your own customized object type
 - [ExternalProperty](Property-Getter-and-Setter) - Make any external property for an object which used in script
@@ -138,7 +138,7 @@ Or access its property like:
 
     app.name = 'stuff';
 
-But if you reformed your .NET program, like renaming method, the script will be unavailable. For usability it is recommended that writing wrapper method for your application and script. 
+But if you reformed your .NET Application, like renaming method, the script will be unavailable. For usability it is recommended that writing wrapper method for your application and script. 
 
 1. Create wrapper object - create a class inheriting from [[ObjectValue]], keep an instance of original object. And add methods that you want to provide for script.
 
