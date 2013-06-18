@@ -54,12 +54,12 @@ There are two practices to integrate ReoScript in your application.
 
 ### Wrapper Objects, Properties and Methods (Manual Mode)
 
-To connect the two worlds between script and .NET, the wrapper objects, properties and methods are necessary to be written.
+To connect the two worlds between script and .NET, the wrapper objects, properties and methods may be necessary to be written.
 
                   +-----------------------------------------------------+
                   |                       Script                        |
                   |    +-------------------------------------------+    |
-                  +--- |  Wrapper objects, properties and methods  | ---+        <--- You have to do
+                  +--- |  Wrapper objects, properties and methods  | ---+        <--- You may have to do
                   |    +-------------------------------------------+    |
                   |                  .NET Application                   |
                   +-----------------------------------------------------+
@@ -79,7 +79,7 @@ All the objects, types, properties and methods which requested to use in script 
                   +-----------------------------------------------------+
                   |                       Script                        |
                   |    +-------------------------------------------+    |
-                  +--- |     .NET Reflection / ReoScript Engine    | ---+        <--- You haven't to do
+                  +--- |     .NET Reflection / ReoScript Engine    | ---+        <--- You don't have to do
                   |    +-------------------------------------------+    |
                   |                  .NET Application                   |
                   +-----------------------------------------------------+
