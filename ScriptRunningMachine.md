@@ -64,6 +64,10 @@ If you could expect your script will be executed for many times, per-execute you
         srm.RunCompiledScript(code); 
     }
 
+### Check syntax errors before run
+
+You may use `srm.Compile` method to check the syntax errors before the script is ran actually. See [[Error Handling]].
+
 ## Data exchange with .Net program
 
 ### Understand GlobalObject
