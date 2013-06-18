@@ -59,7 +59,7 @@ To connect the two worlds between script and .NET, the wrapper objects, properti
                   +-----------------------------------------------------+
                   |                       Script                        |
                   |    +-------------------------------------------+    |
-                  +--- |  Wrapper objects, properties and methods  | ---+       <--- You have to do
+                  +--- |  Wrapper objects, properties and methods  | ---+        <--- You have to do
                   |    +-------------------------------------------+    |
                   |                  .NET Application                   |
                   +-----------------------------------------------------+
