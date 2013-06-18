@@ -68,7 +68,7 @@ I called this as 'Manual Mode' because anything you want to provide for script a
 To write wrapper objects, properties and methods, you may use the following classes in .NET program.
 
 - [[ObjectValue]] - Make your own customized object type
-- [[ExternalProperty]] - Make any external property for an object which used in script
+- [ExternalProperty](Property-Getter-and-Setter) - Make any external property for an object which used in script
 - [[NativeFunctionObject]] - Make native method extension for an object which used in script
 
 ### DirectAccess (Automatic Mode)
