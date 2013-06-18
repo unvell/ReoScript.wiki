@@ -66,7 +66,7 @@ There is three ways to get errors at compiling-time.
         syntax error at char 1 on line 6, missing SEMI
         syntax error at char 0 on line 14, expect RCURLY
 
-> Some errors does not effect the script execution even it detected in compile-time. ReoScript try to complete the syntax-tree after an error happening. In the above example the script still can be executed.
+    > Some errors does not effect the script execution even it detected in compile-time. ReoScript try to complete the syntax-tree after an error happening. In the above example the script still can be executed.
 
 3. **Try to compile the entire script, and get the error instantly**
 
