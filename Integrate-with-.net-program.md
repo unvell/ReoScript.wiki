@@ -57,11 +57,11 @@ There are two practices to integrate ReoScript in your application.
 To connect the two worlds between script and .NET, the wrapper objects, properties and methods are necessary to be written.
 
                   +-----------------------------------------------------+
-                  |                      Script                         |
+                  |                       Script                        |
                   |    +-------------------------------------------+    |
-                  +--- |  Wrapper objects, properties and methods  | ---+  
+                  +--- |  Wrapper objects, properties and methods  | ---+    <- You have to do
                   |    +-------------------------------------------+    |
-                  |                 .NET Application                    |
+                  |                  .NET Application                   |
                   +-----------------------------------------------------+
 
 I called this as 'Manual Mode' because anything you want to provide for script are controlled precisely by yourself. This mode is recommended if you are planning to support script execution is available for your end-user.
@@ -73,6 +73,14 @@ To write wrapper objects, properties and methods, you may use the following clas
 - [[NativeFunctionObject]] - Make native method extension for an object which used in script
 
 ### DirectAccess (Automatic Mode)
+
+                  +-----------------------------------------------------+
+                  |                       Script                        |
+                  |    +-------------------------------------------+    |
+                  +--- |     .NET Reflection / ReoScript Engine    | ---+    <- You haven't to do
+                  |    +-------------------------------------------+    |
+                  |                  .NET Application                   |
+                  +-----------------------------------------------------+
 
 Please refer to [[DirectAccess]].
 
