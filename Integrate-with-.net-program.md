@@ -115,7 +115,7 @@ All the objects, types, properties and methods which requested to use in script 
 
 DirectAccess allows script to access the property of .NET object by .NET Reflection Technology. Although this feature can be a very simple way to integrate ReoScript, but it may also became a potential risk at script run-time. Unless you uses script inside your application, please consider about the Manual Mode as 'My Suggestion'. 
 
-About more DirectAccess please refer to [here](DirectAccess).
+(See more [[DirectAccess]])
 
 ### My Suggestion
 
