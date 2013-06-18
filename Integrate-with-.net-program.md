@@ -23,7 +23,7 @@ ReoScript provides the ability to execute script in your application. It usually
 
         using Unvell.ReoScript;
 
-3. Create [[ScriptRunningMachine]]] and keep the instance
+3. Create [[ScriptRunningMachine]] and keep the instance
 
         ScriptRunningMachine srm = new ScriptRunningMachine();
 
@@ -43,7 +43,7 @@ ReoScript provides the ability to execute script in your application. It usually
 
             srm.Load(new NetworkStream(...));
 
-See [[ScriptRunningMachine]].
+    See [[ScriptRunningMachine]].
 
 ### Two integration methods to plug ReoScript in your Application
 
