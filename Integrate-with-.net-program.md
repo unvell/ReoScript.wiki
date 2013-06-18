@@ -45,7 +45,7 @@ ReoScript provides the ability to execute script in your application. It usually
 
     See [[ScriptRunningMachine]].
 
-## The practices to integrate ReoScript in your application
+## Practices to integrate ReoScript in your application
 
 There are two practices to integrate ReoScript in your application.
 
