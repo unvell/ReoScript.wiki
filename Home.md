@@ -56,7 +56,7 @@ ReoScript also support run script file from Windows Console using [Console Runne
     * [How to run script in Windows Console](wiki/Console Runner)
     * [[Language Feature]]
 * Language Specification
-    - [[A brief of Language Specification]]
+    - [A brief of Language Specification|Language Specification]
     - [[Statements]]
     - [[Variables]]
     - [[Functions]]
