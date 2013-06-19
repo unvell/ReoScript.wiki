@@ -174,8 +174,37 @@ Then the Application class will be available to script.
 
 ### Enable & Disable Built-in Features
 
-ReoScript supports many JavScript features like showing message box using 'alert' function, async-call using setTimeout or setInterval function, but sometimes you may want to detect what features that could be available to your end-user, you are able to enable or disable that features by setting [[CoreFeatures]] enum. (See [[CoreFeatures]])
+ReoScript supports many JavaScript features like showing message box using 'alert' function, perform an async-call using setTimeout or setInterval function. Sometimes you may want to detect what features can be available to your end-user, you are able to enable or disable ReoScript's built-in features by setting CoreFeatures enum. (See [[CoreFeatures]])
+
+The following example shows how to disable the built-in 'alert' function. There are two methods available as blow:
+
+1. Modify CoreFeatures, minus the 'Alert' key.
+     
+        CoreFeatures features = CoreFeatures.StandardFeatures;
+        features &= ~(CoreFeatures.Alert);
+
+        ScriptRunningMachine srm = new ScriptRunningMachine(features);
+        srm.Run("alert('hello,world')");
+
+    Then try to run script containing 'alert' function call, the exception will be thrown.
+
+        Function is not defined: alert
+
+2. Override the built-in 'alert' function
+
+    Set global variable 'alert' to a new function that overriding the built-in one.
+
+        ScriptRunningMachine srm = new ScriptRunningMachine();
+        srm.Run("alert = function() { };");
+
+    Then try to run the script:
+
+        srm.Run("alert('hello,world')");
+
+    Nothing happened.
+
+    Override the built-in function is more safer because no exception will be thrown, and you would able to do something instead of the built-in feature. The following code overrides the 'alert' function and forwards message to [Standard I/O interface](Standard IO Interface).
+
+        srm.Run("alert = function(msg) { console.log(msg); };");
 
 
-    
-         
