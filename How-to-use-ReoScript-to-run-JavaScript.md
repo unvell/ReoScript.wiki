@@ -1,4 +1,4 @@
-### Run JavaScript in .Net program
+### Run JavaScript in .Net Application
 
 Download ReoScript binary library or build source code. The following two DLLs must be added into target project.
 
@@ -21,7 +21,7 @@ A message box with text 'hello world' will be display.
 
 ### Difference between JavaScript and ReoScript
 
-There is a brief of difference between ReoScript and JavaScript:
+There is a brief of difference between JavaScript and ReoScript:
 
 1. ReoScript requests more stricter syntax check. Except [block](Language-Specification#block) (non-anonymous function, if, for, switch and etc.), all the [[statements]] in ReoScript should end with a semicolon.
 
