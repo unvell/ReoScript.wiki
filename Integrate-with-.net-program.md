@@ -172,13 +172,13 @@ Then the Application class will be available to script.
     var app = new Application();
     app.start();
 
-### Enable & Disable Built-in Features
+### Enable or Disable Built-in Features
 
-ReoScript supports many JavaScript features like showing message box using 'alert' function, perform an async-call using setTimeout or setInterval function. Sometimes you may want to detect what features can be available to your end-user, you are able to enable or disable ReoScript's built-in features by setting CoreFeatures enum. (See [[CoreFeatures]])
+ReoScript supports many JavaScript features like showing message box using 'alert' function, perform an async-call using setTimeout or setInterval function. Sometimes you may want to decide what features can be available to your end-user, you are able to enable or disable ReoScript's built-in features by setting CoreFeatures enum. (See [[CoreFeatures]])
 
 The following example shows how to disable the built-in 'alert' function. There are two methods available as blow:
 
-1. Modify CoreFeatures, minus the 'Alert' key.
+1. Modify CoreFeatures, minus the 'Alert'.
      
         CoreFeatures features = CoreFeatures.StandardFeatures;
         features &= ~(CoreFeatures.Alert);
