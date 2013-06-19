@@ -2,13 +2,26 @@ ReoScript is JavaScript-like script language engine implemented in C#. .Net Appl
 
 Although ReoScript was designed and implemented according to Standard ECMAScript/JavaScript as much as possible, there is something difference between JavaScript and ReoScript. See [What's the difference between JavaScript and ReoScript](How-to-use-ReoScript-to-run-JavaScript#difference-between-javascript-and-reoscript).
 
-Application integrated with ReoScript engine will be able to do:
+Application integrating with ReoScript engine will be able to do:
 
  * Run script language 
- * Extend script language (add own function, object type, etc...)
+ * Extending script language (adding own function, object type, etc...)
  * Easy to custom work flow by writing scripts
  * Provide an ability for your user to write scripts
- * Implement partial feature of entire application in more easier way
+ * Implement partial feature of entire application in script (dynamic, no need compilation)
+
+#### Example of script language
+
+    console.log('hello world');          // output 'hello world' into console
+    alert('hello world');                // show a message box that displays 'hello world'
+
+    var myMail = {
+       to      : 'user@domain.com',
+       cc      : 'backup@domain.com',
+       subject : 'hello world',
+       body    : 'mail from script',
+    };
+    send_mail(myMail);                   // call a custom function to send mail
 
 ### Components 
 
