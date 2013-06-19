@@ -203,7 +203,7 @@ The following example shows how to disable the built-in 'alert' function. There 
 
     Nothing happened.
 
-    Override the built-in function is more safer because no exception will be thrown, and you would able to do something instead of the built-in feature. The following code overrides the 'alert' function and forwards message to [Standard I/O interface](Standard IO Interface).
+    Overriding a built-in function is more safer because no exception will be thrown, and you would able to do something instead of the built-in feature. The following code overrides the 'alert' function and forwards message to [Standard I/O interface](Standard IO Interface).
 
         srm.Run("alert = function(msg) { console.log(msg); };");
 
