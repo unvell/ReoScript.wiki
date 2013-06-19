@@ -1,10 +1,16 @@
 ReoScript provides the ability to execute JavaScript-like script in your application. It usually can be used in the following cases:
 
-* **Application with script execution** - Software with Macro or Script execution is required to be available for end-user. (like VBA in Excel)
+* **Application with script execution**
 
-* **Script to be ran under a native library that is provided by your Application** - You have a library written in .NET Application, and you want to your end-user can use them by writing script.
+    Software with Macro or Script execution is required to be available for end-user. (like VBA in Excel)
 
-* **Console Script Execution** - Some batch process program, Daily build, File publish or something else. You are able to make extensions for ReoScript in .NET Application, and writing and running the script in console.
+* **Script to be ran under a native library that is provided by your Application**
+
+    You have a library written in .NET Application, and you want to your end-user can use them by writing script.
+
+* **Console Script Execution**
+
+    Some batch process program, Daily build, File publish or something else. You are able to make extensions for ReoScript in .NET Application, and writing and running the script in console.
 
 ## Setup ReoScript
 
