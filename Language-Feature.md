@@ -64,6 +64,12 @@ login.rs:
 
 See [[import keyword]].
 
+### Using CLR
+
+The classes in .NET Common Language Runtime are available to script by using [[DirectAccess]].
+
+    
+
 ### Initailizer
 
 Initializer used to simplify the code by merging construction and property setting:
