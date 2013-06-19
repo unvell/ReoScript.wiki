@@ -28,6 +28,6 @@ Only one _IStandardInputProvider_ can be set to [[ScriptRunningMachine]]:
 
     srm.StandardInputProvider = new MyInputProvider();
 
-But one or more _IStandardOutputListener_ can be registered into [[ScriptRunningMachine]]:
+One or more _IStandardOutputListener_ can be registered into [[ScriptRunningMachine]]:
 
     srm.AddStandardOutputListener(new MyOutputListener());
