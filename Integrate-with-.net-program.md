@@ -172,6 +172,10 @@ Then the Application class will be available to script.
     var app = new Application();
     app.start();
 
+### Enable & Disable Built-in Features
+
+ReoScript supports many JavScript features like showing message box using 'alert' function, async-call using setTimeout or setInterval function, but sometimes you may want to detect what features that could be available to your end-user, you are able to enable or disable that features by setting [[CoreFeatures]] enum. (See [[CoreFeatures]])
+
 
     
          
