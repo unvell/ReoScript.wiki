@@ -50,9 +50,9 @@ ReoScript also support run script file from Windows Console using [Console Runne
 ### Development Documents
 
 * Getting Started
-    * [[How to use ReoScript to run JavaScript]]
+    * [[How to use ReoScript to run JavaScript in .NET Application]]
     * [How to integrate into .NET Application](wiki/Integrate-with-.NET-program)
-    * [How to extend function for script in .NET program](wiki/How-to-extend-function-for-script)
+    * [How to extend function for script in .NET Application](wiki/How-to-extend-function-for-script)
     * [How to run script in Windows Console](wiki/Console Runner)
     * [[Language Feature]]
 * Language Specification
