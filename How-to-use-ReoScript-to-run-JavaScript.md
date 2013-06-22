@@ -23,29 +23,19 @@ A message box with text 'hello world' will be displayed.
 
 There is a brief of difference between JavaScript and ReoScript:
 
-1. ReoScript requests more stricter syntax check. Except [block](Language-Specification#block) (non-anonymous function, if, for, switch and etc.), all the [[statements]] in ReoScript should end with a semicolon.
-
-        function count() { return 10 }              // error
-        function count() { return 10; }             // ok
-
-        var a = function() { return 10; }           // error
-        var a = function() { return 10; };          // ok
-
-    See about [[Language Specification]].
-
-2. [GlobalObject](GlobalObject) named _window_ in JavaScript but named _script_ in ReoScript.
+1. [[GlobalObject]] named _window_ in JavaScript, named _script_ in ReoScript.
 
         window.hello = function() { };              // JavaScript
         script.hello = function() { };              // ReoScript
 
     See about [[GlobalObject]].
 
-3. Iteration for...in works on Array will return element self.
+2. Iteration for...in works on Array and returning element itself.
 
         var arr = [1, 5, 'ok', false];
         for(e in arr) console.log(e);
 
-    The difference is JavaScript returns index but ReoScript returns element itself as below:
+    JavaScript returns index, ReoScript returns element itself as below:
 
         JavaScript:             ReoScript:
         0                       1
@@ -55,9 +45,9 @@ There is a brief of difference between JavaScript and ReoScript:
 
     See about [[Enumerator]].
 
-5. setTimeout and setInterval supports to pass arguments.
+3. setTimeout and setInterval is supported to pass arguments.
 
-    It is possible to pass arguments when calling a function by setTimeout or setInterval, for example:
+    It is possible to pass arguments when a function call via setTimeout or setInterval, for example:
 
         function run(obj) {
             console.log('Object is ' + obj.name);
@@ -83,7 +73,7 @@ There is a brief of difference between JavaScript and ReoScript:
 
 ### Merge script files
 
-In HTML and JavaScript we could use `<script>` tag to import another script file into current page. Once a script file was be imported, all variables and functions defined in that file will be available for current page. It is also possible to implement same effect in ReoScript by using [import](import-keyword) keyword.
+In HTML and JavaScript we could use `<script>` tag to import another script file into current page. It is also possible to implement the same effect in ReoScript by using [import](import-keyword) keyword.
 
 Script File: common.rs
 
@@ -107,4 +97,4 @@ The result is:
 
 ### Run ReoScript in Windows Console
 
-You may also run a file that contains whole ReoScript in Windows Console by [ReoScript Runner](Console-Runner). It was available since ReoScript 1.2. (See [ReoScript Runner](Console-Runner))
+You may also run a script from Windows Console by using [ReoScript Runner](Console-Runner). (See [ReoScript Runner](Console-Runner))
