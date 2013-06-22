@@ -17,7 +17,7 @@ Now there is a script run-time machine and default context was be created. (Lear
 
     srm.Run("alert('hello world!');");
 
-A message box with text 'hello world' will be display.
+A message box with text 'hello world' will be displayed.
 
 ### Difference between JavaScript and ReoScript
 
