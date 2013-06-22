@@ -71,6 +71,10 @@ There is a brief of difference between JavaScript and ReoScript:
 
 7. ReoScript provides several own features, see [[Language Feature]].
 
+## Integrate ReoScript into your .NET Application
+
+See [How to integrate ReoScript into your .NET Application](integrate-with-.net-program).
+
 ### Merge script files
 
 In HTML and JavaScript we could use `<script>` tag to import another script file into current page. It is also possible to implement the same effect in ReoScript by using [import](import-keyword) keyword.
