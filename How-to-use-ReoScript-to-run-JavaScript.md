@@ -71,7 +71,7 @@ There is a brief of difference between JavaScript and ReoScript:
 
 7. ReoScript provides several own features, see [[Language Feature]].
 
-## Integrate ReoScript into your .NET Application
+### Integrate ReoScript into your .NET Application
 
 See [How to integrate ReoScript into your .NET Application](integrate-with-.net-program).
 
