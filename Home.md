@@ -80,7 +80,7 @@ ReoScript also support run script file from Windows Console using [Console Runne
     * [[CLR Event Binding]]
     * [[Reflection]]
 
-## What is the new?
+## What's new?
 
 See [Change Log](wiki/Change Log).
 
