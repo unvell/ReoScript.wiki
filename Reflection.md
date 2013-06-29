@@ -5,7 +5,7 @@ To use this feature you can use the following namespaces:
 - Unvell.ReoScript
 - Unvell.ReoScript.Reflection
 
-### Get Information of Functions and Variables in .NET
+### Get Information of Functions and Variables from .NET
 
 Assuming that we have the following script:
 
