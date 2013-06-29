@@ -70,6 +70,8 @@ Now we enumerate over this construction and output the information in console.
         Console.WriteLine();
     }
 
+This demo using the following functions:
+
     private static void IterateFunction(FunctionInfo fi, int indents)
     {
         PrintOutLine("Function Name", fi.Name, indents);
