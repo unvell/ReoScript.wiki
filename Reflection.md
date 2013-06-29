@@ -97,7 +97,7 @@ This demo using the following functions:
         Console.WriteLine(string.Format("{0,-" + indents + "} {1,-20}: {2}", " ", key, value));
     }
 
-The construction will be printed out like below:
+The construction information will be printed out as below:
 
     Functions:
 
