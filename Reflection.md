@@ -1,6 +1,6 @@
 ReoScript provides the ability to get functions and variables information after script is pre-interpreted. 
 
-To use this feature you have to use the following namespaces:
+To use this feature you can use the following namespaces:
 
 - Unvell.ReoScript
 - Unvell.ReoScript.Reflection
