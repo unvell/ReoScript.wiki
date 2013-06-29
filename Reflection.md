@@ -7,7 +7,7 @@ To use this feature you can use the following namespaces:
 
 ### Get Information of Functions and Variables from .NET
 
-Assuming that we have the following script:
+Assuming we have the following script:
 
     string script = @"
         function normal() {
