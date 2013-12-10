@@ -4,7 +4,7 @@
     * [How to extend function for script in .Net program](wiki/How-to-extend-function-for-script)
     * [How to run script in Windows Console](wiki/Console Runner)
     * [[Language Feature]]
-* [Language Specification](wiki/Language-Specification)
+* [Language Specification](Language-Specification)
     - [[Statements]]
     - [[Variables]]
     - [[Functions]]
