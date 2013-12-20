@@ -1,6 +1,6 @@
 ## ReoScript
 **Script language engine for .NET Application**
 
-ReoScript is a powerful JavaScript-like script language engine implemented in C#. It was designed for inclusion in applications that require a built-in, easy to use script language with high scalability and no dependencies other language like C/C++.
+ReoScript is ECMAScript-like script language engine for .NET Application. It makes your Application can run macro and script. All modules are written in C# and no dependencies other languages like C/C++.
 
 ### Documents moved to [reoscript.codeplex.com](http://reoscript.codeplex.com)
