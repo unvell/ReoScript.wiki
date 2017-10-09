@@ -13,7 +13,7 @@ The following features supported by only ReoScript are non-compatible to ECMAScr
     }
 
     var b = new B;
-    console.log(b.a + b.a);
+    console.log(b.a + b.b);
 
 The output is:
    
