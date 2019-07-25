@@ -1,27 +1,33 @@
-CLR Event Binding allows script to bind an .Net event using anonymous function. 
+CLR Event Binding allows script to bind an .NET event using anonymous function. 
 
 ### Prerequisite
 
-Since ReoScript need to access the .Net object before binding an event. The [WorkMode](WorkMode) to [ScriptRunningMachine](ScriptRunningMachine) must be changed to enable AllowDirectAccess and AllowCLREventBind.
+Since ReoScript need to access the .NET object before binding an event. The [WorkMode](WorkMode) of [ScriptRunningMachine](ScriptRunningMachine) must be set to enable `AllowDirectAccess` and `AllowCLREventBind`.
 
+```cs
     ScriptRunningMachine srm = new ScriptRunningMachine();
     srm.WorkMode |= MachineWorkMode.EnableDirectAccess | MachineWorkMode.AllowCLREventBind;
+```
 
 See more about [WorkMode](WorkMode).
 
 ### Attach Event
 
-To attach an event of an .Net object, the following syntax could be used:
+To attach an event of an .NET object, the following syntax can be used:
 
+```js
     object.event = function;
+```
 
-For example: (does it look very JavaScript? :-))
+For example:
 
+```js
     form.load = function() { alert('form loaded.'); };
+```
 
-Now the event 'load' of 'form' has been attached. Once the 'load' be fired in .Net program, the function in script will be called in script automatically.
+Now the event 'load' of 'form' has been attached. Once the 'load' be fired in .NET program, the function in script will be called automatically.
 
-Note: Only the public event declared in .Net could be bound in script.
+Note: Only the public event declared in .NET can be bound in script.
 
 ### Walkthrough
 
@@ -31,13 +37,17 @@ Create LinkLabel and put it on form in VisualStudio form editor:
 
 Change it's name to 'link' and put it into script: 
 
+```cs
     srm.SetGlobalVariable("link", link);
+```
 
 Now bind 'click' event in script:
 
+```js
     link.click = function() {
         alert('Link Clicked!');
     };
+```
 
 Run this program, and click the LinkLabel, the event fired as shows:
 
@@ -45,9 +55,11 @@ Run this program, and click the LinkLabel, the event fired as shows:
 
 ### Detach Event
 
-To detach/remove an event binding, we should just set the property of event to null:
+To detach/remove an event binding, we can just set the property to null:
 
+```js
     object.event = null;
+```
 
 #### See Also
 
