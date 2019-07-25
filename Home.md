@@ -14,9 +14,9 @@ ReoScript is an ECMAScript-like script language interpreter designed to integrat
 
 * Getting Started
     * [[How to use ReoScript to run JavaScript]]
-    * [How to integrate with .Net program](wiki/Integrate-with-.Net-program)
-    * [How to extend function for script in .Net program](wiki/How-to-extend-function-for-script)
-    * [How to run script in Windows Console](wiki/Console Runner)
+    * [How to integrate with .NET program](wiki/Integrate-with-.Net-program)
+    * [How to extend function for script in .NET program](wiki/How-to-extend-function-for-script)
+    * [How to run script in Windows Console](wiki/Console-Runner)
     * [[Language Feature]]
 * [Language Specification](Language-Specification)
     - [[Statements]]
@@ -30,7 +30,7 @@ ReoScript is an ECMAScript-like script language interpreter designed to integrat
     - [[import keyword]]
     - [[Error Handling]]
     - [[JSON]]
-* Integrate with .Net
+* Integration with .NET
     * [[ScriptRunningMachine]]
         - [[WorkMode]]
         - [[CoreFeatures]]
