@@ -1,42 +1,54 @@
-### What is WorkMode
+WorkMode is a property of [[ScriptRunningMachine]] to decide the script's features. Currently the following mode are available:
 
-WorkMode is a property of [[ScriptRunningMachine]] to indicate what mode does [[ScriptRunningMachine]] works on. Currently the following mode are available:
+- **AllowDirectAccess**
 
-* **AllowDirectAccess**
+  Allows script to access .NET class or object directly, such as access the property value, call methods and bind events. (default is disable, See [[DirectAccess]])
 
-    Allows script to access .Net object directly, such as getting or setting propery value, calling methods and binding events. (default is disable, See [[DirectAccess]])
+- **AllowImportTypeInScript**
 
-* **AllowImportTypeInScript**
+  Allows import .Net Namespaces and Classes in script using '[import](import-keyword)' keyword. (default is disable, See [[CLR Type Importing]])
 
-    Allows import .Net Namespaces and Classes in script using '[import](import-keyword)' keyword. (default is disable, See [[CLR Type Importing]])
+- **AutoImportRelationType**
 
-* **AutoImportRelationType**
+  Allows ReoScript to auto-import the related types that may used in other imported type. (default is enable)
 
-    Allows ReoScript to auto-import the related types that may used in other imported type. (default is enable)
+- **AllowCLREventBind**
 
-* **AllowCLREventBind**
+  Allows to auto-bind CLR event. This option works only AllowDirectAccess. (default is disable, See [[Event Binding]])
 
-    Allows to auto-bind CLR event. This option works only AllowDirectAccess. (default is disable, See [[Event Binding]])
+- **IgnoreCLRExceptions**
 
-* **IgnoreCLRExceptions**
-
-    Ignore all exceptions that may caused in .Net calling. If this mode is disabled the script executing will be terminated when exception is thrown. (default is enable)
+  Ignore all exceptions that may caused in .Net calling. If this mode is disabled the script executing will be terminated when exception is thrown. (default is enable)
 
 ### Change WorkMode
 
 #### Enable WorkMode
 
-    ScriptRunningMachine srm = new ScriptRunningMachine();
-    srm.WorkMode |= MachineWorkMode.AllowDirectAccess | MachineWorkMode.AllowCLREventBind;
+To enable a feature, set the `WorkMode` to the feature enumeration name.
+
+```cs
+ScriptRunningMachine srm = new ScriptRunningMachine();
+srm.WorkMode = MachineWorkMode.AllowDirectAccess;
+```
+
+Multiple feature can be merged like:
+
+```cs
+srm.WorkMode |= MachineWorkMode.AllowDirectAccess | MachineWorkMode.AllowCLREventBind;
+```
 
 #### Disable WorkMode
 
-To disable WorkMode, you may use the code as below:
+To disable a feature:
 
-    srm.WorkMode &= ~(MachineWorkMode.AllowCLREventBind);
+```cs
+srm.WorkMode &= ~(MachineWorkMode.AllowCLREventBind);
+```
 	
 #### Reset WorkMode
 
-To reset WorkMode:
+To reset `WorkMode` to default value:
 
-    srm.WorkMode = MachineWorkMode.Default;
+```cs
+srm.WorkMode = MachineWorkMode.Default;
+```
