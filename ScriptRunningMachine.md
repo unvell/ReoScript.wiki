@@ -1,16 +1,20 @@
-ScriptRunningMachine (sometimes called SRM) is the main class of ReoScript to run script. 
+ScriptRunningMachine (also called SRM) is the main class of ReoScript to run scripts.
 
 ## Create ScriptRunningMachine
 
 Create ScriptRunningMachine using default constructor:
 
-    ScriptRunningMachine srm = new ScriptRunningMachine();
+```cs
+ScriptRunningMachine srm = new ScriptRunningMachine();
+```
 
 ScriptRunningMachine will be created with default Standard Features. If you want to specify what kind of features should be supported you may use the following constructor:
 
-    ScriptRunningMachine srm = new ScriptRunningMachine(CoreFeatures.FullFeatures);
+```cs
+ScriptRunningMachine srm = new ScriptRunningMachine(CoreFeatures.FullFeatures);
+```
 
-See [[CoreFeatures]] for more details.
+Learn more [[CoreFeatures]].
 
 ## Using ScriptRunningMachine to Run Script
 
@@ -18,65 +22,79 @@ ScriptRunningMachine provides two types of method to run script:
 
 ### Load
 
-* void Load(string filepath)
-* void Load(Uri uri)
-* void Load(Stream stream)
+- void Load(string filepath)
+- void Load(Uri uri)
+- void Load(Stream stream)
 
 ### Run
 
 * object Run(string script)
 * object Run(FileInfo fileInfo)
 
-_Load_ method used to load script library (file or resource), it runs script without retrieving return value. _Run_ method usually used to run a piece of code of script, call a function and get the return value.
+`Load` method used to load script library (file or resource), it runs script without return value. `Run` method usually used to run a piece of script, can be used to call a function and get the return value.
 
 ### Run script from string
 
-    srm.Run("alert('hello world!');");
+```cs
+srm.Run("alert('hello world!');");
+```
 
 ### Run script from file
 
-    srm.Load("C:\\folder\\Script.rs");
+```cs
+srm.Load("C:\\folder\\Script.rs");
+```
 
 ### Run script from Internal Resource
 
-    using (MemoryStream ms = new MemoryStream(Resources.script))
-    {
-        srm.Load(ms);
-    }
+```cs
+using (MemoryStream ms = new MemoryStream(Resources.script))
+{
+   srm.Load(ms);
+}
+```
 
 ### Calculate Expression
 
-You may use `srm.CalcExpression` to calculate an expression and retrieve its result. (See [[Language Specification]] about Expression)
+It's able to use `srm.CalcExpression` to calculate an expression and retrieve its result. (See [[Language Specification]] about Expression)
 
-    object result = srm.CalcExpression("2 * (3 + 4)");
+```cs
+object result = srm.CalcExpression("2 * (3 + 4)");
+```
 
 The result is:
 
-    14
+```
+14
+```
 
 ### Run script repeatedly
 
-If you could expect your script will be executed for many times, per-execute your code will improve the executing speed. For example:
+To run a script repeatedly, compiling the script and running the compiled script will get higher execution performance. For example:
 
-    CompiledScript code = srm.Compile(script);
-    ...
-    for (int i = 0; i < 10; i++) {
-        srm.RunCompiledScript(code); 
-    }
+```cs
+CompiledScript code = srm.Compile(script);
+
+for (int i = 0; i < 10; i++) {
+    srm.RunCompiledScript(code); 
+}
+```
 
 ### Check syntax errors before run
 
-You may use `srm.Compile` method to check the syntax errors before the script is ran actually. See [[Error Handling]].
+You can also use `srm.Compile` method to check whether there is syntax errors before run a script. See [[Error Handling]].
 
-## Data exchange with .Net program
+## Data exchange with .NET program
+
+Another function of ScriptRunningMachine is to manage the memory shared between script and .NET runtime. 
 
 ### Understand GlobalObject
 
-There is an invisible object always existed in script context. For example:
+There is a pre-defined global object in script context, it holds all global variable as properties. For example:
 
     a = 10;    // assume 'a' does not exist
 
-If we use the following code to view the value of `a` in JavaScript:
+If we use the following code to check the value of `a` in JavaScript:
 
     console.log(window.a);
 
@@ -84,11 +102,11 @@ Then `10` will be printed out in console:
 
     10
 
-In fact, `a` is defined as a property which belongs to the global object `window`. In ReoScript, the global object called `script`:
+In fact, `a` is defined as a property to the global object `window`. In ReoScript, the global object called `script`:
 
     debug.assert( a === script.a );
 
-When the code of script runs in most outer scope (not called in function), everything will be stored as property to global object even the function define:
+When the code of script runs in most outside scope (not called in any function), everything will be stored as property to global object, including functions:
 
     function start() {
         console.log('start!');
@@ -108,24 +126,34 @@ Or call it using following syntax:
 
     script.start();
 
-### Modify GlobalObject in .Net program
+### Access GlobalObject in .NET program
 
-[[GlobalObject]] can be accessed or modified directly from .Net program using these methods:
+[[GlobalObject]] can be accessed from .NET program using these methods:
 
- * srm.SetGlobalVariable(string key, object object)
+ * srm.SetGlobalVariable(string key, object value)
  * srm.GetGlobalVariable(string key)
  * srm.RemoveGlobalVariable(string key)
  * srm[string key] = object;
 
 #### Add variable into GlobalObject
 
-To modify the global object in .Net program:
+To access the global object in .NET program:
 
-    srm["k"] = 10;
+```cs
+srm["k"] = 10;
+```
 
-Then use this variable in script:
+It is same as this in script:
 
-    console.log(k);
+```js
+script.k = 10;
+```
+
+To access the variable in script:
+
+```js
+console.log(k);
+```
 
 The result is:
 
