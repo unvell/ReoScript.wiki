@@ -1,41 +1,49 @@
-### Run JavaScript in .Net Application
+### Run JavaScript in .NET Application
 
-Download ReoScript binary library or build source code. The following two DLLs must be added into target project.
+Download ReoScript libraries or build from source code. The following two DLLs must be added as project reference.
 
-    Antlr3.Runtime.dll
-    Unvell.ReoScript.dll
+- Antlr3.Runtime.dll
+- Unvell.ReoScript.dll
 
 And import this namespace:
 
-    using Unvell.ReoScript;
+```cs
+using Unvell.ReoScript;
+```
 
-There is a main class named [[ScriptRunningMachine]] available in ReoScript, you need use it to load/run script.
+Create an instance of class [[ScriptRunningMachine]], it managements the instances and memory during load/run scripts. (Learn more about [[ScriptRunningMachine]])
 
-    ScriptRunningMachine srm = new ScriptRunningMachine();
+```cs
+ScriptRunningMachine srm = new ScriptRunningMachine();
+```
 
-Now there is a script run-time machine and default context was be created. (Learn more about [[ScriptRunningMachine]])
+Call `Run` method to run script statements.
 
-    srm.Run("alert('hello world!');");
+```cs
+srm.Run("alert('hello world!');");
+```
 
-A message box with text 'hello world' will be displayed.
+After execute above, a message box with text 'hello world' will be displayed.
 
 ### Difference between JavaScript and ReoScript
 
 There is a brief of difference between JavaScript and ReoScript:
 
-1. [[GlobalObject]] named _window_ in JavaScript, named _script_ in ReoScript.
+1. [[GlobalObject]] named `_window_` in JavaScript, but named `_script_` in ReoScript.
 
         window.hello = function() { };              // JavaScript
         script.hello = function() { };              // ReoScript
 
     See about [[GlobalObject]].
 
-2. Iteration for...in works on Array and returning element itself.
+2. Iteration `for...in` works on Array and returns element itself.
 
         var arr = [1, 5, 'ok', false];
-        for(e in arr) console.log(e);
+        for (e in arr) {
+                console.log(e);
+        }
 
-    JavaScript returns index, ReoScript returns element itself as below:
+    JavaScript returns index, but ReoScript returns element itself as below:
 
         JavaScript:             ReoScript:
         0                       1
@@ -45,9 +53,9 @@ There is a brief of difference between JavaScript and ReoScript:
 
     See about [[Enumerator]].
 
-3. setTimeout and setInterval is supported to pass arguments.
+3. `setTimeout` and `setInterval` are supported to pass arguments.
 
-    It is possible to pass arguments when a function call via setTimeout or setInterval, for example:
+    It is possible to pass arguments when calling `setTimeout` or `setInterval`, for example:
 
         function run(obj) {
             console.log('Object is ' + obj.name);
@@ -65,9 +73,9 @@ There is a brief of difference between JavaScript and ReoScript:
             console.log(arguments.length);              console.log(__args__.length);
         }                                           }
 
-5. Regular Expressions currently is not supported. However, you can make an extension such as extended native function to support .Net Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
+5. Regular Expressions currently is not supported. However, you can make an extension such as extended native function to support .NET Regular Expressions for script. (See [How to extend function for script](How-to-extend-function-for-script))
 
-6. _with_ keyword is not supported in ReoScript.
+6. `with` keyword is not supported in ReoScript.
 
 7. ReoScript provides several own features, see [[Language Feature]].
 
