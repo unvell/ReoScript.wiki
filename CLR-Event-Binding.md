@@ -5,8 +5,8 @@ CLR Event Binding allows script to bind an .NET event using anonymous function.
 Since ReoScript need to access the .NET object before binding an event. The [WorkMode](WorkMode) of [ScriptRunningMachine](ScriptRunningMachine) must be set to enable `AllowDirectAccess` and `AllowCLREventBind`.
 
 ```cs
-    ScriptRunningMachine srm = new ScriptRunningMachine();
-    srm.WorkMode |= MachineWorkMode.EnableDirectAccess | MachineWorkMode.AllowCLREventBind;
+ScriptRunningMachine srm = new ScriptRunningMachine();
+srm.WorkMode |= MachineWorkMode.EnableDirectAccess | MachineWorkMode.AllowCLREventBind;
 ```
 
 See more about [WorkMode](WorkMode).
@@ -16,13 +16,13 @@ See more about [WorkMode](WorkMode).
 To attach an event of an .NET object, the following syntax can be used:
 
 ```js
-    object.event = function;
+object.event = function;
 ```
 
 For example:
 
 ```js
-    form.load = function() { alert('form loaded.'); };
+form.load = function() { alert('form loaded.'); };
 ```
 
 Now the event 'load' of 'form' has been attached. Once the 'load' be fired in .NET program, the function in script will be called automatically.
@@ -38,15 +38,15 @@ Create LinkLabel and put it on form in VisualStudio form editor:
 Change it's name to 'link' and put it into script: 
 
 ```cs
-    srm.SetGlobalVariable("link", link);
+srm.SetGlobalVariable("link", link);
 ```
 
 Now bind 'click' event in script:
 
 ```js
-    link.click = function() {
-        alert('Link Clicked!');
-    };
+link.click = function() {
+    alert('Link Clicked!');
+};
 ```
 
 Run this program, and click the LinkLabel, the event fired as shows:
@@ -58,7 +58,7 @@ Run this program, and click the LinkLabel, the event fired as shows:
 To detach/remove an event binding, we can just set the property to null:
 
 ```js
-    object.event = null;
+object.event = null;
 ```
 
 #### See Also
